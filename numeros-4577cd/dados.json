@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "coletado_em": "2026-11-28T08:01:00-03:00",
-  "downloads_totais": 92,
-  "visualizacoes_totais": 48590,
+  "coletado_em": "2026-11-29T08:00:00-03:00",
+  "downloads_totais": 96,
+  "visualizacoes_totais": 49532,
   "jogos": [
     {
       "nome": "Mar de Argolas",
@@ -14,7 +14,7 @@
     },
     {
       "nome": "Encaixa!",
-      "downloads": 19
+      "downloads": 20
     },
     {
       "nome": "Na Mesma Pilha",
@@ -22,15 +22,15 @@
     },
     {
       "nome": "Caçada Estelar",
-      "downloads": 7
+      "downloads": 8
     },
     {
       "nome": "Pula-Pulso",
-      "downloads": 5
+      "downloads": 6
     },
     {
       "nome": "Atlas do Tempo",
-      "downloads": 3
+      "downloads": 4
     }
   ],
   "posts": [
@@ -44,7 +44,7 @@
       "id": "marte",
       "titulo": "Contra o relógio em Marte",
       "jogo": "Encaixa!",
-      "views": 2268
+      "views": 2270
     },
     {
       "id": "mda-ultima-narrado",
@@ -74,19 +74,19 @@
       "id": "cacada-caranguejeira-narrado",
       "titulo": "Olha o tamanho dessa Caranguejeira!",
       "jogo": "Caçada Estelar",
-      "views": 1559
+      "views": 1560
     },
     {
       "id": "l2-01-cacada-radio",
       "titulo": "Que missão veio pelo rádio?",
       "jogo": "Caçada Estelar",
-      "views": 1503
+      "views": 1507
     },
     {
       "id": "enc-combo4",
       "titulo": "Uma peça pequena. Um combo de quatro!",
       "jogo": "Encaixa!",
-      "views": 1472
+      "views": 1473
     },
     {
       "id": "cacada-historia-narrado",
