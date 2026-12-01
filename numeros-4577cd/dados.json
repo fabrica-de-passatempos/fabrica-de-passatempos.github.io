@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "coletado_em": "2026-11-30T07:50:00-03:00",
-  "downloads_totais": 99,
-  "visualizacoes_totais": 51450,
+  "coletado_em": "2026-12-01T08:30:00-03:00",
+  "downloads_totais": 100,
+  "visualizacoes_totais": 52113,
   "jogos": [
     {
       "nome": "Mar de Argolas",
@@ -10,7 +10,7 @@
     },
     {
       "nome": "Astrofauna",
-      "downloads": 23
+      "downloads": 24
     },
     {
       "nome": "Encaixa!",
@@ -84,7 +84,7 @@
       "id": "l2-01-cacada-radio",
       "titulo": "Que missão veio pelo rádio?",
       "jogo": "Caçada Estelar",
-      "views": 1510
+      "views": 1511
     },
     {
       "id": "enc-combo4",
@@ -96,7 +96,7 @@
       "id": "tafim-mda-botoes",
       "titulo": "Dois botões. Você lembra do resto?",
       "jogo": "Mar de Argolas",
-      "views": 1377
+      "views": 1403
     }
   ]
 }
