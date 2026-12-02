@@ -2554,14 +2554,15 @@
     "01/12: novas peças jn-leve-shiny (JN-LEVE-01, 30/11 12:30), enc-leve-cabe-aqui (LEVE-01 Encaixa reel FB+YT, 30/11 19:30) e enc-storytelling-formas (carrossel IG do mesmo slot, conteúdo distinto). Play com dados até 29/11. TikTok não reaberto (mantém 25/11). YouTube hR0B76pjEzQ (Enviado, não publicado) e S7cnlrEh6yM (privado, 0) fora do inventário."
   ],
   "ultima_tentativa": {
-    "em": "2026-11-30T07:50:00-03:00",
-    "status": "OK",
-    "motivo": "Coleta real via Claude in Chrome: Play Console (8 apps, Junta Noel com dados), Meta Business Suite (139 linhas IG+FB editoriais + 1 post cruzado; fotos de perfil fora) e YouTube Studio (Shorts, 72 publicados/privados; 8 privados fora). TikTok não reaberto.",
+    "em": "2026-12-02T08:01:52.273234-03:00",
+    "status": "ND",
+    "motivo": "Chrome DevTools: list_pages expirou após60000ms ao estabelecer conexão. Nenhuma aba aberta ou contador reobservado; dados e datas reais anteriores preservados.",
     "redes": [
       "Play Console",
       "Instagram",
       "Facebook",
-      "YouTube"
+      "YouTube",
+      "TikTok"
     ]
   }
 }
