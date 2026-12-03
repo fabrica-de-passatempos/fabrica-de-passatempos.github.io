@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "coletado_em": "2026-12-02T08:00:00-03:00",
+  "coletado_em": "2026-12-03T10:17:39-03:00",
   "downloads_totais": 100,
-  "visualizacoes_totais": 52742,
+  "visualizacoes_totais": 53654,
   "jogos": [
     {
       "nome": "Mar de Argolas",
@@ -42,7 +42,7 @@
       "id": "falta-uma",
       "titulo": "Falta uma",
       "jogo": "Mar de Argolas",
-      "views": 2291
+      "views": 2292
     },
     {
       "id": "marte",
@@ -96,7 +96,7 @@
       "id": "tafim-mda-botoes",
       "titulo": "Dois botões. Você lembra do resto?",
       "jogo": "Mar de Argolas",
-      "views": 1408
+      "views": 1412
     }
   ]
 }
