@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "coletado_em": "2026-12-02T08:00:00-03:00",
+  "coletado_em": "2026-12-03T10:17:39-03:00",
   "jogos": [
     {
       "nome": "Na Mesma Pilha",
@@ -545,6 +545,30 @@
       "titulo": "Você já reparou nos nomes dos chefões?",
       "jogo": "Caçada Estelar",
       "fonte": "Agendamento LEVE-03 Caçada Estelar, carrossel IG storytelling (01/12 19:30; ID não informado no agendamento) e legenda lida no Chrome em 02/12/2026"
+    },
+    {
+      "id": "atlas-leve-pompeia",
+      "titulo": "Pompeia foi soterrada antes ou depois de 1822?",
+      "jogo": "Atlas do Tempo",
+      "fonte": "Correspondência documental de título, jogo e data02/12 na tabela publicada Meta e Shorts; carrossel separado da adaptação gameplay."
+    },
+    {
+      "id": "atlas-storytelling-pompeia",
+      "titulo": "Uma carta. Uma cidade. Séculos de história.",
+      "jogo": "Atlas do Tempo",
+      "fonte": "Correspondência documental de título, jogo e data02/12 na tabela publicada Meta e Shorts; carrossel separado da adaptação gameplay."
+    },
+    {
+      "id": "mda-leve-verde",
+      "titulo": "Cinco encaixadas. Será que a verde entra?",
+      "jogo": "Mar de Argolas",
+      "fonte": "Correspondência documental de título, jogo e data02/12 na tabela publicada Meta e Shorts; carrossel separado da adaptação gameplay."
+    },
+    {
+      "id": "mda-storytelling-brinquedo",
+      "titulo": "Dois botões. Água. Argolas.",
+      "jogo": "Mar de Argolas",
+      "fonte": "Correspondência documental de título, jogo e data02/12 na tabela publicada Meta e Shorts; carrossel separado da adaptação gameplay."
     }
   ],
   "posts": [
@@ -553,768 +577,768 @@
       "id": "18138787219735212",
       "peca": "mda-ultima-narrado",
       "views": 668,
-      "coletado_em": "2026-12-02T08:00:00-03:00",
-      "fonte": "Meta Business Suite / Chrome, coluna Visualizações por publicação; coleta 02/12/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "Meta Business Suite / Chrome, Publicados > coluna Visualizações, leitura03/12/2026; ID da linha visível, fotos de perfil/capa excluídas."
     },
     {
       "rede": "Facebook",
       "id": "122111309625528295",
       "peca": "mda-ultima-narrado",
       "views": 126,
-      "coletado_em": "2026-12-02T08:00:00-03:00",
-      "fonte": "Meta Business Suite / Chrome, coluna Visualizações por publicação; coleta 02/12/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "Meta Business Suite / Chrome, Publicados > coluna Visualizações, leitura03/12/2026; ID da linha visível, fotos de perfil/capa excluídas."
     },
     {
       "rede": "Instagram",
       "id": "17898323640614172",
       "peca": "hist-mda-carrossel",
       "views": 337,
-      "coletado_em": "2026-12-02T08:00:00-03:00",
-      "fonte": "Meta Business Suite / Chrome, coluna Visualizações por publicação; coleta 02/12/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "Meta Business Suite / Chrome, Publicados > coluna Visualizações, leitura03/12/2026; ID da linha visível, fotos de perfil/capa excluídas."
     },
     {
       "rede": "Facebook",
       "id": "122111039343528295",
       "peca": "hist-mda-carrossel",
       "views": 1,
-      "coletado_em": "2026-12-02T08:00:00-03:00",
-      "fonte": "Meta Business Suite / Chrome, coluna Visualizações por publicação; coleta 02/12/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "Meta Business Suite / Chrome, Publicados > coluna Visualizações, leitura03/12/2026; ID da linha visível, fotos de perfil/capa excluídas."
     },
     {
       "rede": "Instagram",
       "id": "17895844959621414",
       "peca": "mda-narrado-nostalgia",
       "views": 173,
-      "coletado_em": "2026-12-02T08:00:00-03:00",
-      "fonte": "Meta Business Suite / Chrome, coluna Visualizações por publicação; coleta 02/12/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "Meta Business Suite / Chrome, Publicados > coluna Visualizações, leitura03/12/2026; ID da linha visível, fotos de perfil/capa excluídas."
     },
     {
       "rede": "Facebook",
       "id": "122110834389528295",
       "peca": "mda-narrado-nostalgia",
       "views": 163,
-      "coletado_em": "2026-12-02T08:00:00-03:00",
-      "fonte": "Meta Business Suite / Chrome, coluna Visualizações por publicação; coleta 02/12/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "Meta Business Suite / Chrome, Publicados > coluna Visualizações, leitura03/12/2026; ID da linha visível, fotos de perfil/capa excluídas."
     },
     {
       "rede": "Instagram",
       "id": "17866784358694764",
       "peca": "cacada-divida",
       "views": 155,
-      "coletado_em": "2026-12-02T08:00:00-03:00",
-      "fonte": "Meta Business Suite / Chrome, coluna Visualizações por publicação; coleta 02/12/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "Meta Business Suite / Chrome, Publicados > coluna Visualizações, leitura03/12/2026; ID da linha visível, fotos de perfil/capa excluídas."
     },
     {
       "rede": "Facebook",
       "id": "122110752825528295",
       "peca": "cacada-divida",
       "views": 67,
-      "coletado_em": "2026-12-02T08:00:00-03:00",
-      "fonte": "Meta Business Suite / Chrome, coluna Visualizações por publicação; coleta 02/12/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "Meta Business Suite / Chrome, Publicados > coluna Visualizações, leitura03/12/2026; ID da linha visível, fotos de perfil/capa excluídas."
     },
     {
       "rede": "Instagram",
       "id": "18344571610275258",
       "peca": "astro-bh",
       "views": 43,
-      "coletado_em": "2026-12-02T08:00:00-03:00",
-      "fonte": "Meta Business Suite / Chrome, coluna Visualizações por publicação; coleta 02/12/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "Meta Business Suite / Chrome, Publicados > coluna Visualizações, leitura03/12/2026; ID da linha visível, fotos de perfil/capa excluídas."
     },
     {
       "rede": "Facebook",
       "id": "122110548531528295",
       "peca": "astro-bh",
       "views": 10,
-      "coletado_em": "2026-12-02T08:00:00-03:00",
-      "fonte": "Meta Business Suite / Chrome, coluna Visualizações por publicação; coleta 02/12/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "Meta Business Suite / Chrome, Publicados > coluna Visualizações, leitura03/12/2026; ID da linha visível, fotos de perfil/capa excluídas."
     },
     {
       "rede": "Instagram",
       "id": "18134987152754019",
       "peca": "atlas-ordem",
       "views": 149,
-      "coletado_em": "2026-12-02T08:00:00-03:00",
-      "fonte": "Meta Business Suite / Chrome, coluna Visualizações por publicação; coleta 02/12/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "Meta Business Suite / Chrome, Publicados > coluna Visualizações, leitura03/12/2026; ID da linha visível, fotos de perfil/capa excluídas."
     },
     {
       "rede": "Facebook",
       "id": "122110465791528295",
       "peca": "atlas-ordem",
       "views": 184,
-      "coletado_em": "2026-12-02T08:00:00-03:00",
-      "fonte": "Meta Business Suite / Chrome, coluna Visualizações por publicação; coleta 02/12/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "Meta Business Suite / Chrome, Publicados > coluna Visualizações, leitura03/12/2026; ID da linha visível, fotos de perfil/capa excluídas."
     },
     {
       "rede": "Instagram",
       "id": "18649847773052025",
       "peca": "hist-cacada",
       "views": 377,
-      "coletado_em": "2026-12-02T08:00:00-03:00",
-      "fonte": "Meta Business Suite / Chrome, coluna Visualizações por publicação; coleta 02/12/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "Meta Business Suite / Chrome, Publicados > coluna Visualizações, leitura03/12/2026; ID da linha visível, fotos de perfil/capa excluídas."
     },
     {
       "rede": "Facebook",
       "id": "122110255035528295",
       "peca": "hist-cacada",
       "views": 1,
-      "coletado_em": "2026-12-02T08:00:00-03:00",
-      "fonte": "Meta Business Suite / Chrome, coluna Visualizações por publicação; coleta 02/12/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "Meta Business Suite / Chrome, Publicados > coluna Visualizações, leitura03/12/2026; ID da linha visível, fotos de perfil/capa excluídas."
     },
     {
       "rede": "Instagram",
       "id": "18176735182402714",
       "peca": "encaixa-marte-narrado",
       "views": 124,
-      "coletado_em": "2026-12-02T08:00:00-03:00",
-      "fonte": "Meta Business Suite / Chrome, coluna Visualizações por publicação; coleta 02/12/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "Meta Business Suite / Chrome, Publicados > coluna Visualizações, leitura03/12/2026; ID da linha visível, fotos de perfil/capa excluídas."
     },
     {
       "rede": "Facebook",
       "id": "122110171101528295",
       "peca": "encaixa-marte-narrado",
       "views": 233,
-      "coletado_em": "2026-12-02T08:00:00-03:00",
-      "fonte": "Meta Business Suite / Chrome, coluna Visualizações por publicação; coleta 02/12/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "Meta Business Suite / Chrome, Publicados > coluna Visualizações, leitura03/12/2026; ID da linha visível, fotos de perfil/capa excluídas."
     },
     {
       "rede": "Instagram",
       "id": "18119517254091343",
       "peca": "pp-narrado",
       "views": 134,
-      "coletado_em": "2026-12-02T08:00:00-03:00",
-      "fonte": "Meta Business Suite / Chrome, coluna Visualizações por publicação; coleta 02/12/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "Meta Business Suite / Chrome, Publicados > coluna Visualizações, leitura03/12/2026; ID da linha visível, fotos de perfil/capa excluídas."
     },
     {
       "rede": "Facebook",
       "id": "122109979065528295",
       "peca": "pp-narrado",
       "views": 137,
-      "coletado_em": "2026-12-02T08:00:00-03:00",
-      "fonte": "Meta Business Suite / Chrome, coluna Visualizações por publicação; coleta 02/12/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "Meta Business Suite / Chrome, Publicados > coluna Visualizações, leitura03/12/2026; ID da linha visível, fotos de perfil/capa excluídas."
     },
     {
       "rede": "Instagram",
       "id": "18154715503527804",
       "peca": "hist-nmp",
       "views": 82,
-      "coletado_em": "2026-12-02T08:00:00-03:00",
-      "fonte": "Meta Business Suite / Chrome, coluna Visualizações por publicação; coleta 02/12/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "Meta Business Suite / Chrome, Publicados > coluna Visualizações, leitura03/12/2026; ID da linha visível, fotos de perfil/capa excluídas."
     },
     {
       "rede": "Facebook",
       "id": "122109900771528295",
       "peca": "hist-nmp",
       "views": 3,
-      "coletado_em": "2026-12-02T08:00:00-03:00",
-      "fonte": "Meta Business Suite / Chrome, coluna Visualizações por publicação; coleta 02/12/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "Meta Business Suite / Chrome, Publicados > coluna Visualizações, leitura03/12/2026; ID da linha visível, fotos de perfil/capa excluídas."
     },
     {
       "rede": "Instagram",
       "id": "18101932676541214",
       "peca": "cacada-so-atirar",
       "views": 175,
-      "coletado_em": "2026-12-02T08:00:00-03:00",
-      "fonte": "Meta Business Suite / Chrome, coluna Visualizações por publicação; coleta 02/12/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "Meta Business Suite / Chrome, Publicados > coluna Visualizações, leitura03/12/2026; ID da linha visível, fotos de perfil/capa excluídas."
     },
     {
       "rede": "Facebook",
       "id": "122109707865528295",
       "peca": "cacada-so-atirar",
       "views": 121,
-      "coletado_em": "2026-12-02T08:00:00-03:00",
-      "fonte": "Meta Business Suite / Chrome, coluna Visualizações por publicação; coleta 02/12/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "Meta Business Suite / Chrome, Publicados > coluna Visualizações, leitura03/12/2026; ID da linha visível, fotos de perfil/capa excluídas."
     },
     {
       "rede": "Instagram",
       "id": "18155726368553977",
       "peca": "hist-encaixa",
       "views": 332,
-      "coletado_em": "2026-12-02T08:00:00-03:00",
-      "fonte": "Meta Business Suite / Chrome, coluna Visualizações por publicação; coleta 02/12/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "Meta Business Suite / Chrome, Publicados > coluna Visualizações, leitura03/12/2026; ID da linha visível, fotos de perfil/capa excluídas."
     },
     {
       "rede": "Facebook",
       "id": "122109616497528295",
       "peca": "hist-encaixa",
       "views": 1,
-      "coletado_em": "2026-12-02T08:00:00-03:00",
-      "fonte": "Meta Business Suite / Chrome, coluna Visualizações por publicação; coleta 02/12/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "Meta Business Suite / Chrome, Publicados > coluna Visualizações, leitura03/12/2026; ID da linha visível, fotos de perfil/capa excluídas."
     },
     {
       "rede": "Instagram",
       "id": "18414969844082162",
       "peca": "anti-brainrot",
       "views": 61,
-      "coletado_em": "2026-12-02T08:00:00-03:00",
-      "fonte": "Meta Business Suite / Chrome, coluna Visualizações por publicação; coleta 02/12/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "Meta Business Suite / Chrome, Publicados > coluna Visualizações, leitura03/12/2026; ID da linha visível, fotos de perfil/capa excluídas."
     },
     {
       "rede": "Facebook",
       "id": "122109425745528295",
       "peca": "anti-brainrot",
       "views": 226,
-      "coletado_em": "2026-12-02T08:00:00-03:00",
-      "fonte": "Meta Business Suite / Chrome, coluna Visualizações por publicação; coleta 02/12/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "Meta Business Suite / Chrome, Publicados > coluna Visualizações, leitura03/12/2026; ID da linha visível, fotos de perfil/capa excluídas."
     },
     {
       "rede": "Instagram",
       "id": "18080855939412336",
       "peca": "terra",
       "views": 84,
-      "coletado_em": "2026-12-02T08:00:00-03:00",
-      "fonte": "Meta Business Suite / Chrome, coluna Visualizações por publicação; coleta 02/12/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "Meta Business Suite / Chrome, Publicados > coluna Visualizações, leitura03/12/2026; ID da linha visível, fotos de perfil/capa excluídas."
     },
     {
       "rede": "Facebook",
       "id": "122109329091528295",
       "peca": "terra",
       "views": 229,
-      "coletado_em": "2026-12-02T08:00:00-03:00",
-      "fonte": "Meta Business Suite / Chrome, coluna Visualizações por publicação; coleta 02/12/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "Meta Business Suite / Chrome, Publicados > coluna Visualizações, leitura03/12/2026; ID da linha visível, fotos de perfil/capa excluídas."
     },
     {
       "rede": "Instagram",
       "id": "18130745878838336",
       "peca": "nmp-narrado",
       "views": 95,
-      "coletado_em": "2026-12-02T08:00:00-03:00",
-      "fonte": "Meta Business Suite / Chrome, coluna Visualizações por publicação; coleta 02/12/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "Meta Business Suite / Chrome, Publicados > coluna Visualizações, leitura03/12/2026; ID da linha visível, fotos de perfil/capa excluídas."
     },
     {
       "rede": "Facebook",
       "id": "122109126711528295",
       "peca": "nmp-narrado",
       "views": 106,
-      "coletado_em": "2026-12-02T08:00:00-03:00",
-      "fonte": "Meta Business Suite / Chrome, coluna Visualizações por publicação; coleta 02/12/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "Meta Business Suite / Chrome, Publicados > coluna Visualizações, leitura03/12/2026; ID da linha visível, fotos de perfil/capa excluídas."
     },
     {
       "rede": "Instagram",
       "id": "18119886295791245",
       "peca": "cacada-lancamento",
       "views": 118,
-      "coletado_em": "2026-12-02T08:00:00-03:00",
-      "fonte": "Meta Business Suite / Chrome, coluna Visualizações por publicação; coleta 02/12/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "Meta Business Suite / Chrome, Publicados > coluna Visualizações, leitura03/12/2026; ID da linha visível, fotos de perfil/capa excluídas."
     },
     {
       "rede": "Facebook",
       "id": "122109045351528295",
       "peca": "cacada-lancamento",
       "views": 26,
-      "coletado_em": "2026-12-02T08:00:00-03:00",
-      "fonte": "Meta Business Suite / Chrome, coluna Visualizações por publicação; coleta 02/12/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "Meta Business Suite / Chrome, Publicados > coluna Visualizações, leitura03/12/2026; ID da linha visível, fotos de perfil/capa excluídas."
     },
     {
       "rede": "Instagram",
       "id": "18128493962309585",
       "peca": "atlas-lancamento",
       "views": 160,
-      "coletado_em": "2026-12-02T08:00:00-03:00",
-      "fonte": "Meta Business Suite / Chrome, coluna Visualizações por publicação; coleta 02/12/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "Meta Business Suite / Chrome, Publicados > coluna Visualizações, leitura03/12/2026; ID da linha visível, fotos de perfil/capa excluídas."
     },
     {
       "rede": "Facebook",
       "id": "122108847237528295",
       "peca": "atlas-lancamento",
       "views": 13,
-      "coletado_em": "2026-12-02T08:00:00-03:00",
-      "fonte": "Meta Business Suite / Chrome, coluna Visualizações por publicação; coleta 02/12/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "Meta Business Suite / Chrome, Publicados > coluna Visualizações, leitura03/12/2026; ID da linha visível, fotos de perfil/capa excluídas."
     },
     {
       "rede": "Instagram",
       "id": "18059573174573930",
       "peca": "mda-frase-passado",
       "views": 142,
-      "coletado_em": "2026-12-02T08:00:00-03:00",
-      "fonte": "Meta Business Suite / Chrome, coluna Visualizações por publicação; coleta 02/12/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "Meta Business Suite / Chrome, Publicados > coluna Visualizações, leitura03/12/2026; ID da linha visível, fotos de perfil/capa excluídas."
     },
     {
       "rede": "Facebook",
       "id": "122108842491528295",
       "peca": "mda-frase-passado",
       "views": 209,
-      "coletado_em": "2026-12-02T08:00:00-03:00",
-      "fonte": "Meta Business Suite / Chrome, coluna Visualizações por publicação; coleta 02/12/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "Meta Business Suite / Chrome, Publicados > coluna Visualizações, leitura03/12/2026; ID da linha visível, fotos de perfil/capa excluídas."
     },
     {
       "rede": "Instagram",
       "id": "17933906520421835",
       "peca": "cacada-historia-narrado",
       "views": 147,
-      "coletado_em": "2026-12-02T08:00:00-03:00",
-      "fonte": "Meta Business Suite / Chrome, coluna Visualizações por publicação; coleta 02/12/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "Meta Business Suite / Chrome, Publicados > coluna Visualizações, leitura03/12/2026; ID da linha visível, fotos de perfil/capa excluídas."
     },
     {
       "rede": "Facebook",
       "id": "122108818881528295",
       "peca": "cacada-historia-narrado",
       "views": 223,
-      "coletado_em": "2026-12-02T08:00:00-03:00",
-      "fonte": "Meta Business Suite / Chrome, coluna Visualizações por publicação; coleta 02/12/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "Meta Business Suite / Chrome, Publicados > coluna Visualizações, leitura03/12/2026; ID da linha visível, fotos de perfil/capa excluídas."
     },
     {
       "rede": "Instagram",
       "id": "18648826003047387",
       "peca": "astro-lancamento",
       "views": 61,
-      "coletado_em": "2026-12-02T08:00:00-03:00",
-      "fonte": "Meta Business Suite / Chrome, coluna Visualizações por publicação; coleta 02/12/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "Meta Business Suite / Chrome, Publicados > coluna Visualizações, leitura03/12/2026; ID da linha visível, fotos de perfil/capa excluídas."
     },
     {
       "rede": "Facebook",
       "id": "122108794155528295",
       "peca": "astro-lancamento",
       "views": 24,
-      "coletado_em": "2026-12-02T08:00:00-03:00",
-      "fonte": "Meta Business Suite / Chrome, coluna Visualizações por publicação; coleta 02/12/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "Meta Business Suite / Chrome, Publicados > coluna Visualizações, leitura03/12/2026; ID da linha visível, fotos de perfil/capa excluídas."
     },
     {
       "rede": "Instagram",
       "id": "17956264824295557",
       "peca": "encaixa-escolha-coluna",
       "views": 160,
-      "coletado_em": "2026-12-02T08:00:00-03:00",
-      "fonte": "Meta Business Suite / Chrome, coluna Visualizações por publicação; coleta 02/12/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "Meta Business Suite / Chrome, Publicados > coluna Visualizações, leitura03/12/2026; ID da linha visível, fotos de perfil/capa excluídas."
     },
     {
       "rede": "Facebook",
       "id": "122108747529528295",
       "peca": "encaixa-escolha-coluna",
-      "views": 176,
-      "coletado_em": "2026-12-02T08:00:00-03:00",
-      "fonte": "Meta Business Suite / Chrome, coluna Visualizações por publicação; coleta 02/12/2026"
+      "views": 177,
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "Meta Business Suite / Chrome, Publicados > coluna Visualizações, leitura03/12/2026; ID da linha visível, fotos de perfil/capa excluídas."
     },
     {
       "rede": "Instagram",
       "id": "18169798675484014",
       "peca": "encaixa-pecas-vida",
       "views": 138,
-      "coletado_em": "2026-12-02T08:00:00-03:00",
-      "fonte": "Meta Business Suite / Chrome, coluna Visualizações por publicação; coleta 02/12/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "Meta Business Suite / Chrome, Publicados > coluna Visualizações, leitura03/12/2026; ID da linha visível, fotos de perfil/capa excluídas."
     },
     {
       "rede": "Facebook",
       "id": "122108499795528295",
       "peca": "encaixa-pecas-vida",
       "views": 212,
-      "coletado_em": "2026-12-02T08:00:00-03:00",
-      "fonte": "Meta Business Suite / Chrome, coluna Visualizações por publicação; coleta 02/12/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "Meta Business Suite / Chrome, Publicados > coluna Visualizações, leitura03/12/2026; ID da linha visível, fotos de perfil/capa excluídas."
     },
     {
       "rede": "Instagram",
       "id": "17980091931158365",
       "peca": "pp-reflexos",
       "views": 75,
-      "coletado_em": "2026-12-02T08:00:00-03:00",
-      "fonte": "Meta Business Suite / Chrome, coluna Visualizações por publicação; coleta 02/12/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "Meta Business Suite / Chrome, Publicados > coluna Visualizações, leitura03/12/2026; ID da linha visível, fotos de perfil/capa excluídas."
     },
     {
       "rede": "Facebook",
       "id": "122108471031528295",
       "peca": "pp-reflexos",
       "views": 138,
-      "coletado_em": "2026-12-02T08:00:00-03:00",
-      "fonte": "Meta Business Suite / Chrome, coluna Visualizações por publicação; coleta 02/12/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "Meta Business Suite / Chrome, Publicados > coluna Visualizações, leitura03/12/2026; ID da linha visível, fotos de perfil/capa excluídas."
     },
     {
       "rede": "Instagram",
       "id": "17882579478545642",
       "peca": "nmp-coisa-vo",
       "views": 142,
-      "coletado_em": "2026-12-02T08:00:00-03:00",
-      "fonte": "Meta Business Suite / Chrome, coluna Visualizações por publicação; coleta 02/12/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "Meta Business Suite / Chrome, Publicados > coluna Visualizações, leitura03/12/2026; ID da linha visível, fotos de perfil/capa excluídas."
     },
     {
       "rede": "Facebook",
       "id": "122108412237528295",
       "peca": "nmp-coisa-vo",
       "views": 48,
-      "coletado_em": "2026-12-02T08:00:00-03:00",
-      "fonte": "Meta Business Suite / Chrome, coluna Visualizações por publicação; coleta 02/12/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "Meta Business Suite / Chrome, Publicados > coluna Visualizações, leitura03/12/2026; ID da linha visível, fotos de perfil/capa excluídas."
     },
     {
       "rede": "Instagram",
       "id": "18089965487307439",
       "peca": "nmp-japao",
       "views": 93,
-      "coletado_em": "2026-12-02T08:00:00-03:00",
-      "fonte": "Meta Business Suite / Chrome, coluna Visualizações por publicação; coleta 02/12/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "Meta Business Suite / Chrome, Publicados > coluna Visualizações, leitura03/12/2026; ID da linha visível, fotos de perfil/capa excluídas."
     },
     {
       "rede": "Facebook",
       "id": "122108170437528295",
       "peca": "nmp-japao",
       "views": 237,
-      "coletado_em": "2026-12-02T08:00:00-03:00",
-      "fonte": "Meta Business Suite / Chrome, coluna Visualizações por publicação; coleta 02/12/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "Meta Business Suite / Chrome, Publicados > coluna Visualizações, leitura03/12/2026; ID da linha visível, fotos de perfil/capa excluídas."
     },
     {
       "rede": "Instagram",
       "id": "17992551594073973",
       "peca": "mda-brinquedo",
       "views": 155,
-      "coletado_em": "2026-12-02T08:00:00-03:00",
-      "fonte": "Meta Business Suite / Chrome, coluna Visualizações por publicação; coleta 02/12/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "Meta Business Suite / Chrome, Publicados > coluna Visualizações, leitura03/12/2026; ID da linha visível, fotos de perfil/capa excluídas."
     },
     {
       "rede": "Facebook",
       "id": "122108148849528295",
       "peca": "mda-brinquedo",
       "views": 210,
-      "coletado_em": "2026-12-02T08:00:00-03:00",
-      "fonte": "Meta Business Suite / Chrome, coluna Visualizações por publicação; coleta 02/12/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "Meta Business Suite / Chrome, Publicados > coluna Visualizações, leitura03/12/2026; ID da linha visível, fotos de perfil/capa excluídas."
     },
     {
       "rede": "Instagram",
       "id": "17953873860048956",
       "peca": "encaixa-tabuleiro-cheio",
       "views": 193,
-      "coletado_em": "2026-12-02T08:00:00-03:00",
-      "fonte": "Meta Business Suite / Chrome, coluna Visualizações por publicação; coleta 02/12/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "Meta Business Suite / Chrome, Publicados > coluna Visualizações, leitura03/12/2026; ID da linha visível, fotos de perfil/capa excluídas."
     },
     {
       "rede": "Facebook",
       "id": "122108071893528295",
       "peca": "encaixa-tabuleiro-cheio",
       "views": 948,
-      "coletado_em": "2026-12-02T08:00:00-03:00",
-      "fonte": "Meta Business Suite / Chrome, coluna Visualizações por publicação; coleta 02/12/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "Meta Business Suite / Chrome, Publicados > coluna Visualizações, leitura03/12/2026; ID da linha visível, fotos de perfil/capa excluídas."
     },
     {
       "rede": "Instagram",
       "id": "17898556071418203",
       "peca": "encaixa-escolha-3linhas",
       "views": 156,
-      "coletado_em": "2026-12-02T08:00:00-03:00",
-      "fonte": "Meta Business Suite / Chrome, coluna Visualizações por publicação; coleta 02/12/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "Meta Business Suite / Chrome, Publicados > coluna Visualizações, leitura03/12/2026; ID da linha visível, fotos de perfil/capa excluídas."
     },
     {
       "rede": "Facebook",
       "id": "122107847355528295",
       "peca": "encaixa-escolha-3linhas",
       "views": 665,
-      "coletado_em": "2026-12-02T08:00:00-03:00",
-      "fonte": "Meta Business Suite / Chrome, coluna Visualizações por publicação; coleta 02/12/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "Meta Business Suite / Chrome, Publicados > coluna Visualizações, leitura03/12/2026; ID da linha visível, fotos de perfil/capa excluídas."
     },
     {
       "rede": "Instagram",
       "id": "18111424136623419",
       "peca": "pp-orbita-pre",
       "views": 104,
-      "coletado_em": "2026-12-02T08:00:00-03:00",
-      "fonte": "Meta Business Suite / Chrome, coluna Visualizações por publicação; coleta 02/12/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "Meta Business Suite / Chrome, Publicados > coluna Visualizações, leitura03/12/2026; ID da linha visível, fotos de perfil/capa excluídas."
     },
     {
       "rede": "Facebook",
       "id": "122107827537528295",
       "peca": "pp-orbita-pre",
       "views": 227,
-      "coletado_em": "2026-12-02T08:00:00-03:00",
-      "fonte": "Meta Business Suite / Chrome, coluna Visualizações por publicação; coleta 02/12/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "Meta Business Suite / Chrome, Publicados > coluna Visualizações, leitura03/12/2026; ID da linha visível, fotos de perfil/capa excluídas."
     },
     {
       "rede": "Instagram",
       "id": "18114956108467821",
       "peca": "relax",
       "views": 207,
-      "coletado_em": "2026-12-02T08:00:00-03:00",
-      "fonte": "Meta Business Suite / Chrome, coluna Visualizações por publicação; coleta 02/12/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "Meta Business Suite / Chrome, Publicados > coluna Visualizações, leitura03/12/2026; ID da linha visível, fotos de perfil/capa excluídas."
     },
     {
       "rede": "Facebook",
       "id": "122107756473528295",
       "peca": "relax",
       "views": 134,
-      "coletado_em": "2026-12-02T08:00:00-03:00",
-      "fonte": "Meta Business Suite / Chrome, coluna Visualizações por publicação; coleta 02/12/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "Meta Business Suite / Chrome, Publicados > coluna Visualizações, leitura03/12/2026; ID da linha visível, fotos de perfil/capa excluídas."
     },
     {
       "rede": "Instagram",
       "id": "18099823643559002",
       "peca": "nostalgia-09",
       "views": 188,
-      "coletado_em": "2026-12-02T08:00:00-03:00",
-      "fonte": "Meta Business Suite / Chrome, coluna Visualizações por publicação; coleta 02/12/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "Meta Business Suite / Chrome, Publicados > coluna Visualizações, leitura03/12/2026; ID da linha visível, fotos de perfil/capa excluídas."
     },
     {
       "rede": "Facebook",
       "id": "122107480479528295",
       "peca": "nostalgia-09",
       "views": 2,
-      "coletado_em": "2026-12-02T08:00:00-03:00",
-      "fonte": "Meta Business Suite / Chrome, coluna Visualizações por publicação; coleta 02/12/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "Meta Business Suite / Chrome, Publicados > coluna Visualizações, leitura03/12/2026; ID da linha visível, fotos de perfil/capa excluídas."
     },
     {
       "rede": "Instagram",
       "id": "18119270453099313",
       "peca": "atlas-sarah",
       "views": 86,
-      "coletado_em": "2026-12-02T08:00:00-03:00",
-      "fonte": "Meta Business Suite / Chrome, coluna Visualizações por publicação; coleta 02/12/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "Meta Business Suite / Chrome, Publicados > coluna Visualizações, leitura03/12/2026; ID da linha visível, fotos de perfil/capa excluídas."
     },
     {
       "rede": "Facebook",
       "id": "122107454151528295",
       "peca": "atlas-sarah",
       "views": 3,
-      "coletado_em": "2026-12-02T08:00:00-03:00",
-      "fonte": "Meta Business Suite / Chrome, coluna Visualizações por publicação; coleta 02/12/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "Meta Business Suite / Chrome, Publicados > coluna Visualizações, leitura03/12/2026; ID da linha visível, fotos de perfil/capa excluídas."
     },
     {
       "rede": "Instagram",
       "id": "18035842775907731",
       "peca": "portfolio",
       "views": 884,
-      "coletado_em": "2026-12-02T08:00:00-03:00",
-      "fonte": "Meta Business Suite / Chrome, coluna Visualizações por publicação; coleta 02/12/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "Meta Business Suite / Chrome, Publicados > coluna Visualizações, leitura03/12/2026; ID da linha visível, fotos de perfil/capa excluídas."
     },
     {
       "rede": "Facebook",
       "id": "122107374483528295",
       "peca": "portfolio",
       "views": 8,
-      "coletado_em": "2026-12-02T08:00:00-03:00",
-      "fonte": "Meta Business Suite / Chrome, coluna Visualizações por publicação; coleta 02/12/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "Meta Business Suite / Chrome, Publicados > coluna Visualizações, leitura03/12/2026; ID da linha visível, fotos de perfil/capa excluídas."
     },
     {
       "rede": "Instagram",
       "id": "17907300381354053",
       "peca": "teaser-cacada",
       "views": 172,
-      "coletado_em": "2026-12-02T08:00:00-03:00",
-      "fonte": "Meta Business Suite / Chrome, coluna Visualizações por publicação; coleta 02/12/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "Meta Business Suite / Chrome, Publicados > coluna Visualizações, leitura03/12/2026; ID da linha visível, fotos de perfil/capa excluídas."
     },
     {
       "rede": "Facebook",
       "id": "122107105539528295",
       "peca": "teaser-cacada",
       "views": 211,
-      "coletado_em": "2026-12-02T08:00:00-03:00",
-      "fonte": "Meta Business Suite / Chrome, coluna Visualizações por publicação; coleta 02/12/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "Meta Business Suite / Chrome, Publicados > coluna Visualizações, leitura03/12/2026; ID da linha visível, fotos de perfil/capa excluídas."
     },
     {
       "rede": "Instagram",
       "id": "18130531648851451",
       "peca": "dourado-b",
       "views": 86,
-      "coletado_em": "2026-12-02T08:00:00-03:00",
-      "fonte": "Meta Business Suite / Chrome, coluna Visualizações por publicação; coleta 02/12/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "Meta Business Suite / Chrome, Publicados > coluna Visualizações, leitura03/12/2026; ID da linha visível, fotos de perfil/capa excluídas."
     },
     {
       "rede": "Instagram",
       "id": "18096183407169291",
       "peca": "marte",
       "views": 232,
-      "coletado_em": "2026-12-02T08:00:00-03:00",
-      "fonte": "Meta Business Suite / Chrome, coluna Visualizações por publicação; coleta 02/12/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "Meta Business Suite / Chrome, Publicados > coluna Visualizações, leitura03/12/2026; ID da linha visível, fotos de perfil/capa excluídas."
     },
     {
       "rede": "Facebook",
       "id": "122107007463528295",
       "peca": "marte",
       "views": 226,
-      "coletado_em": "2026-12-02T08:00:00-03:00",
-      "fonte": "Meta Business Suite / Chrome, coluna Visualizações por publicação; coleta 02/12/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "Meta Business Suite / Chrome, Publicados > coluna Visualizações, leitura03/12/2026; ID da linha visível, fotos de perfil/capa excluídas."
     },
     {
       "rede": "Instagram",
       "id": "17915883264508630",
       "peca": "lua",
       "views": 152,
-      "coletado_em": "2026-12-02T08:00:00-03:00",
-      "fonte": "Meta Business Suite / Chrome, coluna Visualizações por publicação; coleta 02/12/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "Meta Business Suite / Chrome, Publicados > coluna Visualizações, leitura03/12/2026; ID da linha visível, fotos de perfil/capa excluídas."
     },
     {
       "rede": "Facebook",
       "id": "122106718137528295",
       "peca": "lua",
       "views": 196,
-      "coletado_em": "2026-12-02T08:00:00-03:00",
-      "fonte": "Meta Business Suite / Chrome, coluna Visualizações por publicação; coleta 02/12/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "Meta Business Suite / Chrome, Publicados > coluna Visualizações, leitura03/12/2026; ID da linha visível, fotos de perfil/capa excluídas."
     },
     {
       "rede": "Instagram",
       "id": "18178847920453229",
       "peca": "dourado-a",
       "views": 63,
-      "coletado_em": "2026-12-02T08:00:00-03:00",
-      "fonte": "Meta Business Suite / Chrome, coluna Visualizações por publicação; coleta 02/12/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "Meta Business Suite / Chrome, Publicados > coluna Visualizações, leitura03/12/2026; ID da linha visível, fotos de perfil/capa excluídas."
     },
     {
       "rede": "Instagram",
       "id": "18415100011080884",
       "peca": "nostalgia-07",
       "views": 207,
-      "coletado_em": "2026-12-02T08:00:00-03:00",
-      "fonte": "Meta Business Suite / Chrome, coluna Visualizações por publicação; coleta 02/12/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "Meta Business Suite / Chrome, Publicados > coluna Visualizações, leitura03/12/2026; ID da linha visível, fotos de perfil/capa excluídas."
     },
     {
       "rede": "Facebook",
       "id": "122106616809528295",
       "peca": "nostalgia-07",
       "views": 204,
-      "coletado_em": "2026-12-02T08:00:00-03:00",
-      "fonte": "Meta Business Suite / Chrome, coluna Visualizações por publicação; coleta 02/12/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "Meta Business Suite / Chrome, Publicados > coluna Visualizações, leitura03/12/2026; ID da linha visível, fotos de perfil/capa excluídas."
     },
     {
       "rede": "Instagram",
       "id": "18341105881257121",
       "peca": "pipo",
       "views": 190,
-      "coletado_em": "2026-12-02T08:00:00-03:00",
-      "fonte": "Meta Business Suite / Chrome, coluna Visualizações por publicação; coleta 02/12/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "Meta Business Suite / Chrome, Publicados > coluna Visualizações, leitura03/12/2026; ID da linha visível, fotos de perfil/capa excluídas."
     },
     {
       "rede": "Facebook",
       "id": "122106326859528295",
       "peca": "pipo",
       "views": 211,
-      "coletado_em": "2026-12-02T08:00:00-03:00",
-      "fonte": "Meta Business Suite / Chrome, coluna Visualizações por publicação; coleta 02/12/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "Meta Business Suite / Chrome, Publicados > coluna Visualizações, leitura03/12/2026; ID da linha visível, fotos de perfil/capa excluídas."
     },
     {
       "rede": "Instagram",
       "id": "18111776651180301",
       "peca": "duelo",
       "views": 334,
-      "coletado_em": "2026-12-02T08:00:00-03:00",
-      "fonte": "Meta Business Suite / Chrome, coluna Visualizações por publicação; coleta 02/12/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "Meta Business Suite / Chrome, Publicados > coluna Visualizações, leitura03/12/2026; ID da linha visível, fotos de perfil/capa excluídas."
     },
     {
       "rede": "Facebook",
       "id": "122106298089528295",
       "peca": "duelo",
       "views": 257,
-      "coletado_em": "2026-12-02T08:00:00-03:00",
-      "fonte": "Meta Business Suite / Chrome, coluna Visualizações por publicação; coleta 02/12/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "Meta Business Suite / Chrome, Publicados > coluna Visualizações, leitura03/12/2026; ID da linha visível, fotos de perfil/capa excluídas."
     },
     {
       "rede": "Instagram",
       "id": "17914238157490249",
       "peca": "nmp-categorias",
       "views": 97,
-      "coletado_em": "2026-12-02T08:00:00-03:00",
-      "fonte": "Meta Business Suite / Chrome, coluna Visualizações por publicação; coleta 02/12/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "Meta Business Suite / Chrome, Publicados > coluna Visualizações, leitura03/12/2026; ID da linha visível, fotos de perfil/capa excluídas."
     },
     {
       "rede": "Facebook",
       "id": "122106207861528295",
       "peca": "nmp-categorias",
       "views": 539,
-      "coletado_em": "2026-12-02T08:00:00-03:00",
-      "fonte": "Meta Business Suite / Chrome, coluna Visualizações por publicação; coleta 02/12/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "Meta Business Suite / Chrome, Publicados > coluna Visualizações, leitura03/12/2026; ID da linha visível, fotos de perfil/capa excluídas."
     },
     {
       "rede": "Instagram",
       "id": "18123927829955477",
       "peca": "cabe",
       "views": 177,
-      "coletado_em": "2026-12-02T08:00:00-03:00",
-      "fonte": "Meta Business Suite / Chrome, coluna Visualizações por publicação; coleta 02/12/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "Meta Business Suite / Chrome, Publicados > coluna Visualizações, leitura03/12/2026; ID da linha visível, fotos de perfil/capa excluídas."
     },
     {
       "rede": "Facebook",
       "id": "122105857749528295",
       "peca": "cabe",
       "views": 187,
-      "coletado_em": "2026-12-02T08:00:00-03:00",
-      "fonte": "Meta Business Suite / Chrome, coluna Visualizações por publicação; coleta 02/12/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "Meta Business Suite / Chrome, Publicados > coluna Visualizações, leitura03/12/2026; ID da linha visível, fotos de perfil/capa excluídas."
     },
     {
       "rede": "Instagram",
       "id": "18091462496251115",
       "peca": "cosplay",
       "views": 206,
-      "coletado_em": "2026-12-02T08:00:00-03:00",
-      "fonte": "Meta Business Suite / Chrome, coluna Visualizações por publicação; coleta 02/12/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "Meta Business Suite / Chrome, Publicados > coluna Visualizações, leitura03/12/2026; ID da linha visível, fotos de perfil/capa excluídas."
     },
     {
       "rede": "Facebook",
       "id": "122105717595528295",
       "peca": "cosplay",
       "views": 257,
-      "coletado_em": "2026-12-02T08:00:00-03:00",
-      "fonte": "Meta Business Suite / Chrome, coluna Visualizações por publicação; coleta 02/12/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "Meta Business Suite / Chrome, Publicados > coluna Visualizações, leitura03/12/2026; ID da linha visível, fotos de perfil/capa excluídas."
     },
     {
       "rede": "Instagram",
       "id": "18571882300077006",
       "peca": "marte",
       "views": 1004,
-      "coletado_em": "2026-12-02T08:00:00-03:00",
-      "fonte": "Meta Business Suite / Chrome, coluna Visualizações por publicação; coleta 02/12/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "Meta Business Suite / Chrome, Publicados > coluna Visualizações, leitura03/12/2026; ID da linha visível, fotos de perfil/capa excluídas."
     },
     {
       "rede": "Facebook",
       "id": "122105717313528295",
       "peca": "marte",
       "views": 206,
-      "coletado_em": "2026-12-02T08:00:00-03:00",
-      "fonte": "Meta Business Suite / Chrome, coluna Visualizações por publicação; coleta 02/12/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "Meta Business Suite / Chrome, Publicados > coluna Visualizações, leitura03/12/2026; ID da linha visível, fotos de perfil/capa excluídas."
     },
     {
       "rede": "Instagram",
       "id": "17935702491142397",
       "peca": "falta-uma",
       "views": 1328,
-      "coletado_em": "2026-12-02T08:00:00-03:00",
-      "fonte": "Meta Business Suite / Chrome, coluna Visualizações por publicação; coleta 02/12/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "Meta Business Suite / Chrome, Publicados > coluna Visualizações, leitura03/12/2026; ID da linha visível, fotos de perfil/capa excluídas."
     },
     {
       "rede": "Facebook",
       "id": "122105351043528295",
       "peca": "falta-uma",
       "views": 249,
-      "coletado_em": "2026-12-02T08:00:00-03:00",
-      "fonte": "Meta Business Suite / Chrome, coluna Visualizações por publicação; coleta 02/12/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "Meta Business Suite / Chrome, Publicados > coluna Visualizações, leitura03/12/2026; ID da linha visível, fotos de perfil/capa excluídas."
     },
     {
       "rede": "Instagram",
       "id": "18175404253456176",
       "peca": "alivio",
       "views": 451,
-      "coletado_em": "2026-12-02T08:00:00-03:00",
-      "fonte": "Meta Business Suite / Chrome, coluna Visualizações por publicação; coleta 02/12/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "Meta Business Suite / Chrome, Publicados > coluna Visualizações, leitura03/12/2026; ID da linha visível, fotos de perfil/capa excluídas."
     },
     {
       "rede": "Facebook",
       "id": "122105273271528295",
       "peca": "alivio",
       "views": 226,
-      "coletado_em": "2026-12-02T08:00:00-03:00",
-      "fonte": "Meta Business Suite / Chrome, coluna Visualizações por publicação; coleta 02/12/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "Meta Business Suite / Chrome, Publicados > coluna Visualizações, leitura03/12/2026; ID da linha visível, fotos de perfil/capa excluídas."
     },
     {
       "rede": "Instagram",
       "id": "18131580550826621",
       "peca": "nmp-f14",
       "views": 84,
-      "coletado_em": "2026-12-02T08:00:00-03:00",
-      "fonte": "Meta Business Suite / Chrome, coluna Visualizações por publicação; coleta 02/12/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "Meta Business Suite / Chrome, Publicados > coluna Visualizações, leitura03/12/2026; ID da linha visível, fotos de perfil/capa excluídas."
     },
     {
       "rede": "Facebook",
       "id": "122105078277528295",
       "peca": "nmp-f14",
       "views": 242,
-      "coletado_em": "2026-12-02T08:00:00-03:00",
-      "fonte": "Meta Business Suite / Chrome, coluna Visualizações por publicação; coleta 02/12/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "Meta Business Suite / Chrome, Publicados > coluna Visualizações, leitura03/12/2026; ID da linha visível, fotos de perfil/capa excluídas."
     },
     {
       "rede": "Instagram",
       "id": "18042483767643773",
       "peca": "goiabada",
       "views": 80,
-      "coletado_em": "2026-12-02T08:00:00-03:00",
-      "fonte": "Meta Business Suite / Chrome, coluna Visualizações por publicação; coleta 02/12/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "Meta Business Suite / Chrome, Publicados > coluna Visualizações, leitura03/12/2026; ID da linha visível, fotos de perfil/capa excluídas."
     },
     {
       "rede": "Facebook",
       "id": "122104361409528295",
       "peca": "goiabada",
       "views": 660,
-      "coletado_em": "2026-12-02T08:00:00-03:00",
-      "fonte": "Meta Business Suite / Chrome, coluna Visualizações por publicação; coleta 02/12/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "Meta Business Suite / Chrome, Publicados > coluna Visualizações, leitura03/12/2026; ID da linha visível, fotos de perfil/capa excluídas."
     },
     {
       "rede": "Meta (IG+FB)",
@@ -1329,808 +1353,808 @@
       "id": "18415217704089505",
       "peca": "atlas-gameplay",
       "views": 114,
-      "coletado_em": "2026-12-02T08:00:00-03:00",
-      "fonte": "Meta Business Suite / Chrome, coluna Visualizações por publicação; coleta 02/12/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "Meta Business Suite / Chrome, Publicados > coluna Visualizações, leitura03/12/2026; ID da linha visível, fotos de perfil/capa excluídas."
     },
     {
       "rede": "Facebook",
       "id": "122103297687528295",
       "peca": "atlas-gameplay",
       "views": 254,
-      "coletado_em": "2026-12-02T08:00:00-03:00",
-      "fonte": "Meta Business Suite / Chrome, coluna Visualizações por publicação; coleta 02/12/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "Meta Business Suite / Chrome, Publicados > coluna Visualizações, leitura03/12/2026; ID da linha visível, fotos de perfil/capa excluídas."
     },
     {
       "rede": "Instagram",
       "id": "17910333225569598",
       "peca": "gato",
       "views": 402,
-      "coletado_em": "2026-12-02T08:00:00-03:00",
-      "fonte": "Meta Business Suite / Chrome, coluna Visualizações por publicação; coleta 02/12/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "Meta Business Suite / Chrome, Publicados > coluna Visualizações, leitura03/12/2026; ID da linha visível, fotos de perfil/capa excluídas."
     },
     {
       "rede": "Facebook",
       "id": "122102985075528295",
       "peca": "gato",
       "views": 247,
-      "coletado_em": "2026-12-02T08:00:00-03:00",
-      "fonte": "Meta Business Suite / Chrome, coluna Visualizações por publicação; coleta 02/12/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "Meta Business Suite / Chrome, Publicados > coluna Visualizações, leitura03/12/2026; ID da linha visível, fotos de perfil/capa excluídas."
     },
     {
       "rede": "Instagram",
       "id": "18142636468618256",
       "peca": "tres-linhas",
       "views": 412,
-      "coletado_em": "2026-12-02T08:00:00-03:00",
-      "fonte": "Meta Business Suite / Chrome, coluna Visualizações por publicação; coleta 02/12/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "Meta Business Suite / Chrome, Publicados > coluna Visualizações, leitura03/12/2026; ID da linha visível, fotos de perfil/capa excluídas."
     },
     {
       "rede": "Facebook",
       "id": "122102254581528295",
       "peca": "tres-linhas",
       "views": 277,
-      "coletado_em": "2026-12-02T08:00:00-03:00",
-      "fonte": "Meta Business Suite / Chrome, coluna Visualizações por publicação; coleta 02/12/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "Meta Business Suite / Chrome, Publicados > coluna Visualizações, leitura03/12/2026; ID da linha visível, fotos de perfil/capa excluídas."
     },
     {
       "rede": "Instagram",
       "id": "17957050485272631",
       "peca": "teaser-cacada-01",
       "views": 370,
-      "coletado_em": "2026-12-02T08:00:00-03:00",
-      "fonte": "Meta Business Suite / Chrome, coluna Visualizações por publicação; coleta 02/12/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "Meta Business Suite / Chrome, Publicados > coluna Visualizações, leitura03/12/2026; ID da linha visível, fotos de perfil/capa excluídas."
     },
     {
       "rede": "Instagram",
       "id": "18113552996611203",
       "peca": "base",
       "views": 161,
-      "coletado_em": "2026-12-02T08:00:00-03:00",
-      "fonte": "Meta Business Suite / Chrome, coluna Visualizações por publicação; coleta 02/12/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "Meta Business Suite / Chrome, Publicados > coluna Visualizações, leitura03/12/2026; ID da linha visível, fotos de perfil/capa excluídas."
     },
     {
       "rede": "Facebook",
       "id": "122101363233528295",
       "peca": "base",
       "views": 228,
-      "coletado_em": "2026-12-02T08:00:00-03:00",
-      "fonte": "Meta Business Suite / Chrome, coluna Visualizações por publicação; coleta 02/12/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "Meta Business Suite / Chrome, Publicados > coluna Visualizações, leitura03/12/2026; ID da linha visível, fotos de perfil/capa excluídas."
     },
     {
       "rede": "Instagram",
       "id": "18638348263018376",
       "peca": "dourado-original",
       "views": 197,
-      "coletado_em": "2026-12-02T08:00:00-03:00",
-      "fonte": "Meta Business Suite / Chrome, coluna Visualizações por publicação; coleta 02/12/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "Meta Business Suite / Chrome, Publicados > coluna Visualizações, leitura03/12/2026; ID da linha visível, fotos de perfil/capa excluídas."
     },
     {
       "rede": "Facebook",
       "id": "122100584787528295",
       "peca": "dourado-original",
       "views": 256,
-      "coletado_em": "2026-12-02T08:00:00-03:00",
-      "fonte": "Meta Business Suite / Chrome, coluna Visualizações por publicação; coleta 02/12/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "Meta Business Suite / Chrome, Publicados > coluna Visualizações, leitura03/12/2026; ID da linha visível, fotos de perfil/capa excluídas."
     },
     {
       "rede": "Instagram",
       "id": "17927956797430912",
       "peca": "fase1",
       "views": 87,
-      "coletado_em": "2026-12-02T08:00:00-03:00",
-      "fonte": "Meta Business Suite / Chrome, coluna Visualizações por publicação; coleta 02/12/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "Meta Business Suite / Chrome, Publicados > coluna Visualizações, leitura03/12/2026; ID da linha visível, fotos de perfil/capa excluídas."
     },
     {
       "rede": "Facebook",
       "id": "122098924569528295",
       "peca": "fase1",
       "views": 189,
-      "coletado_em": "2026-12-02T08:00:00-03:00",
-      "fonte": "Meta Business Suite / Chrome, coluna Visualizações por publicação; coleta 02/12/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "Meta Business Suite / Chrome, Publicados > coluna Visualizações, leitura03/12/2026; ID da linha visível, fotos de perfil/capa excluídas."
     },
     {
       "rede": "YouTube",
       "id": "61a2W0ggt30",
       "peca": "mda-ultima-narrado",
       "views": 1463,
-      "coletado_em": "2026-12-02T08:00:00-03:00",
-      "fonte": "YouTube Studio / Chrome, Conteúdo > Shorts, coluna Visualizações; coleta 02/12/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "YouTube Studio / Chrome, Conteúdo > Shorts, coluna Visualizações, leitura03/12/2026. Somente Público/Publicado; programados e privados excluídos."
     },
     {
       "rede": "YouTube",
       "id": "7GgB3m_R98Q",
       "peca": "hist-mda-video",
       "views": 1248,
-      "coletado_em": "2026-12-02T08:00:00-03:00",
-      "fonte": "YouTube Studio / Chrome, Conteúdo > Shorts, coluna Visualizações; coleta 02/12/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "YouTube Studio / Chrome, Conteúdo > Shorts, coluna Visualizações, leitura03/12/2026. Somente Público/Publicado; programados e privados excluídos."
     },
     {
       "rede": "YouTube",
       "id": "GI5qLfTQjko",
       "peca": "mda-narrado-nostalgia",
       "views": 1372,
-      "coletado_em": "2026-12-02T08:00:00-03:00",
-      "fonte": "YouTube Studio / Chrome, Conteúdo > Shorts, coluna Visualizações; coleta 02/12/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "YouTube Studio / Chrome, Conteúdo > Shorts, coluna Visualizações, leitura03/12/2026. Somente Público/Publicado; programados e privados excluídos."
     },
     {
       "rede": "YouTube",
       "id": "ML_aoTDxLGk",
       "peca": "cacada-divida",
       "views": 334,
-      "coletado_em": "2026-12-02T08:00:00-03:00",
-      "fonte": "YouTube Studio / Chrome, Conteúdo > Shorts, coluna Visualizações; coleta 02/12/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "YouTube Studio / Chrome, Conteúdo > Shorts, coluna Visualizações, leitura03/12/2026. Somente Público/Publicado; programados e privados excluídos."
     },
     {
       "rede": "YouTube",
       "id": "ZghiSlqXnxU",
       "peca": "astro-bh",
       "views": 76,
-      "coletado_em": "2026-12-02T08:00:00-03:00",
-      "fonte": "YouTube Studio / Chrome, Conteúdo > Shorts, coluna Visualizações; coleta 02/12/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "YouTube Studio / Chrome, Conteúdo > Shorts, coluna Visualizações, leitura03/12/2026. Somente Público/Publicado; programados e privados excluídos."
     },
     {
       "rede": "YouTube",
       "id": "L_hmTh_z220",
       "peca": "atlas-ordem",
       "views": 117,
-      "coletado_em": "2026-12-02T08:00:00-03:00",
-      "fonte": "YouTube Studio / Chrome, Conteúdo > Shorts, coluna Visualizações; coleta 02/12/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "YouTube Studio / Chrome, Conteúdo > Shorts, coluna Visualizações, leitura03/12/2026. Somente Público/Publicado; programados e privados excluídos."
     },
     {
       "rede": "YouTube",
       "id": "3E54ccEtAwc",
       "peca": "encaixa-marte-narrado",
       "views": 312,
-      "coletado_em": "2026-12-02T08:00:00-03:00",
-      "fonte": "YouTube Studio / Chrome, Conteúdo > Shorts, coluna Visualizações; coleta 02/12/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "YouTube Studio / Chrome, Conteúdo > Shorts, coluna Visualizações, leitura03/12/2026. Somente Público/Publicado; programados e privados excluídos."
     },
     {
       "rede": "YouTube",
       "id": "5vGpeAiecSI",
       "peca": "pp-narrado",
       "views": 30,
-      "coletado_em": "2026-12-02T08:00:00-03:00",
-      "fonte": "YouTube Studio / Chrome, Conteúdo > Shorts, coluna Visualizações; coleta 02/12/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "YouTube Studio / Chrome, Conteúdo > Shorts, coluna Visualizações, leitura03/12/2026. Somente Público/Publicado; programados e privados excluídos."
     },
     {
       "rede": "YouTube",
       "id": "VAfTPhIWiXE",
       "peca": "cacada-so-atirar",
       "views": 61,
-      "coletado_em": "2026-12-02T08:00:00-03:00",
-      "fonte": "YouTube Studio / Chrome, Conteúdo > Shorts, coluna Visualizações; coleta 02/12/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "YouTube Studio / Chrome, Conteúdo > Shorts, coluna Visualizações, leitura03/12/2026. Somente Público/Publicado; programados e privados excluídos."
     },
     {
       "rede": "YouTube",
       "id": "wdKQ4v8jBK8",
       "peca": "anti-brainrot",
       "views": 52,
-      "coletado_em": "2026-12-02T08:00:00-03:00",
-      "fonte": "YouTube Studio / Chrome, Conteúdo > Shorts, coluna Visualizações; coleta 02/12/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "YouTube Studio / Chrome, Conteúdo > Shorts, coluna Visualizações, leitura03/12/2026. Somente Público/Publicado; programados e privados excluídos."
     },
     {
       "rede": "YouTube",
       "id": "npAI43RR8EE",
       "peca": "nmp-narrado",
       "views": 548,
-      "coletado_em": "2026-12-02T08:00:00-03:00",
-      "fonte": "YouTube Studio / Chrome, Conteúdo > Shorts, coluna Visualizações; coleta 02/12/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "YouTube Studio / Chrome, Conteúdo > Shorts, coluna Visualizações, leitura03/12/2026. Somente Público/Publicado; programados e privados excluídos."
     },
     {
       "rede": "YouTube",
       "id": "rMk0ImDCxi4",
       "peca": "cacada-lancamento",
       "views": 74,
-      "coletado_em": "2026-12-02T08:00:00-03:00",
-      "fonte": "YouTube Studio / Chrome, Conteúdo > Shorts, coluna Visualizações; coleta 02/12/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "YouTube Studio / Chrome, Conteúdo > Shorts, coluna Visualizações, leitura03/12/2026. Somente Público/Publicado; programados e privados excluídos."
     },
     {
       "rede": "YouTube",
       "id": "IjOwVs0Dfyo",
       "peca": "atlas-lancamento",
       "views": 48,
-      "coletado_em": "2026-12-02T08:00:00-03:00",
-      "fonte": "YouTube Studio / Chrome, Conteúdo > Shorts, coluna Visualizações; coleta 02/12/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "YouTube Studio / Chrome, Conteúdo > Shorts, coluna Visualizações, leitura03/12/2026. Somente Público/Publicado; programados e privados excluídos."
     },
     {
       "rede": "YouTube",
       "id": "aoBtnIup2wM",
       "peca": "mda-frase-passado",
       "views": 236,
-      "coletado_em": "2026-12-02T08:00:00-03:00",
-      "fonte": "YouTube Studio / Chrome, Conteúdo > Shorts, coluna Visualizações; coleta 02/12/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "YouTube Studio / Chrome, Conteúdo > Shorts, coluna Visualizações, leitura03/12/2026. Somente Público/Publicado; programados e privados excluídos."
     },
     {
       "rede": "YouTube",
       "id": "C7GeQ_YNa3M",
       "peca": "cacada-historia-narrado",
       "views": 1000,
-      "coletado_em": "2026-12-02T08:00:00-03:00",
-      "fonte": "YouTube Studio / Chrome, Conteúdo > Shorts, coluna Visualizações; coleta 02/12/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "YouTube Studio / Chrome, Conteúdo > Shorts, coluna Visualizações, leitura03/12/2026. Somente Público/Publicado; programados e privados excluídos."
     },
     {
       "rede": "YouTube",
       "id": "Uxs2QehQXyM",
       "peca": "astro-lancamento",
       "views": 17,
-      "coletado_em": "2026-12-02T08:00:00-03:00",
-      "fonte": "YouTube Studio / Chrome, Conteúdo > Shorts, coluna Visualizações; coleta 02/12/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "YouTube Studio / Chrome, Conteúdo > Shorts, coluna Visualizações, leitura03/12/2026. Somente Público/Publicado; programados e privados excluídos."
     },
     {
       "rede": "YouTube",
       "id": "KGp1hMiTQ7s",
       "peca": "encaixa-escolha-coluna",
       "views": 112,
-      "coletado_em": "2026-12-02T08:00:00-03:00",
-      "fonte": "YouTube Studio / Chrome, Conteúdo > Shorts, coluna Visualizações; coleta 02/12/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "YouTube Studio / Chrome, Conteúdo > Shorts, coluna Visualizações, leitura03/12/2026. Somente Público/Publicado; programados e privados excluídos."
     },
     {
       "rede": "YouTube",
       "id": "Txbj0CU2RXU",
       "peca": "encaixa-pecas-vida",
       "views": 54,
-      "coletado_em": "2026-12-02T08:00:00-03:00",
-      "fonte": "YouTube Studio / Chrome, Conteúdo > Shorts, coluna Visualizações; coleta 02/12/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "YouTube Studio / Chrome, Conteúdo > Shorts, coluna Visualizações, leitura03/12/2026. Somente Público/Publicado; programados e privados excluídos."
     },
     {
       "rede": "YouTube",
       "id": "sDVKBdq_tsI",
       "peca": "pp-reflexos",
       "views": 127,
-      "coletado_em": "2026-12-02T08:00:00-03:00",
-      "fonte": "YouTube Studio / Chrome, Conteúdo > Shorts, coluna Visualizações; coleta 02/12/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "YouTube Studio / Chrome, Conteúdo > Shorts, coluna Visualizações, leitura03/12/2026. Somente Público/Publicado; programados e privados excluídos."
     },
     {
       "rede": "YouTube",
       "id": "5bC5-KlmdKE",
       "peca": "nmp-coisa-vo",
       "views": 1,
-      "coletado_em": "2026-12-02T08:00:00-03:00",
-      "fonte": "YouTube Studio / Chrome, Conteúdo > Shorts, coluna Visualizações; coleta 02/12/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "YouTube Studio / Chrome, Conteúdo > Shorts, coluna Visualizações, leitura03/12/2026. Somente Público/Publicado; programados e privados excluídos."
     },
     {
       "rede": "YouTube",
       "id": "f3wk-mj0JDw",
       "peca": "nmp-japao",
       "views": 1,
-      "coletado_em": "2026-12-02T08:00:00-03:00",
-      "fonte": "YouTube Studio / Chrome, Conteúdo > Shorts, coluna Visualizações; coleta 02/12/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "YouTube Studio / Chrome, Conteúdo > Shorts, coluna Visualizações, leitura03/12/2026. Somente Público/Publicado; programados e privados excluídos."
     },
     {
       "rede": "YouTube",
       "id": "KK-qjxGMf0g",
       "peca": "mda-brinquedo",
       "views": 28,
-      "coletado_em": "2026-12-02T08:00:00-03:00",
-      "fonte": "YouTube Studio / Chrome, Conteúdo > Shorts, coluna Visualizações; coleta 02/12/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "YouTube Studio / Chrome, Conteúdo > Shorts, coluna Visualizações, leitura03/12/2026. Somente Público/Publicado; programados e privados excluídos."
     },
     {
       "rede": "YouTube",
       "id": "_9qdkGpFfCk",
       "peca": "encaixa-tabuleiro-cheio",
       "views": 4,
-      "coletado_em": "2026-12-02T08:00:00-03:00",
-      "fonte": "YouTube Studio / Chrome, Conteúdo > Shorts, coluna Visualizações; coleta 02/12/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "YouTube Studio / Chrome, Conteúdo > Shorts, coluna Visualizações, leitura03/12/2026. Somente Público/Publicado; programados e privados excluídos."
     },
     {
       "rede": "YouTube",
       "id": "Xy-VSTTpcjY",
       "peca": "encaixa-escolha-3linhas",
       "views": 14,
-      "coletado_em": "2026-12-02T08:00:00-03:00",
-      "fonte": "YouTube Studio / Chrome, Conteúdo > Shorts, coluna Visualizações; coleta 02/12/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "YouTube Studio / Chrome, Conteúdo > Shorts, coluna Visualizações, leitura03/12/2026. Somente Público/Publicado; programados e privados excluídos."
     },
     {
       "rede": "YouTube",
       "id": "9tOEf-d61uw",
       "peca": "pp-orbita-pre",
       "views": 1,
-      "coletado_em": "2026-12-02T08:00:00-03:00",
-      "fonte": "YouTube Studio / Chrome, Conteúdo > Shorts, coluna Visualizações; coleta 02/12/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "YouTube Studio / Chrome, Conteúdo > Shorts, coluna Visualizações, leitura03/12/2026. Somente Público/Publicado; programados e privados excluídos."
     },
     {
       "rede": "YouTube",
       "id": "WlwLGiwVl8I",
       "peca": "relax",
       "views": 9,
-      "coletado_em": "2026-12-02T08:00:00-03:00",
-      "fonte": "YouTube Studio / Chrome, Conteúdo > Shorts, coluna Visualizações; coleta 02/12/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "YouTube Studio / Chrome, Conteúdo > Shorts, coluna Visualizações, leitura03/12/2026. Somente Público/Publicado; programados e privados excluídos."
     },
     {
       "rede": "YouTube",
       "id": "9LGHDQOkQ_8",
       "peca": "nostalgia-09",
       "views": 787,
-      "coletado_em": "2026-12-02T08:00:00-03:00",
-      "fonte": "YouTube Studio / Chrome, Conteúdo > Shorts, coluna Visualizações; coleta 02/12/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "YouTube Studio / Chrome, Conteúdo > Shorts, coluna Visualizações, leitura03/12/2026. Somente Público/Publicado; programados e privados excluídos."
     },
     {
       "rede": "YouTube",
       "id": "7fwbCxVqwC0",
       "peca": "atlas-sarah",
       "views": 39,
-      "coletado_em": "2026-12-02T08:00:00-03:00",
-      "fonte": "YouTube Studio / Chrome, Conteúdo > Shorts, coluna Visualizações; coleta 02/12/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "YouTube Studio / Chrome, Conteúdo > Shorts, coluna Visualizações, leitura03/12/2026. Somente Público/Publicado; programados e privados excluídos."
     },
     {
       "rede": "YouTube",
       "id": "8NvWQVp4Nyo",
       "peca": "marte",
       "views": 602,
-      "coletado_em": "2026-12-02T08:00:00-03:00",
-      "fonte": "YouTube Studio / Chrome, Conteúdo > Shorts, coluna Visualizações; coleta 02/12/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "YouTube Studio / Chrome, Conteúdo > Shorts, coluna Visualizações, leitura03/12/2026. Somente Público/Publicado; programados e privados excluídos."
     },
     {
       "rede": "YouTube",
       "id": "fgUSSqwSGrI",
       "peca": "teaser-cacada",
       "views": 87,
-      "coletado_em": "2026-12-02T08:00:00-03:00",
-      "fonte": "YouTube Studio / Chrome, Conteúdo > Shorts, coluna Visualizações; coleta 02/12/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "YouTube Studio / Chrome, Conteúdo > Shorts, coluna Visualizações, leitura03/12/2026. Somente Público/Publicado; programados e privados excluídos."
     },
     {
       "rede": "YouTube",
       "id": "bNEC0AtYdq0",
       "peca": "nmp-f14",
       "views": 48,
-      "coletado_em": "2026-12-02T08:00:00-03:00",
-      "fonte": "YouTube Studio / Chrome, Conteúdo > Shorts, coluna Visualizações; coleta 02/12/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "YouTube Studio / Chrome, Conteúdo > Shorts, coluna Visualizações, leitura03/12/2026. Somente Público/Publicado; programados e privados excluídos."
     },
     {
       "rede": "YouTube",
       "id": "VQQaEXot_og",
       "peca": "lua",
       "views": 155,
-      "coletado_em": "2026-12-02T08:00:00-03:00",
-      "fonte": "YouTube Studio / Chrome, Conteúdo > Shorts, coluna Visualizações; coleta 02/12/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "YouTube Studio / Chrome, Conteúdo > Shorts, coluna Visualizações, leitura03/12/2026. Somente Público/Publicado; programados e privados excluídos."
     },
     {
       "rede": "YouTube",
       "id": "bbrvoqQYJ-s",
       "peca": "nostalgia-07",
       "views": 421,
-      "coletado_em": "2026-12-02T08:00:00-03:00",
-      "fonte": "YouTube Studio / Chrome, Conteúdo > Shorts, coluna Visualizações; coleta 02/12/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "YouTube Studio / Chrome, Conteúdo > Shorts, coluna Visualizações, leitura03/12/2026. Somente Público/Publicado; programados e privados excluídos."
     },
     {
       "rede": "YouTube",
       "id": "OeyJqhzO7Nc",
       "peca": "pipo",
       "views": 377,
-      "coletado_em": "2026-12-02T08:00:00-03:00",
-      "fonte": "YouTube Studio / Chrome, Conteúdo > Shorts, coluna Visualizações; coleta 02/12/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "YouTube Studio / Chrome, Conteúdo > Shorts, coluna Visualizações, leitura03/12/2026. Somente Público/Publicado; programados e privados excluídos."
     },
     {
       "rede": "YouTube",
       "id": "cINH4H2Cf3Q",
       "peca": "duelo",
       "views": 88,
-      "coletado_em": "2026-12-02T08:00:00-03:00",
-      "fonte": "YouTube Studio / Chrome, Conteúdo > Shorts, coluna Visualizações; coleta 02/12/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "YouTube Studio / Chrome, Conteúdo > Shorts, coluna Visualizações, leitura03/12/2026. Somente Público/Publicado; programados e privados excluídos."
     },
     {
       "rede": "YouTube",
       "id": "gJn24CWmFmU",
       "peca": "nmp-categorias",
       "views": 25,
-      "coletado_em": "2026-12-02T08:00:00-03:00",
-      "fonte": "YouTube Studio / Chrome, Conteúdo > Shorts, coluna Visualizações; coleta 02/12/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "YouTube Studio / Chrome, Conteúdo > Shorts, coluna Visualizações, leitura03/12/2026. Somente Público/Publicado; programados e privados excluídos."
     },
     {
       "rede": "YouTube",
       "id": "RFNqVkXQTp8",
       "peca": "cabe",
       "views": 217,
-      "coletado_em": "2026-12-02T08:00:00-03:00",
-      "fonte": "YouTube Studio / Chrome, Conteúdo > Shorts, coluna Visualizações; coleta 02/12/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "YouTube Studio / Chrome, Conteúdo > Shorts, coluna Visualizações, leitura03/12/2026. Somente Público/Publicado; programados e privados excluídos."
     },
     {
       "rede": "YouTube",
       "id": "d2aR06c1IwU",
       "peca": "cosplay",
       "views": 43,
-      "coletado_em": "2026-12-02T08:00:00-03:00",
-      "fonte": "YouTube Studio / Chrome, Conteúdo > Shorts, coluna Visualizações; coleta 02/12/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "YouTube Studio / Chrome, Conteúdo > Shorts, coluna Visualizações, leitura03/12/2026. Somente Público/Publicado; programados e privados excluídos."
     },
     {
       "rede": "YouTube",
       "id": "qv0yMtyHTEk",
       "peca": "falta-uma",
       "views": 541,
-      "coletado_em": "2026-12-02T08:00:00-03:00",
-      "fonte": "YouTube Studio / Chrome, Conteúdo > Shorts, coluna Visualizações; coleta 02/12/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "YouTube Studio / Chrome, Conteúdo > Shorts, coluna Visualizações, leitura03/12/2026. Somente Público/Publicado; programados e privados excluídos."
     },
     {
       "rede": "YouTube",
       "id": "Pd6F1a15hto",
       "peca": "alivio",
       "views": 160,
-      "coletado_em": "2026-12-02T08:00:00-03:00",
-      "fonte": "YouTube Studio / Chrome, Conteúdo > Shorts, coluna Visualizações; coleta 02/12/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "YouTube Studio / Chrome, Conteúdo > Shorts, coluna Visualizações, leitura03/12/2026. Somente Público/Publicado; programados e privados excluídos."
     },
     {
       "rede": "YouTube",
       "id": "1mMVJSFGyms",
       "peca": "terra",
-      "views": 49,
-      "coletado_em": "2026-12-02T08:00:00-03:00",
-      "fonte": "YouTube Studio / Chrome, Conteúdo > Shorts, coluna Visualizações; coleta 02/12/2026"
+      "views": 50,
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "YouTube Studio / Chrome, Conteúdo > Shorts, coluna Visualizações, leitura03/12/2026. Somente Público/Publicado; programados e privados excluídos."
     },
     {
       "rede": "YouTube",
       "id": "xej7Ja_aTn4",
       "peca": "goiabada",
       "views": 194,
-      "coletado_em": "2026-12-02T08:00:00-03:00",
-      "fonte": "YouTube Studio / Chrome, Conteúdo > Shorts, coluna Visualizações; coleta 02/12/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "YouTube Studio / Chrome, Conteúdo > Shorts, coluna Visualizações, leitura03/12/2026. Somente Público/Publicado; programados e privados excluídos."
     },
     {
       "rede": "YouTube",
       "id": "jyRUo1_0q5Y",
       "peca": "react",
       "views": 1213,
-      "coletado_em": "2026-12-02T08:00:00-03:00",
-      "fonte": "YouTube Studio / Chrome, Conteúdo > Shorts, coluna Visualizações; coleta 02/12/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "YouTube Studio / Chrome, Conteúdo > Shorts, coluna Visualizações, leitura03/12/2026. Somente Público/Publicado; programados e privados excluídos."
     },
     {
       "rede": "YouTube",
       "id": "paTptAeeVy4",
       "peca": "tres-linhas",
       "views": 254,
-      "coletado_em": "2026-12-02T08:00:00-03:00",
-      "fonte": "YouTube Studio / Chrome, Conteúdo > Shorts, coluna Visualizações; coleta 02/12/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "YouTube Studio / Chrome, Conteúdo > Shorts, coluna Visualizações, leitura03/12/2026. Somente Público/Publicado; programados e privados excluídos."
     },
     {
       "rede": "YouTube",
       "id": "gCJGhbINH5k",
       "peca": "atlas-gameplay",
       "views": 164,
-      "coletado_em": "2026-12-02T08:00:00-03:00",
-      "fonte": "YouTube Studio / Chrome, Conteúdo > Shorts, coluna Visualizações; coleta 02/12/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "YouTube Studio / Chrome, Conteúdo > Shorts, coluna Visualizações, leitura03/12/2026. Somente Público/Publicado; programados e privados excluídos."
     },
     {
       "rede": "YouTube",
       "id": "GID44TyKCJo",
       "peca": "gato",
       "views": 1225,
-      "coletado_em": "2026-12-02T08:00:00-03:00",
-      "fonte": "YouTube Studio / Chrome, Conteúdo > Shorts, coluna Visualizações; coleta 02/12/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "YouTube Studio / Chrome, Conteúdo > Shorts, coluna Visualizações, leitura03/12/2026. Somente Público/Publicado; programados e privados excluídos."
     },
     {
       "rede": "YouTube",
       "id": "l_MMCuAePv0",
       "peca": "caranguejeira",
       "views": 78,
-      "coletado_em": "2026-12-02T08:00:00-03:00",
-      "fonte": "YouTube Studio / Chrome, Conteúdo > Shorts, coluna Visualizações; coleta 02/12/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "YouTube Studio / Chrome, Conteúdo > Shorts, coluna Visualizações, leitura03/12/2026. Somente Público/Publicado; programados e privados excluídos."
     },
     {
       "rede": "YouTube",
       "id": "2dMBRxaZzuU",
       "peca": "base",
       "views": 82,
-      "coletado_em": "2026-12-02T08:00:00-03:00",
-      "fonte": "YouTube Studio / Chrome, Conteúdo > Shorts, coluna Visualizações; coleta 02/12/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "YouTube Studio / Chrome, Conteúdo > Shorts, coluna Visualizações, leitura03/12/2026. Somente Público/Publicado; programados e privados excluídos."
     },
     {
       "rede": "YouTube",
       "id": "2t5McyAXXBY",
       "peca": "dourado-original",
       "views": 71,
-      "coletado_em": "2026-12-02T08:00:00-03:00",
-      "fonte": "YouTube Studio / Chrome, Conteúdo > Shorts, coluna Visualizações; coleta 02/12/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "YouTube Studio / Chrome, Conteúdo > Shorts, coluna Visualizações, leitura03/12/2026. Somente Público/Publicado; programados e privados excluídos."
     },
     {
       "rede": "YouTube",
       "id": "UpA8CNE2jT4",
       "peca": "fase1",
       "views": 59,
-      "coletado_em": "2026-12-02T08:00:00-03:00",
-      "fonte": "YouTube Studio / Chrome, Conteúdo > Shorts, coluna Visualizações; coleta 02/12/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "YouTube Studio / Chrome, Conteúdo > Shorts, coluna Visualizações, leitura03/12/2026. Somente Público/Publicado; programados e privados excluídos."
     },
     {
       "rede": "TikTok",
       "id": "7707996107363716372",
       "peca": "cacada-so-atirar",
       "views": 162,
-      "coletado_em": "2026-11-25T10:40:00-03:00",
-      "fonte": "TikTok Studio / Chrome, lista Publicações, contador cumulativo de Visualizações; coleta 25/11/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "TikTok Studio / Chrome, Publicações, coluna Visualizações, leitura03/12/2026; identificação por ID público."
     },
     {
       "rede": "TikTok",
       "id": "7707996760026762517",
       "peca": "anti-brainrot",
-      "views": 109,
-      "coletado_em": "2026-11-25T10:40:00-03:00",
-      "fonte": "TikTok Studio / Chrome, lista Publicações, contador cumulativo de Visualizações; coleta 25/11/2026"
+      "views": 110,
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "TikTok Studio / Chrome, Publicações, coluna Visualizações, leitura03/12/2026; identificação por ID público."
     },
     {
       "rede": "TikTok",
       "id": "7705531771789823238",
       "peca": "hist-mda-video",
       "views": 96,
-      "coletado_em": "2026-11-25T10:40:00-03:00",
-      "fonte": "TikTok Studio / Chrome, lista Publicações, contador cumulativo de Visualizações; coleta 25/11/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "TikTok Studio / Chrome, Publicações, coluna Visualizações, leitura03/12/2026; identificação por ID público."
     },
     {
       "rede": "TikTok",
       "id": "7705531426204110100",
       "peca": "mda-frase-passado",
       "views": 97,
-      "coletado_em": "2026-11-25T10:40:00-03:00",
-      "fonte": "TikTok Studio / Chrome, lista Publicações, contador cumulativo de Visualizações; coleta 25/11/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "TikTok Studio / Chrome, Publicações, coluna Visualizações, leitura03/12/2026; identificação por ID público."
     },
     {
       "rede": "TikTok",
       "id": "7705834589255666964",
       "peca": "encaixa-escolha-coluna",
       "views": 89,
-      "coletado_em": "2026-11-25T10:40:00-03:00",
-      "fonte": "TikTok Studio / Chrome, lista Publicações, contador cumulativo de Visualizações; coleta 25/11/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "TikTok Studio / Chrome, Publicações, coluna Visualizações, leitura03/12/2026; identificação por ID público."
     },
     {
       "rede": "TikTok",
       "id": "7705833973888453909",
       "peca": "mda-tt-ultima",
-      "views": 92,
-      "coletado_em": "2026-11-25T10:40:00-03:00",
-      "fonte": "TikTok Studio / Chrome, lista Publicações, contador cumulativo de Visualizações; coleta 25/11/2026"
+      "views": 94,
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "TikTok Studio / Chrome, Publicações, coluna Visualizações, leitura03/12/2026; identificação por ID público."
     },
     {
       "rede": "TikTok",
       "id": "7706522208474287380",
       "peca": "pp-reflexos",
       "views": 84,
-      "coletado_em": "2026-11-25T10:40:00-03:00",
-      "fonte": "TikTok Studio / Chrome, lista Publicações, contador cumulativo de Visualizações; coleta 25/11/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "TikTok Studio / Chrome, Publicações, coluna Visualizações, leitura03/12/2026; identificação por ID público."
     },
     {
       "rede": "TikTok",
       "id": "7705084505954012436",
       "peca": "nmp-coisa-vo",
       "views": 90,
-      "coletado_em": "2026-11-25T10:40:00-03:00",
-      "fonte": "TikTok Studio / Chrome, lista Publicações, contador cumulativo de Visualizações; coleta 25/11/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "TikTok Studio / Chrome, Publicações, coluna Visualizações, leitura03/12/2026; identificação por ID público."
     },
     {
       "rede": "TikTok",
       "id": "7704906528364514567",
       "peca": "nmp-japao",
       "views": 98,
-      "coletado_em": "2026-11-25T10:40:00-03:00",
-      "fonte": "TikTok Studio / Chrome, lista Publicações, contador cumulativo de Visualizações; coleta 25/11/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "TikTok Studio / Chrome, Publicações, coluna Visualizações, leitura03/12/2026; identificação por ID público."
     },
     {
       "rede": "TikTok",
       "id": "7705084175950368020",
       "peca": "encaixa-tabuleiro-cheio",
-      "views": 99,
-      "coletado_em": "2026-11-25T10:40:00-03:00",
-      "fonte": "TikTok Studio / Chrome, lista Publicações, contador cumulativo de Visualizações; coleta 25/11/2026"
+      "views": 100,
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "TikTok Studio / Chrome, Publicações, coluna Visualizações, leitura03/12/2026; identificação por ID público."
     },
     {
       "rede": "TikTok",
       "id": "7704906041472978184",
       "peca": "encaixa-escolha-3linhas",
       "views": 94,
-      "coletado_em": "2026-11-25T10:40:00-03:00",
-      "fonte": "TikTok Studio / Chrome, lista Publicações, contador cumulativo de Visualizações; coleta 25/11/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "TikTok Studio / Chrome, Publicações, coluna Visualizações, leitura03/12/2026; identificação por ID público."
     },
     {
       "rede": "TikTok",
       "id": "7705910719891508500",
       "peca": "pp-orbita-pre",
       "views": 91,
-      "coletado_em": "2026-11-25T10:40:00-03:00",
-      "fonte": "TikTok Studio / Chrome, lista Publicações, contador cumulativo de Visualizações; coleta 25/11/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "TikTok Studio / Chrome, Publicações, coluna Visualizações, leitura03/12/2026; identificação por ID público."
     },
     {
       "rede": "TikTok",
       "id": "7705083724186127637",
       "peca": "relax",
       "views": 87,
-      "coletado_em": "2026-11-25T10:40:00-03:00",
-      "fonte": "TikTok Studio / Chrome, lista Publicações, contador cumulativo de Visualizações; coleta 25/11/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "TikTok Studio / Chrome, Publicações, coluna Visualizações, leitura03/12/2026; identificação por ID público."
     },
     {
       "rede": "TikTok",
       "id": "7703231380792020276",
       "peca": "nostalgia-09",
       "views": 0,
-      "coletado_em": "2026-11-25T10:40:00-03:00",
-      "fonte": "TikTok Studio / Chrome, lista Publicações, contador cumulativo de Visualizações; coleta 25/11/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "TikTok Studio / Chrome, Publicações, coluna Visualizações, leitura03/12/2026; identificação por ID público."
     },
     {
       "rede": "TikTok",
       "id": "7703656897664126228",
       "peca": "nmp-f14",
       "views": 0,
-      "coletado_em": "2026-11-25T10:40:00-03:00",
-      "fonte": "TikTok Studio / Chrome, lista Publicações, contador cumulativo de Visualizações; coleta 25/11/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "TikTok Studio / Chrome, Publicações, coluna Visualizações, leitura03/12/2026; identificação por ID público."
     },
     {
       "rede": "TikTok",
       "id": "7703236982264106261",
       "peca": "teaser-cacada",
       "views": 1,
-      "coletado_em": "2026-11-25T10:40:00-03:00",
-      "fonte": "TikTok Studio / Chrome, lista Publicações, contador cumulativo de Visualizações; coleta 25/11/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "TikTok Studio / Chrome, Publicações, coluna Visualizações, leitura03/12/2026; identificação por ID público."
     },
     {
       "rede": "TikTok",
       "id": "7704066836438060309",
       "peca": "dourado-b",
       "views": 0,
-      "coletado_em": "2026-11-25T10:40:00-03:00",
-      "fonte": "TikTok Studio / Chrome, lista Publicações, contador cumulativo de Visualizações; coleta 25/11/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "TikTok Studio / Chrome, Publicações, coluna Visualizações, leitura03/12/2026; identificação por ID público."
     },
     {
       "rede": "TikTok",
       "id": "7703999521696582933",
       "peca": "marte",
       "views": 0,
-      "coletado_em": "2026-11-25T10:40:00-03:00",
-      "fonte": "TikTok Studio / Chrome, lista Publicações, contador cumulativo de Visualizações; coleta 25/11/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "TikTok Studio / Chrome, Publicações, coluna Visualizações, leitura03/12/2026; identificação por ID público."
     },
     {
       "rede": "TikTok",
       "id": "7702969648098200850",
       "peca": "lua",
-      "views": 114,
-      "coletado_em": "2026-11-25T10:40:00-03:00",
-      "fonte": "TikTok Studio / Chrome, lista Publicações, contador cumulativo de Visualizações; coleta 25/11/2026"
+      "views": 116,
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "TikTok Studio / Chrome, Publicações, coluna Visualizações, leitura03/12/2026; identificação por ID público."
     },
     {
       "rede": "TikTok",
       "id": "7704066356097879317",
       "peca": "dourado-a",
       "views": 0,
-      "coletado_em": "2026-11-25T10:40:00-03:00",
-      "fonte": "TikTok Studio / Chrome, lista Publicações, contador cumulativo de Visualizações; coleta 25/11/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "TikTok Studio / Chrome, Publicações, coluna Visualizações, leitura03/12/2026; identificação por ID público."
     },
     {
       "rede": "TikTok",
       "id": "7704859862492007686",
       "peca": "nostalgia-07",
       "views": 178,
-      "coletado_em": "2026-11-25T10:40:00-03:00",
-      "fonte": "TikTok Studio / Chrome, lista Publicações, contador cumulativo de Visualizações; coleta 25/11/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "TikTok Studio / Chrome, Publicações, coluna Visualizações, leitura03/12/2026; identificação por ID público."
     },
     {
       "rede": "TikTok",
       "id": "7702558427104447752",
       "peca": "pipo",
       "views": 0,
-      "coletado_em": "2026-11-25T10:40:00-03:00",
-      "fonte": "TikTok Studio / Chrome, lista Publicações, contador cumulativo de Visualizações; coleta 25/11/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "TikTok Studio / Chrome, Publicações, coluna Visualizações, leitura03/12/2026; identificação por ID público."
     },
     {
       "rede": "TikTok",
       "id": "7704533482743057716",
       "peca": "duelo",
-      "views": 85,
-      "coletado_em": "2026-11-25T10:40:00-03:00",
-      "fonte": "TikTok Studio / Chrome, lista Publicações, contador cumulativo de Visualizações; coleta 25/11/2026"
+      "views": 86,
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "TikTok Studio / Chrome, Publicações, coluna Visualizações, leitura03/12/2026; identificação por ID público."
     },
     {
       "rede": "TikTok",
       "id": "7702929050137808136",
       "peca": "nmp-categorias",
       "views": 86,
-      "coletado_em": "2026-11-25T10:40:00-03:00",
-      "fonte": "TikTok Studio / Chrome, lista Publicações, contador cumulativo de Visualizações; coleta 25/11/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "TikTok Studio / Chrome, Publicações, coluna Visualizações, leitura03/12/2026; identificação por ID público."
     },
     {
       "rede": "TikTok",
       "id": "7702968876685987078",
       "peca": "cabe",
       "views": 101,
-      "coletado_em": "2026-11-25T10:40:00-03:00",
-      "fonte": "TikTok Studio / Chrome, lista Publicações, contador cumulativo de Visualizações; coleta 25/11/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "TikTok Studio / Chrome, Publicações, coluna Visualizações, leitura03/12/2026; identificação por ID público."
     },
     {
       "rede": "TikTok",
       "id": "7704111430613749000",
       "peca": "cosplay",
       "views": 0,
-      "coletado_em": "2026-11-25T10:40:00-03:00",
-      "fonte": "TikTok Studio / Chrome, lista Publicações, contador cumulativo de Visualizações; coleta 25/11/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "TikTok Studio / Chrome, Publicações, coluna Visualizações, leitura03/12/2026; identificação por ID público."
     },
     {
       "rede": "TikTok",
       "id": "7702557662625713415",
       "peca": "falta-uma",
-      "views": 173,
-      "coletado_em": "2026-11-25T10:40:00-03:00",
-      "fonte": "TikTok Studio / Chrome, lista Publicações, contador cumulativo de Visualizações; coleta 25/11/2026"
+      "views": 174,
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "TikTok Studio / Chrome, Publicações, coluna Visualizações, leitura03/12/2026; identificação por ID público."
     },
     {
       "rede": "TikTok",
       "id": "7704050785633586452",
       "peca": "alivio",
       "views": 0,
-      "coletado_em": "2026-11-25T10:40:00-03:00",
-      "fonte": "TikTok Studio / Chrome, lista Publicações, contador cumulativo de Visualizações; coleta 25/11/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "TikTok Studio / Chrome, Publicações, coluna Visualizações, leitura03/12/2026; identificação por ID público."
     },
     {
       "rede": "TikTok",
       "id": "7702964868306980148",
       "peca": "terra",
       "views": 101,
-      "coletado_em": "2026-11-25T10:40:00-03:00",
-      "fonte": "TikTok Studio / Chrome, lista Publicações, contador cumulativo de Visualizações; coleta 25/11/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "TikTok Studio / Chrome, Publicações, coluna Visualizações, leitura03/12/2026; identificação por ID público."
     },
     {
       "rede": "TikTok",
       "id": "7702964098606189832",
       "peca": "goiabada",
       "views": 93,
-      "coletado_em": "2026-11-25T10:40:00-03:00",
-      "fonte": "TikTok Studio / Chrome, lista Publicações, contador cumulativo de Visualizações; coleta 25/11/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "TikTok Studio / Chrome, Publicações, coluna Visualizações, leitura03/12/2026; identificação por ID público."
     },
     {
       "rede": "TikTok",
       "id": "7703975589224615174",
       "peca": "react",
       "views": 0,
-      "coletado_em": "2026-11-25T10:40:00-03:00",
-      "fonte": "TikTok Studio / Chrome, lista Publicações, contador cumulativo de Visualizações; coleta 25/11/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "TikTok Studio / Chrome, Publicações, coluna Visualizações, leitura03/12/2026; identificação por ID público."
     },
     {
       "rede": "TikTok",
       "id": "7703656674594147590",
       "peca": "atlas-gameplay",
       "views": 1,
-      "coletado_em": "2026-11-25T10:40:00-03:00",
-      "fonte": "TikTok Studio / Chrome, lista Publicações, contador cumulativo de Visualizações; coleta 25/11/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "TikTok Studio / Chrome, Publicações, coluna Visualizações, leitura03/12/2026; identificação por ID público."
     },
     {
       "rede": "TikTok",
       "id": "7703568030206397716",
       "peca": "gato",
       "views": 1,
-      "coletado_em": "2026-11-25T10:40:00-03:00",
-      "fonte": "TikTok Studio / Chrome, lista Publicações, contador cumulativo de Visualizações; coleta 25/11/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "TikTok Studio / Chrome, Publicações, coluna Visualizações, leitura03/12/2026; identificação por ID público."
     },
     {
       "rede": "TikTok",
       "id": "7703230948262808853",
       "peca": "tres-linhas",
       "views": 0,
-      "coletado_em": "2026-11-25T10:40:00-03:00",
-      "fonte": "TikTok Studio / Chrome, lista Publicações, contador cumulativo de Visualizações; coleta 25/11/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "TikTok Studio / Chrome, Publicações, coluna Visualizações, leitura03/12/2026; identificação por ID público."
     },
     {
       "rede": "TikTok",
       "id": "7702949362279894279",
       "peca": "caranguejeira",
       "views": 133,
-      "coletado_em": "2026-11-25T10:40:00-03:00",
-      "fonte": "TikTok Studio / Chrome, lista Publicações, contador cumulativo de Visualizações; coleta 25/11/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "TikTok Studio / Chrome, Publicações, coluna Visualizações, leitura03/12/2026; identificação por ID público."
     },
     {
       "rede": "TikTok",
       "id": "7702926085545102600",
       "peca": "base",
       "views": 98,
-      "coletado_em": "2026-11-25T10:40:00-03:00",
-      "fonte": "TikTok Studio / Chrome, lista Publicações, contador cumulativo de Visualizações; coleta 25/11/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "TikTok Studio / Chrome, Publicações, coluna Visualizações, leitura03/12/2026; identificação por ID público."
     },
     {
       "rede": "TikTok",
       "id": "7702483822264339720",
       "peca": "dourado-original",
       "views": 89,
-      "coletado_em": "2026-11-25T10:40:00-03:00",
-      "fonte": "TikTok Studio / Chrome, lista Publicações, contador cumulativo de Visualizações; coleta 25/11/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "TikTok Studio / Chrome, Publicações, coluna Visualizações, leitura03/12/2026; identificação por ID público."
     },
     {
       "rede": "TikTok",
       "id": "7701506619842055445",
       "peca": "fase1",
       "views": 83,
-      "coletado_em": "2026-11-25T10:40:00-03:00",
-      "fonte": "TikTok Studio / Chrome, lista Publicações, contador cumulativo de Visualizações; coleta 25/11/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "TikTok Studio / Chrome, Publicações, coluna Visualizações, leitura03/12/2026; identificação por ID público."
     },
     {
       "rede": "YouTube",
@@ -2185,435 +2209,483 @@
       "id": "18162185428516000",
       "peca": "tafim-astro-bh",
       "views": 87,
-      "coletado_em": "2026-12-02T08:00:00-03:00",
-      "fonte": "Meta Business Suite / Chrome, coluna Visualizações por publicação; coleta 02/12/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "Meta Business Suite / Chrome, Publicados > coluna Visualizações, leitura03/12/2026; ID da linha visível, fotos de perfil/capa excluídas."
     },
     {
       "rede": "Facebook",
       "id": "122111663373528295",
       "peca": "tafim-astro-bh",
       "views": 157,
-      "coletado_em": "2026-12-02T08:00:00-03:00",
-      "fonte": "Meta Business Suite / Chrome, coluna Visualizações por publicação; coleta 02/12/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "Meta Business Suite / Chrome, Publicados > coluna Visualizações, leitura03/12/2026; ID da linha visível, fotos de perfil/capa excluídas."
     },
     {
       "rede": "Instagram",
       "id": "18077751191770046",
       "peca": "pp-meteoro",
       "views": 59,
-      "coletado_em": "2026-12-02T08:00:00-03:00",
-      "fonte": "Meta Business Suite / Chrome, coluna Visualizações por publicação; coleta 02/12/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "Meta Business Suite / Chrome, Publicados > coluna Visualizações, leitura03/12/2026; ID da linha visível, fotos de perfil/capa excluídas."
     },
     {
       "rede": "Facebook",
       "id": "122111584929528295",
       "peca": "pp-meteoro",
       "views": 5,
-      "coletado_em": "2026-12-02T08:00:00-03:00",
-      "fonte": "Meta Business Suite / Chrome, coluna Visualizações por publicação; coleta 02/12/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "Meta Business Suite / Chrome, Publicados > coluna Visualizações, leitura03/12/2026; ID da linha visível, fotos de perfil/capa excluídas."
     },
     {
       "rede": "YouTube",
       "id": "paZtjVsR7EM",
       "peca": "tafim-astro-bh",
       "views": 46,
-      "coletado_em": "2026-12-02T08:00:00-03:00",
-      "fonte": "YouTube Studio / Chrome, Conteúdo > Shorts, coluna Visualizações; coleta 02/12/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "YouTube Studio / Chrome, Conteúdo > Shorts, coluna Visualizações, leitura03/12/2026. Somente Público/Publicado; programados e privados excluídos."
     },
     {
       "rede": "YouTube",
       "id": "zz_1XKRk3h0",
       "peca": "pp-meteoro",
       "views": 76,
-      "coletado_em": "2026-12-02T08:00:00-03:00",
-      "fonte": "YouTube Studio / Chrome, Conteúdo > Shorts, coluna Visualizações; coleta 02/12/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "YouTube Studio / Chrome, Conteúdo > Shorts, coluna Visualizações, leitura03/12/2026. Somente Público/Publicado; programados e privados excluídos."
     },
     {
       "rede": "Instagram",
       "id": "18129001658310394",
       "peca": "l2-01-cacada-radio",
       "views": 147,
-      "coletado_em": "2026-12-02T08:00:00-03:00",
-      "fonte": "Meta Business Suite / Chrome, coluna Visualizações por publicação; coleta 02/12/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "Meta Business Suite / Chrome, Publicados > coluna Visualizações, leitura03/12/2026; ID da linha visível, fotos de perfil/capa excluídas."
     },
     {
       "rede": "Facebook",
       "id": "122111938803528295",
       "peca": "l2-01-cacada-radio",
       "views": 276,
-      "coletado_em": "2026-12-02T08:00:00-03:00",
-      "fonte": "Meta Business Suite / Chrome, coluna Visualizações por publicação; coleta 02/12/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "Meta Business Suite / Chrome, Publicados > coluna Visualizações, leitura03/12/2026; ID da linha visível, fotos de perfil/capa excluídas."
     },
     {
       "rede": "Instagram",
       "id": "18116759492602873",
       "peca": "enc-combo4",
       "views": 269,
-      "coletado_em": "2026-12-02T08:00:00-03:00",
-      "fonte": "Meta Business Suite / Chrome, coluna Visualizações por publicação; coleta 02/12/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "Meta Business Suite / Chrome, Publicados > coluna Visualizações, leitura03/12/2026; ID da linha visível, fotos de perfil/capa excluídas."
     },
     {
       "rede": "Facebook",
       "id": "122111845881528295",
       "peca": "enc-combo4",
       "views": 206,
-      "coletado_em": "2026-12-02T08:00:00-03:00",
-      "fonte": "Meta Business Suite / Chrome, coluna Visualizações por publicação; coleta 02/12/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "Meta Business Suite / Chrome, Publicados > coluna Visualizações, leitura03/12/2026; ID da linha visível, fotos de perfil/capa excluídas."
     },
     {
       "rede": "YouTube",
       "id": "Go_dT3zxKgc",
       "peca": "l2-01-cacada-radio",
       "views": 1090,
-      "coletado_em": "2026-12-02T08:00:00-03:00",
-      "fonte": "YouTube Studio / Chrome, Conteúdo > Shorts, coluna Visualizações; coleta 02/12/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "YouTube Studio / Chrome, Conteúdo > Shorts, coluna Visualizações, leitura03/12/2026. Somente Público/Publicado; programados e privados excluídos."
     },
     {
       "rede": "YouTube",
       "id": "5qXCtplsBmg",
       "peca": "enc-combo4",
       "views": 999,
-      "coletado_em": "2026-12-02T08:00:00-03:00",
-      "fonte": "YouTube Studio / Chrome, Conteúdo > Shorts, coluna Visualizações; coleta 02/12/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "YouTube Studio / Chrome, Conteúdo > Shorts, coluna Visualizações, leitura03/12/2026. Somente Público/Publicado; programados e privados excluídos."
     },
     {
       "rede": "Instagram",
       "id": "17969145294219307",
       "peca": "cacada-caranguejeira-narrado",
       "views": 136,
-      "coletado_em": "2026-12-02T08:00:00-03:00",
-      "fonte": "Meta Business Suite / Chrome, coluna Visualizações por publicação; coleta 02/12/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "Meta Business Suite / Chrome, Publicados > coluna Visualizações, leitura03/12/2026; ID da linha visível, fotos de perfil/capa excluídas."
     },
     {
       "rede": "Facebook",
       "id": "122112123795528295",
       "peca": "cacada-caranguejeira-narrado",
       "views": 209,
-      "coletado_em": "2026-12-02T08:00:00-03:00",
-      "fonte": "Meta Business Suite / Chrome, coluna Visualizações por publicação; coleta 02/12/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "Meta Business Suite / Chrome, Publicados > coluna Visualizações, leitura03/12/2026; ID da linha visível, fotos de perfil/capa excluídas."
     },
     {
       "rede": "YouTube",
       "id": "OkZM-TZB-ms",
       "peca": "cacada-caranguejeira-narrado",
       "views": 1221,
-      "coletado_em": "2026-12-02T08:00:00-03:00",
-      "fonte": "YouTube Studio / Chrome, Conteúdo > Shorts, coluna Visualizações; coleta 02/12/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "YouTube Studio / Chrome, Conteúdo > Shorts, coluna Visualizações, leitura03/12/2026. Somente Público/Publicado; programados e privados excluídos."
     },
     {
       "rede": "Instagram",
       "id": "18158436244540487",
       "peca": "tafim-nmp-categoria",
       "views": 36,
-      "coletado_em": "2026-12-02T08:00:00-03:00",
-      "fonte": "Meta Business Suite / Chrome, coluna Visualizações por publicação; coleta 02/12/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "Meta Business Suite / Chrome, Publicados > coluna Visualizações, leitura03/12/2026; ID da linha visível, fotos de perfil/capa excluídas."
     },
     {
       "rede": "Facebook",
       "id": "122112195609528295",
       "peca": "tafim-nmp-categoria",
-      "views": 225,
-      "coletado_em": "2026-12-02T08:00:00-03:00",
-      "fonte": "Meta Business Suite / Chrome, coluna Visualizações por publicação; coleta 02/12/2026"
+      "views": 226,
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "Meta Business Suite / Chrome, Publicados > coluna Visualizações, leitura03/12/2026; ID da linha visível, fotos de perfil/capa excluídas."
     },
     {
       "rede": "YouTube",
       "id": "cl14J2F2_Es",
       "peca": "tafim-nmp-categoria",
       "views": 47,
-      "coletado_em": "2026-12-02T08:00:00-03:00",
-      "fonte": "YouTube Studio / Chrome, Conteúdo > Shorts, coluna Visualizações; coleta 02/12/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "YouTube Studio / Chrome, Conteúdo > Shorts, coluna Visualizações, leitura03/12/2026. Somente Público/Publicado; programados e privados excluídos."
     },
     {
       "rede": "Instagram",
       "id": "18172641652479935",
       "peca": "nmp-peixes-rio-narrado",
       "views": 44,
-      "coletado_em": "2026-12-02T08:00:00-03:00",
-      "fonte": "Meta Business Suite / Chrome, coluna Visualizações por publicação; coleta 02/12/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "Meta Business Suite / Chrome, Publicados > coluna Visualizações, leitura03/12/2026; ID da linha visível, fotos de perfil/capa excluídas."
     },
     {
       "rede": "Facebook",
       "id": "122112449523528295",
       "peca": "nmp-peixes-rio-narrado",
       "views": 38,
-      "coletado_em": "2026-12-02T08:00:00-03:00",
-      "fonte": "Meta Business Suite / Chrome, coluna Visualizações por publicação; coleta 02/12/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "Meta Business Suite / Chrome, Publicados > coluna Visualizações, leitura03/12/2026; ID da linha visível, fotos de perfil/capa excluídas."
     },
     {
       "rede": "YouTube",
       "id": "_5yfTC9Z428",
       "peca": "nmp-peixes-rio-narrado",
       "views": 293,
-      "coletado_em": "2026-12-02T08:00:00-03:00",
-      "fonte": "YouTube Studio / Chrome, Conteúdo > Shorts, coluna Visualizações; coleta 02/12/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "YouTube Studio / Chrome, Conteúdo > Shorts, coluna Visualizações, leitura03/12/2026. Somente Público/Publicado; programados e privados excluídos."
     },
     {
       "rede": "Instagram",
       "id": "18650432350008073",
       "peca": "enc-avalanche-narrado",
       "views": 151,
-      "coletado_em": "2026-12-02T08:00:00-03:00",
-      "fonte": "Meta Business Suite / Chrome, coluna Visualizações por publicação; coleta 02/12/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "Meta Business Suite / Chrome, Publicados > coluna Visualizações, leitura03/12/2026; ID da linha visível, fotos de perfil/capa excluídas."
     },
     {
       "rede": "Facebook",
       "id": "122112521979528295",
       "peca": "enc-avalanche-narrado",
       "views": 212,
-      "coletado_em": "2026-12-02T08:00:00-03:00",
-      "fonte": "Meta Business Suite / Chrome, coluna Visualizações por publicação; coleta 02/12/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "Meta Business Suite / Chrome, Publicados > coluna Visualizações, leitura03/12/2026; ID da linha visível, fotos de perfil/capa excluídas."
     },
     {
       "rede": "YouTube",
       "id": "fWi6C6p9gj0",
       "peca": "enc-avalanche-narrado",
       "views": 295,
-      "coletado_em": "2026-12-02T08:00:00-03:00",
-      "fonte": "YouTube Studio / Chrome, Conteúdo > Shorts, coluna Visualizações; coleta 02/12/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "YouTube Studio / Chrome, Conteúdo > Shorts, coluna Visualizações, leitura03/12/2026. Somente Público/Publicado; programados e privados excluídos."
     },
     {
       "rede": "Instagram",
       "id": "18255905692310309",
       "peca": "tafim-enc-gelo",
       "views": 171,
-      "coletado_em": "2026-12-02T08:00:00-03:00",
-      "fonte": "Meta Business Suite / Chrome, coluna Visualizações por publicação; coleta 02/12/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "Meta Business Suite / Chrome, Publicados > coluna Visualizações, leitura03/12/2026; ID da linha visível, fotos de perfil/capa excluídas."
     },
     {
       "rede": "Facebook",
       "id": "122112764949528295",
       "peca": "tafim-enc-gelo",
       "views": 206,
-      "coletado_em": "2026-12-02T08:00:00-03:00",
-      "fonte": "Meta Business Suite / Chrome, coluna Visualizações por publicação; coleta 02/12/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "Meta Business Suite / Chrome, Publicados > coluna Visualizações, leitura03/12/2026; ID da linha visível, fotos de perfil/capa excluídas."
     },
     {
       "rede": "YouTube",
       "id": "b5-PHaSTUrA",
       "peca": "tafim-enc-gelo",
       "views": 943,
-      "coletado_em": "2026-12-02T08:00:00-03:00",
-      "fonte": "YouTube Studio / Chrome, Conteúdo > Shorts, coluna Visualizações; coleta 02/12/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "YouTube Studio / Chrome, Conteúdo > Shorts, coluna Visualizações, leitura03/12/2026. Somente Público/Publicado; programados e privados excluídos."
     },
     {
       "rede": "Instagram",
       "id": "18116605646154990",
       "peca": "tafim-pp-toque",
       "views": 132,
-      "coletado_em": "2026-12-02T08:00:00-03:00",
-      "fonte": "Meta Business Suite / Chrome, coluna Visualizações por publicação; coleta 02/12/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "Meta Business Suite / Chrome, Publicados > coluna Visualizações, leitura03/12/2026; ID da linha visível, fotos de perfil/capa excluídas."
     },
     {
       "rede": "Facebook",
       "id": "122112694677528295",
       "peca": "tafim-pp-toque",
       "views": 31,
-      "coletado_em": "2026-12-02T08:00:00-03:00",
-      "fonte": "Meta Business Suite / Chrome, coluna Visualizações por publicação; coleta 02/12/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "Meta Business Suite / Chrome, Publicados > coluna Visualizações, leitura03/12/2026; ID da linha visível, fotos de perfil/capa excluídas."
     },
     {
       "rede": "YouTube",
       "id": "FTpB5iQ6jqw",
       "peca": "tafim-pp-toque",
       "views": 232,
-      "coletado_em": "2026-12-02T08:00:00-03:00",
-      "fonte": "YouTube Studio / Chrome, Conteúdo > Shorts, coluna Visualizações; coleta 02/12/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "YouTube Studio / Chrome, Conteúdo > Shorts, coluna Visualizações, leitura03/12/2026. Somente Público/Publicado; programados e privados excluídos."
     },
     {
       "rede": "YouTube",
       "id": "ypygUxsaHhM",
       "peca": "l2-05-astro-animais",
       "views": 64,
-      "coletado_em": "2026-12-02T08:00:00-03:00",
-      "fonte": "YouTube Studio / Chrome, Conteúdo > Shorts, coluna Visualizações; coleta 02/12/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "YouTube Studio / Chrome, Conteúdo > Shorts, coluna Visualizações, leitura03/12/2026. Somente Público/Publicado; programados e privados excluídos."
     },
     {
       "rede": "Instagram",
       "id": "18110141762362397",
       "peca": "l2-05-astro-animais",
       "views": 152,
-      "coletado_em": "2026-12-02T08:00:00-03:00",
-      "fonte": "Meta Business Suite / Chrome, coluna Visualizações por publicação; coleta 02/12/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "Meta Business Suite / Chrome, Publicados > coluna Visualizações, leitura03/12/2026; ID da linha visível, fotos de perfil/capa excluídas."
     },
     {
       "rede": "Facebook",
       "id": "122113004001528295",
       "peca": "l2-05-astro-animais",
       "views": 223,
-      "coletado_em": "2026-12-02T08:00:00-03:00",
-      "fonte": "Meta Business Suite / Chrome, coluna Visualizações por publicação; coleta 02/12/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "Meta Business Suite / Chrome, Publicados > coluna Visualizações, leitura03/12/2026; ID da linha visível, fotos de perfil/capa excluídas."
     },
     {
       "rede": "YouTube",
       "id": "WVVi4bJzCkc",
       "peca": "jn-react-lancamento",
-      "views": 47,
-      "coletado_em": "2026-12-02T08:00:00-03:00",
-      "fonte": "YouTube Studio / Chrome, Conteúdo > Shorts, coluna Visualizações; coleta 02/12/2026"
+      "views": 49,
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "YouTube Studio / Chrome, Conteúdo > Shorts, coluna Visualizações, leitura03/12/2026. Somente Público/Publicado; programados e privados excluídos."
     },
     {
       "rede": "Instagram",
       "id": "18157286785530104",
       "peca": "jn-react-lancamento",
-      "views": 395,
-      "coletado_em": "2026-12-02T08:00:00-03:00",
-      "fonte": "Meta Business Suite / Chrome, coluna Visualizações por publicação; coleta 02/12/2026"
+      "views": 399,
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "Meta Business Suite / Chrome, Publicados > coluna Visualizações, leitura03/12/2026; ID da linha visível, fotos de perfil/capa excluídas."
     },
     {
       "rede": "Facebook",
       "id": "122112940473528295",
       "peca": "jn-react-lancamento",
       "views": 6,
-      "coletado_em": "2026-12-02T08:00:00-03:00",
-      "fonte": "Meta Business Suite / Chrome, coluna Visualizações por publicação; coleta 02/12/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "Meta Business Suite / Chrome, Publicados > coluna Visualizações, leitura03/12/2026; ID da linha visível, fotos de perfil/capa excluídas."
     },
     {
       "rede": "Instagram",
       "id": "18151089295533838",
       "peca": "tafim-mda-botoes",
       "views": 283,
-      "coletado_em": "2026-12-02T08:00:00-03:00",
-      "fonte": "Meta Business Suite / Chrome, coluna Visualizações por publicação; coleta 02/12/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "Meta Business Suite / Chrome, Publicados > coluna Visualizações, leitura03/12/2026; ID da linha visível, fotos de perfil/capa excluídas."
     },
     {
       "rede": "Facebook",
       "id": "122113240827528295",
       "peca": "tafim-mda-botoes",
       "views": 121,
-      "coletado_em": "2026-12-02T08:00:00-03:00",
-      "fonte": "Meta Business Suite / Chrome, coluna Visualizações por publicação; coleta 02/12/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "Meta Business Suite / Chrome, Publicados > coluna Visualizações, leitura03/12/2026; ID da linha visível, fotos de perfil/capa excluídas."
     },
     {
       "rede": "Instagram",
       "id": "17902357356398981",
       "peca": "tafim-cacada-radio",
       "views": 93,
-      "coletado_em": "2026-12-02T08:00:00-03:00",
-      "fonte": "Meta Business Suite / Chrome, coluna Visualizações por publicação; coleta 02/12/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "Meta Business Suite / Chrome, Publicados > coluna Visualizações, leitura03/12/2026; ID da linha visível, fotos de perfil/capa excluídas."
     },
     {
       "rede": "Facebook",
       "id": "122113175463528295",
       "peca": "tafim-cacada-radio",
       "views": 233,
-      "coletado_em": "2026-12-02T08:00:00-03:00",
-      "fonte": "Meta Business Suite / Chrome, coluna Visualizações por publicação; coleta 02/12/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "Meta Business Suite / Chrome, Publicados > coluna Visualizações, leitura03/12/2026; ID da linha visível, fotos de perfil/capa excluídas."
     },
     {
       "rede": "YouTube",
       "id": "NuebZN_pZO0",
       "peca": "tafim-mda-botoes",
-      "views": 1004,
-      "coletado_em": "2026-12-02T08:00:00-03:00",
-      "fonte": "YouTube Studio / Chrome, Conteúdo > Shorts, coluna Visualizações; coleta 02/12/2026"
+      "views": 1008,
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "YouTube Studio / Chrome, Conteúdo > Shorts, coluna Visualizações, leitura03/12/2026. Somente Público/Publicado; programados e privados excluídos."
     },
     {
       "rede": "YouTube",
       "id": "MCNuQ524-mQ",
       "peca": "tafim-cacada-radio",
       "views": 70,
-      "coletado_em": "2026-12-02T08:00:00-03:00",
-      "fonte": "YouTube Studio / Chrome, Conteúdo > Shorts, coluna Visualizações; coleta 02/12/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "YouTube Studio / Chrome, Conteúdo > Shorts, coluna Visualizações, leitura03/12/2026. Somente Público/Publicado; programados e privados excluídos."
     },
     {
       "rede": "Instagram",
       "id": "17984055984139753",
       "peca": "jn-leve-shiny",
-      "views": 54,
-      "coletado_em": "2026-12-02T08:00:00-03:00",
-      "fonte": "Meta Business Suite / Chrome, coluna Visualizações por publicação; coleta 02/12/2026"
+      "views": 57,
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "Meta Business Suite / Chrome, Publicados > coluna Visualizações, leitura03/12/2026; ID da linha visível, fotos de perfil/capa excluídas."
     },
     {
       "rede": "Facebook",
       "id": "122113411035528295",
       "peca": "jn-leve-shiny",
-      "views": 63,
-      "coletado_em": "2026-12-02T08:00:00-03:00",
-      "fonte": "Meta Business Suite / Chrome, coluna Visualizações por publicação; coleta 02/12/2026"
+      "views": 64,
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "Meta Business Suite / Chrome, Publicados > coluna Visualizações, leitura03/12/2026; ID da linha visível, fotos de perfil/capa excluídas."
     },
     {
       "rede": "YouTube",
       "id": "Eo_UAxsVzfk",
       "peca": "jn-leve-shiny",
       "views": 127,
-      "coletado_em": "2026-12-02T08:00:00-03:00",
-      "fonte": "YouTube Studio / Chrome, Conteúdo > Shorts, coluna Visualizações; coleta 02/12/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "YouTube Studio / Chrome, Conteúdo > Shorts, coluna Visualizações, leitura03/12/2026. Somente Público/Publicado; programados e privados excluídos."
     },
     {
       "rede": "YouTube",
       "id": "gieZ22NiQV0",
       "peca": "enc-leve-cabe-aqui",
-      "views": 525,
-      "coletado_em": "2026-12-02T08:00:00-03:00",
-      "fonte": "YouTube Studio / Chrome, Conteúdo > Shorts, coluna Visualizações; coleta 02/12/2026"
+      "views": 550,
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "YouTube Studio / Chrome, Conteúdo > Shorts, coluna Visualizações, leitura03/12/2026. Somente Público/Publicado; programados e privados excluídos."
     },
     {
       "rede": "Facebook",
       "id": "122113477227528295",
       "peca": "enc-leve-cabe-aqui",
       "views": 0,
-      "coletado_em": "2026-12-02T08:00:00-03:00",
-      "fonte": "Meta Business Suite / Chrome, coluna Visualizações por publicação; coleta 02/12/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "Meta Business Suite / Chrome, Publicados > coluna Visualizações, leitura03/12/2026; ID da linha visível, fotos de perfil/capa excluídas."
     },
     {
       "rede": "Instagram",
       "id": "18443941303198932",
       "peca": "enc-storytelling-formas",
-      "views": 70,
-      "coletado_em": "2026-12-02T08:00:00-03:00",
-      "fonte": "Meta Business Suite / Chrome, coluna Visualizações por publicação; coleta 02/12/2026"
+      "views": 75,
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "Meta Business Suite / Chrome, Publicados > coluna Visualizações, leitura03/12/2026; ID da linha visível, fotos de perfil/capa excluídas."
     },
     {
       "rede": "Instagram",
       "id": "18100336232662446",
       "peca": "astro-storytelling-chefoes",
-      "views": 77,
-      "coletado_em": "2026-12-02T08:00:00-03:00",
-      "fonte": "Meta Business Suite / Chrome, coluna Visualizações por publicação; coleta 02/12/2026"
+      "views": 80,
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "Meta Business Suite / Chrome, Publicados > coluna Visualizações, leitura03/12/2026; ID da linha visível, fotos de perfil/capa excluídas."
     },
     {
       "rede": "Facebook",
       "id": "122113649037528295",
       "peca": "astro-leve-raquete",
       "views": 0,
-      "coletado_em": "2026-12-02T08:00:00-03:00",
-      "fonte": "Meta Business Suite / Chrome, coluna Visualizações por publicação; coleta 02/12/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "Meta Business Suite / Chrome, Publicados > coluna Visualizações, leitura03/12/2026; ID da linha visível, fotos de perfil/capa excluídas."
     },
     {
       "rede": "YouTube",
       "id": "7eLkNSJ5LxE",
       "peca": "astro-leve-raquete",
-      "views": 58,
-      "coletado_em": "2026-12-02T08:00:00-03:00",
-      "fonte": "YouTube Studio / Chrome, Conteúdo > Shorts, coluna Visualizações; coleta 02/12/2026"
+      "views": 153,
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "YouTube Studio / Chrome, Conteúdo > Shorts, coluna Visualizações, leitura03/12/2026. Somente Público/Publicado; programados e privados excluídos."
     },
     {
       "rede": "Instagram",
       "id": "18086083295410900",
       "peca": "cacada-storytelling-chefoes",
-      "views": 52,
-      "coletado_em": "2026-12-02T08:00:00-03:00",
-      "fonte": "Meta Business Suite / Chrome, coluna Visualizações por publicação; coleta 02/12/2026"
+      "views": 65,
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "Meta Business Suite / Chrome, Publicados > coluna Visualizações, leitura03/12/2026; ID da linha visível, fotos de perfil/capa excluídas."
     },
     {
       "rede": "Facebook",
       "id": "122113711401528295",
       "peca": "cacada-leve-conversa",
       "views": 0,
-      "coletado_em": "2026-12-02T08:00:00-03:00",
-      "fonte": "Meta Business Suite / Chrome, coluna Visualizações por publicação; coleta 02/12/2026"
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "Meta Business Suite / Chrome, Publicados > coluna Visualizações, leitura03/12/2026; ID da linha visível, fotos de perfil/capa excluídas."
     },
     {
       "rede": "YouTube",
       "id": "FyxJyOe5Rf8",
       "peca": "cacada-leve-conversa",
-      "views": 141,
-      "coletado_em": "2026-12-02T08:00:00-03:00",
-      "fonte": "YouTube Studio / Chrome, Conteúdo > Shorts, coluna Visualizações; coleta 02/12/2026"
+      "views": 140,
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "YouTube Studio / Chrome, Conteúdo > Shorts, coluna Visualizações, leitura03/12/2026. Somente Público/Publicado; programados e privados excluídos."
+    },
+    {
+      "rede": "Instagram",
+      "id": "18116812136223913",
+      "peca": "atlas-storytelling-pompeia",
+      "views": 59,
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "Meta Business Suite / Chrome, Publicados > coluna Visualizações, leitura03/12/2026; ID da linha visível, fotos de perfil/capa excluídas."
+    },
+    {
+      "rede": "Facebook",
+      "id": "122113932147528295",
+      "peca": "atlas-leve-pompeia",
+      "views": 1,
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "Meta Business Suite / Chrome, Publicados > coluna Visualizações, leitura03/12/2026; ID da linha visível, fotos de perfil/capa excluídas."
+    },
+    {
+      "rede": "Instagram",
+      "id": "18134605423793558",
+      "peca": "mda-storytelling-brinquedo",
+      "views": 63,
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "Meta Business Suite / Chrome, Publicados > coluna Visualizações, leitura03/12/2026; ID da linha visível, fotos de perfil/capa excluídas."
+    },
+    {
+      "rede": "Facebook",
+      "id": "122113866927528295",
+      "peca": "mda-leve-verde",
+      "views": 0,
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "Meta Business Suite / Chrome, Publicados > coluna Visualizações, leitura03/12/2026; ID da linha visível, fotos de perfil/capa excluídas."
+    },
+    {
+      "rede": "YouTube",
+      "id": "18BUwd4D1YM",
+      "peca": "atlas-leve-pompeia",
+      "views": 47,
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "YouTube Studio / Chrome, Conteúdo > Shorts, coluna Visualizações, leitura03/12/2026. Somente Público/Publicado; programados e privados excluídos."
+    },
+    {
+      "rede": "YouTube",
+      "id": "SAfpY_fyOqw",
+      "peca": "mda-leve-verde",
+      "views": 577,
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "fonte": "YouTube Studio / Chrome, Conteúdo > Shorts, coluna Visualizações, leitura03/12/2026. Somente Público/Publicado; programados e privados excluídos."
     }
   ],
-  "metodo": "Contadores lidos no Chrome em 02/12/2026 (Play Console, Meta Business Suite e YouTube Studio; TikTok não reaberto nesta coleta, mantém 25/11). Downloads = eventos de instalação no histórico integral disponível desde antes do lançamento, incluindo reinstalações. Views cumulativas por ID somadas por peça; variantes editoriais separadas, republicações da mesma peça somadas. Meta combinado entra uma única vez. Carrossel de história MdA separado de sua adaptação em vídeo. Programados e fotos de perfil/capa não entram. Fontes antigas não reobservadas preservam data original.",
+  "metodo": "Contadores lidos no Chrome em 02/12/2026 (Play Console, Meta Business Suite e YouTube Studio; TikTok não reaberto nesta coleta, mantém 25/11). Downloads = eventos de instalação no histórico integral disponível desde antes do lançamento, incluindo reinstalações. Views cumulativas por ID somadas por peça; variantes editoriais separadas, republicações da mesma peça somadas. Meta combinado entra uma única vez. Carrossel de história MdA separado de sua adaptação em vídeo. Programados e fotos de perfil/capa não entram. Fontes antigas não reobservadas preservam data original. Coleta03/12 parcial por rede: Play ND, Meta/YouTube/TikTok reobservados por ID nas respectivas tabelas; nenhuma API ou dado de usuário utilizado.",
   "pendencias": [
     "Observações históricas preservadas sem atualizar a data, pois não constam como publicadas na coleta atual: [('YouTube', 'arVafmpPY48'), ('YouTube', 'MycKGvdqQc0'), ('YouTube', 'ptr8OpLrdU4'), ('YouTube', 'kYcMMveFRfU'), ('YouTube', '_g8cZixO6bw'), ('YouTube', 'DfncDQyYD6M')]",
     "Correspondência Marte de 05 e 08/11 mantida do catálogo anterior; não revalidada por comparação dos masters nesta coleta somente de métricas.",
@@ -2624,12 +2696,13 @@
     "29/11: novas peças l2-05-astro-animais (L2-05, 28/11 19:30) e jn-react-lancamento (react de lançamento do Junta Noel, REACT-HEYGEN-R5, 28/11 12:30) mapeadas pela grade/registro de agendamento e legenda. No Meta Business Suite o react aparece com IDs de mídia IG 18157286785530104 e FB 122112940473528295 (os IDs de agendamento 1495658995962616/1590449486100466 não aparecem na tabela); peça criada com jogo 'Junta Noel', que segue fora de `jogos`. TikTok não reaberto; Meta (IG+FB) do react de 03/11 mantido com a leitura de 23/11 (linha FB 122104079301528295 mostra 665, igual). Play: novos eventos em 27/11 (Caçada Estelar, Atlas do Tempo, Encaixa!, Pula-Pulso, +1 cada); Mar de Argolas lido em duas páginas da tabela (12 dias). Junta Noel continua 'Dados indisponíveis' em Eventos de instalação (ND, não zero). YouTube hR0B76pjEzQ segue Privado com 0 views, fora do inventário.",
     "30/11: novas peças tafim-cacada-radio (TAFIM-01, 29/11 12:30) e tafim-mda-botoes (TAFIM-02, 29/11 19:30) mapeadas pela grade de agendamentos (YouTube ID, data/hora) e legenda. Junta Noel entra em `jogos`: Play Console passou a mostrar Eventos de instalação (28/11: +1). Play: Encaixa! +2 (27 e 28/11); demais iguais a 29/11; último dia com dados 28/11. TikTok não reaberto; Meta (IG+FB) do react de 03/11 lido como 'Post cruzado' com 665, igual. YouTube S7cnlrEh6yM (Pula-Pulso L2-06, substituído pelo Shiny) e hR0B76pjEzQ seguem Privados com 0 views, fora do inventário. Shiny do Junta Noel (Eo_UAxsVzfk) programado para 30/11 12:30, ainda não publicado na coleta. Dois posts FB de foto de perfil de 23/10 fora, como antes.",
     "01/12: novas peças jn-leve-shiny (JN-LEVE-01, 30/11 12:30), enc-leve-cabe-aqui (LEVE-01 Encaixa reel FB+YT, 30/11 19:30) e enc-storytelling-formas (carrossel IG do mesmo slot, conteúdo distinto). Play com dados até 29/11. TikTok não reaberto (mantém 25/11). YouTube hR0B76pjEzQ (Enviado, não publicado) e S7cnlrEh6yM (privado, 0) fora do inventário.",
-    "02/12: novas peças astro-leve-raquete (LEVE-02 reel FB+YT, 01/12 12:30), astro-storytelling-chefoes (carrossel IG do mesmo slot, conteúdo distinto), cacada-leve-conversa (LEVE-03 reel FB+YT, 01/12 19:30) e cacada-storytelling-chefoes (carrossel IG do mesmo slot), mapeadas pelo registro de agendamentos (YouTube ID, data/hora) e legenda; IDs Meta da mídia casados pela legenda. Reels FB de 01/12 com 0 views na leitura. Play: últimos eventos diários ainda em 29/11; totais iguais a 01/12. TikTok não reaberto (mantém 25/11). Meta (IG+FB) do react de 03/11 mantido (linha FB 122104079301528295 mostra 665, igual). YouTube hR0B76pjEzQ e S7cnlrEh6yM seguem privados com 0, fora do inventário."
+    "02/12: novas peças astro-leve-raquete (LEVE-02 reel FB+YT, 01/12 12:30), astro-storytelling-chefoes (carrossel IG do mesmo slot, conteúdo distinto), cacada-leve-conversa (LEVE-03 reel FB+YT, 01/12 19:30) e cacada-storytelling-chefoes (carrossel IG do mesmo slot), mapeadas pelo registro de agendamentos (YouTube ID, data/hora) e legenda; IDs Meta da mídia casados pela legenda. Reels FB de 01/12 com 0 views na leitura. Play: últimos eventos diários ainda em 29/11; totais iguais a 01/12. TikTok não reaberto (mantém 25/11). Meta (IG+FB) do react de 03/11 mantido (linha FB 122104079301528295 mostra 665, igual). YouTube hR0B76pjEzQ e S7cnlrEh6yM seguem privados com 0, fora do inventário.",
+    "03/12: Chrome acessível; Meta152linhas (2fotos de perfil/capa fora; reactFB665 não duplicado do agregado Meta histórico), YouTube108Shorts (somente públicos publicados), TikTok38IDs lidos. Novos gameplay Atlas/Pompeia e MdA/verde separados dos carrosséis IG de02/12. Play abriu criação de conta e seletor de login: sem autenticar/criar, downloads ND nesta coleta, valores anteriores e suas datas preservados. Totais misturam datas explicitadas; não representam todos os contadores observados hoje."
   ],
   "ultima_tentativa": {
-    "em": "2026-12-02T08:00:00-03:00",
-    "status": "OK",
-    "motivo": "Coleta real via Claude in Chrome: Play Console (8 apps), Meta Business Suite (145 linhas IG+FB editoriais + 1 post cruzado; stories e fotos de perfil/capa fora) e YouTube Studio (Shorts, 68 publicados; privados fora). TikTok não reaberto.",
+    "em": "2026-12-03T10:17:39-03:00",
+    "status": "PARCIAL",
+    "motivo": "Meta/YouTube/TikTok lidos no Chrome. Play abriu criação de conta e seletor de login; sem login/criação. Downloads de03/12 ND; totais anteriores preservam suas datas.",
     "redes": [
       "Play Console",
       "Instagram",
