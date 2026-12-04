@@ -1,14 +1,15 @@
 #!/usr/bin/env python3
-"""Gera os dois totais e rankings a partir de contadores agregados com fonte."""
+"""Gera totais, rankings e evolução por rede de contadores agregados com fonte."""
 import argparse
 import json
 import re
 from datetime import datetime
 from pathlib import Path
 from urllib.parse import urlsplit
+from zoneinfo import ZoneInfo
 
 ROOT = Path(__file__).resolve().parent
-NETWORKS = {'Instagram', 'Facebook', 'YouTube', 'TikTok', 'Meta (IG+FB)'}
+NETWORKS = ('YouTube', 'Instagram', 'Facebook', 'TikTok', 'Meta (IG+FB)')
 
 
 def privacy(obj):
@@ -51,7 +52,38 @@ def observed(row):
     return True
 
 
-def build(source):
+def daily_history(history, current):
+    """Uma coleta real por dia BRT; não preenche dias sem leitura."""
+    privacy(history)
+    days = {}
+    for snapshot in [*history, current]:
+        instant = datetime.fromisoformat(snapshot['coletado_em'])
+        if instant.tzinfo is None:
+            raise ValueError('Coleta histórica exige fuso horário')
+        rows = snapshot['redes']
+        if len(rows) != len(NETWORKS) or {r['rede'] for r in rows} != set(NETWORKS):
+            raise ValueError('Histórico exige uma linha por rede')
+        by_network = {r['rede']: r for r in rows}
+        clean = []
+        for network in NETWORKS:
+            row = by_network[network]
+            views, posts = counter(row['views']), counter(row['posts'])
+            if posts is None or (views is None) != (posts == 0):
+                raise ValueError('Histórico sem contador exige zero posts observados')
+            clean.append(dict(rede=network, views=views, posts=posts))
+        day = instant.astimezone(ZoneInfo('America/Sao_Paulo')).date()
+        previous = days.get(day)
+        if previous:
+            before = datetime.fromisoformat(previous['coletado_em'])
+            if before == instant and previous['redes'] != clean:
+                raise ValueError('Contadores históricos conflitantes na mesma coleta')
+            if before >= instant:
+                continue
+        days[day] = dict(coletado_em=snapshot['coletado_em'], redes=clean)
+    return [days[day] for day in sorted(days)]
+
+
+def build(source, history=None):
     privacy(source)
     datetime.fromisoformat(source['coletado_em'])
     games = []
@@ -88,22 +120,40 @@ def build(source):
         totals[post['peca']] = totals.get(post['peca'], 0) + counter(post['views'])
     posts = [dict(id=key, titulo=pieces[key]['titulo'], jogo=pieces[key]['jogo'], views=value)
              for key, value in totals.items() if pieces[key].get('fonte')]
-    return dict(schema=2, coletado_em=source['coletado_em'],
+    total_views = sum(counter(p['views']) for p in latest.values()) if latest else None
+    networks = []
+    for network in NETWORKS:
+        values = [counter(p['views']) for p in latest.values() if p['rede'] == network]
+        views = sum(values) if values else None
+        networks.append(dict(rede=network, views=views, posts=len(values),
+                             percentual=round(100 * views / total_views, 2) if values and total_views else (0.0 if values else None),
+                             media=round(views / len(values), 2) if values else None))
+    snapshots = daily_history(history or [], dict(coletado_em=source['coletado_em'], redes=networks))
+    return dict(schema=3, coletado_em=source['coletado_em'],
                 downloads_totais=sum(g['downloads'] for g in games) if published and len(games) == len(published) else None,
-                visualizacoes_totais=sum(counter(p['views']) for p in latest.values()) if latest else None,
+                visualizacoes_totais=total_views,
                 jogos=sorted(games, key=lambda g: (-g['downloads'], g['nome']))[:10],
-                posts=sorted(posts, key=lambda p: (-p['views'], p['id']))[:10])
+                posts=sorted(posts, key=lambda p: (-p['views'], p['id']))[:10],
+                redes=networks, historico_redes=snapshots)
+
+
+def write_json(target, data):
+    pending = target.with_suffix('.tmp')
+    pending.write_text(json.dumps(data, ensure_ascii=False, indent=2, allow_nan=False)+'\n', encoding='utf-8')
+    pending.replace(target)
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--fonte', type=Path, default=ROOT/'fontes/observacoes.json')
+    parser.add_argument('--historico', type=Path, default=ROOT/'fontes/historico-redes.json')
     args = parser.parse_args()
-    data = build(json.loads(args.fonte.read_text(encoding='utf-8')))
-    target = ROOT/'dados.json'
-    pending = target.with_suffix('.tmp')
-    pending.write_text(json.dumps(data, ensure_ascii=False, indent=2, allow_nan=False)+'\n', encoding='utf-8')
-    pending.replace(target)
+    history = json.loads(args.historico.read_text(encoding='utf-8')) if args.historico.exists() else dict(schema=1, coletas=[])
+    if history['schema'] != 1:
+        raise ValueError('Schema de histórico desconhecido')
+    data = build(json.loads(args.fonte.read_text(encoding='utf-8')), history['coletas'])
+    write_json(args.historico, dict(schema=1, coletas=data['historico_redes']))
+    write_json(ROOT/'dados.json', data)
     print('dados.json: %d apps e %d peças no ranking' % (len(data['jogos']), len(data['posts'])))
 
 
