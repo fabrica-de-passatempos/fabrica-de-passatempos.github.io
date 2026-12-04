@@ -1,6 +1,6 @@
 # Números da Fábrica
 
-Decisão de11/11/2026: dois totais, Top10 apps lançados por downloads, Top10 posts por views e data no rodapé. Identidade visual da Sala, barras horizontais e layout para celular. Sem outras métricas ou filtros.
+Decisão de11/11/2026: dois totais, Top10 apps lançados por downloads, Top10 posts por views e data no rodapé. Identidade visual da Sala, barras horizontais e layout para celular. Atualização autorizada em03/12/2026: quebra por rede e evolução das coletas, preservando os totais e rankings.
 
 ## Rotina diária —08h00
 
@@ -21,11 +21,11 @@ Sem fonte, o item não entra no ranking. Downloads totais ficam `null` se faltar
 python3 numeros-4577cd/gerar_dados.py
 python3 -m unittest discover -s numeros-4577cd -p 'test_*.py'
 node --check numeros-4577cd/painel.js
-node --test test/*.test.cjs tests/*.test.cjs
+node --test numeros-4577cd/test_painel.cjs test/*.test.cjs tests/*.test.cjs
 git diff --check
 ```
 
-A escrita de `dados.json` é atômica. A saída contém somente os números e rankings exibidos; a rastreabilidade permanece nas observações agregadas. Nunca inserir credencial, e-mail, informação de jogador, pagamento, conta ou URL de console. A pasta e o repo são públicos: sufixo aleatório/noindex não são autenticação.
+A escrita de `dados.json` é atômica. A saída contém somente os números, rankings e histórico agregados exibidos; a rastreabilidade permanece nas observações agregadas. Nunca inserir credencial, e-mail, informação de jogador, pagamento, conta ou URL de console. A pasta e o repo são públicos: sufixo aleatório/noindex não são autenticação.
 
 ## Publicação
 
@@ -42,3 +42,13 @@ Coleta comprovada:10/11/2026.109 publicações editoriais,30 peças. Os contador
 Chrome DevTools restabelecido. Sete apps em produção conferidos; eventos de instalação diários somados em Todos os países, no período 24/11/2021–22/11/2026, anterior ao lançamento de todos os apps (2026). Esta definição inclui reinstalações e não representa jogadores únicos. Total: 81.
 
 Reobservadas 198 publicações editoriais nas quatro redes, incluindo as novas desde 10/11. Seis uploads privados do YouTube, todos com zero na observação histórica, mantêm sua data original; programados não são somados. Total inventariado: 40.568 views. O carrossel de história do MdA e sua adaptação em vídeo são peças distintas. O agrupamento histórico de Marte de 05 e 08/11 foi preservado; a comparação dos masters continua pendente, sem afetar a soma geral de views.
+
+## Quebra por rede e evolução (03/12/2026)
+
+`dados.json` schema3 acrescenta `redes` e `historico_redes`. Os cinco grupos são YouTube, Instagram, Facebook, TikTok e Meta (IG+FB), nesta ordem. Cada rede soma o mesmo universo de últimos contadores válidos do total, antes do limite de Top10. Posts são IDs únicos por rede com contador e fonte confirmados, inclusive zero; não são peças nem seguidores. Duplicatas e snapshots antigos não aumentam a contagem. Média = views/posts; participação = views/total. Rede sem contador permanece null/traço, não zero.
+
+`fontes/historico-redes.json` schema1 preserva as coletas resumidas. O gerador o lê, acrescenta a coleta da fonte e grava histórico e saída com substituição atômica por arquivo. Reexecução idêntica não duplica dados. Cada dia de America/Sao_Paulo fica com sua coleta real mais recente; uma fonte antiga não apaga dias posteriores. Dois contadores diferentes no mesmo instante são recusados. Novas coletas ficam registradas quando a rotina diária já existente roda o gerador; não é necessária nova automação.
+
+Backfill a partir do Git de `fontes/observacoes.json`: primeira coleta schema2 de10/11 (`3e7f408`), depois23/11 (`e219b93`),24 (`f5d3dd9`),25 (`d0f21b6`),26 (`d757446`),27 (`516432c`),28 (`5cfab91`),29 (`296ed63`),30 (`4887683`),01/12 (`aba17a0`),02 (`f3129e1`) e03 (`f4a80be`). A atualização posterior só de downloads03/12 (`af7701f`) tem o mesmo instante/contadores e não duplica a coleta. Fonte schema1 anterior de10/11 já está coberta pela migração daquele dia. Tentativas ND mantiveram a data da coleta anterior e não viraram pontos fictícios. São12 datas disponíveis; não houve nova coleta entre11 e22/11.
+
+A evolução mostra **contadores acumulados disponíveis na coleta**, não views ocorridas naquele dia. Inventário de posts novo, leituras preservadas de datas anteriores e revisões das plataformas afetam diferenças entre snapshots. Não preencher buracos nem distribuir Meta combinado entre IG/FB. A tabela informa esses limites e permite rolagem em celular sem alterar o restante do layout.

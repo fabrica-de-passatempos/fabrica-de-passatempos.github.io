@@ -1,0 +1,365 @@
+{
+  "schema": 1,
+  "coletas": [
+    {
+      "coletado_em": "2026-11-10T16:15:05-03:00",
+      "redes": [
+        {
+          "rede": "YouTube",
+          "views": 6775,
+          "posts": 31
+        },
+        {
+          "rede": "Instagram",
+          "views": 7687,
+          "posts": 27
+        },
+        {
+          "rede": "Facebook",
+          "views": 5413,
+          "posts": 24
+        },
+        {
+          "rede": "TikTok",
+          "views": 1358,
+          "posts": 26
+        },
+        {
+          "rede": "Meta (IG+FB)",
+          "views": 658,
+          "posts": 1
+        }
+      ]
+    },
+    {
+      "coletado_em": "2026-11-23T08:46:18-05:00",
+      "redes": [
+        {
+          "rede": "YouTube",
+          "views": 14183,
+          "posts": 56
+        },
+        {
+          "rede": "Instagram",
+          "views": 12683,
+          "posts": 56
+        },
+        {
+          "rede": "Facebook",
+          "views": 10414,
+          "posts": 53
+        },
+        {
+          "rede": "TikTok",
+          "views": 2623,
+          "posts": 38
+        },
+        {
+          "rede": "Meta (IG+FB)",
+          "views": 665,
+          "posts": 1
+        }
+      ]
+    },
+    {
+      "coletado_em": "2026-11-24T09:50:00-03:00",
+      "redes": [
+        {
+          "rede": "YouTube",
+          "views": 14391,
+          "posts": 58
+        },
+        {
+          "rede": "Instagram",
+          "views": 12827,
+          "posts": 58
+        },
+        {
+          "rede": "Facebook",
+          "views": 10575,
+          "posts": 55
+        },
+        {
+          "rede": "TikTok",
+          "views": 2625,
+          "posts": 38
+        },
+        {
+          "rede": "Meta (IG+FB)",
+          "views": 665,
+          "posts": 1
+        }
+      ]
+    },
+    {
+      "coletado_em": "2026-11-25T10:40:00-03:00",
+      "redes": [
+        {
+          "rede": "YouTube",
+          "views": 16343,
+          "posts": 60
+        },
+        {
+          "rede": "Instagram",
+          "views": 13231,
+          "posts": 60
+        },
+        {
+          "rede": "Facebook",
+          "views": 11056,
+          "posts": 57
+        },
+        {
+          "rede": "TikTok",
+          "views": 2625,
+          "posts": 38
+        },
+        {
+          "rede": "Meta (IG+FB)",
+          "views": 665,
+          "posts": 1
+        }
+      ]
+    },
+    {
+      "coletado_em": "2026-11-26T08:20:00-03:00",
+      "redes": [
+        {
+          "rede": "YouTube",
+          "views": 17591,
+          "posts": 62
+        },
+        {
+          "rede": "Instagram",
+          "views": 13432,
+          "posts": 62
+        },
+        {
+          "rede": "Facebook",
+          "views": 11491,
+          "posts": 59
+        },
+        {
+          "rede": "TikTok",
+          "views": 2625,
+          "posts": 38
+        },
+        {
+          "rede": "Meta (IG+FB)",
+          "views": 665,
+          "posts": 1
+        }
+      ]
+    },
+    {
+      "coletado_em": "2026-11-27T09:25:00-03:00",
+      "redes": [
+        {
+          "rede": "YouTube",
+          "views": 18310,
+          "posts": 64
+        },
+        {
+          "rede": "Instagram",
+          "views": 13593,
+          "posts": 64
+        },
+        {
+          "rede": "Facebook",
+          "views": 11747,
+          "posts": 61
+        },
+        {
+          "rede": "TikTok",
+          "views": 2625,
+          "posts": 38
+        },
+        {
+          "rede": "Meta (IG+FB)",
+          "views": 665,
+          "posts": 1
+        }
+      ]
+    },
+    {
+      "coletado_em": "2026-11-28T08:01:00-03:00",
+      "redes": [
+        {
+          "rede": "YouTube",
+          "views": 19413,
+          "posts": 66
+        },
+        {
+          "rede": "Instagram",
+          "views": 13902,
+          "posts": 66
+        },
+        {
+          "rede": "Facebook",
+          "views": 11985,
+          "posts": 63
+        },
+        {
+          "rede": "TikTok",
+          "views": 2625,
+          "posts": 38
+        },
+        {
+          "rede": "Meta (IG+FB)",
+          "views": 665,
+          "posts": 1
+        }
+      ]
+    },
+    {
+      "coletado_em": "2026-11-29T08:00:00-03:00",
+      "redes": [
+        {
+          "rede": "YouTube",
+          "views": 19627,
+          "posts": 68
+        },
+        {
+          "rede": "Instagram",
+          "views": 14405,
+          "posts": 68
+        },
+        {
+          "rede": "Facebook",
+          "views": 12210,
+          "posts": 65
+        },
+        {
+          "rede": "TikTok",
+          "views": 2625,
+          "posts": 38
+        },
+        {
+          "rede": "Meta (IG+FB)",
+          "views": 665,
+          "posts": 1
+        }
+      ]
+    },
+    {
+      "coletado_em": "2026-11-30T07:50:00-03:00",
+      "redes": [
+        {
+          "rede": "YouTube",
+          "views": 20749,
+          "posts": 70
+        },
+        {
+          "rede": "Instagram",
+          "views": 14841,
+          "posts": 70
+        },
+        {
+          "rede": "Facebook",
+          "views": 12570,
+          "posts": 67
+        },
+        {
+          "rede": "TikTok",
+          "views": 2625,
+          "posts": 38
+        },
+        {
+          "rede": "Meta (IG+FB)",
+          "views": 665,
+          "posts": 1
+        }
+      ]
+    },
+    {
+      "coletado_em": "2026-12-01T08:30:00-03:00",
+      "redes": [
+        {
+          "rede": "YouTube",
+          "views": 21220,
+          "posts": 72
+        },
+        {
+          "rede": "Instagram",
+          "views": 14967,
+          "posts": 72
+        },
+        {
+          "rede": "Facebook",
+          "views": 12636,
+          "posts": 69
+        },
+        {
+          "rede": "TikTok",
+          "views": 2625,
+          "posts": 38
+        },
+        {
+          "rede": "Meta (IG+FB)",
+          "views": 665,
+          "posts": 1
+        }
+      ]
+    },
+    {
+      "coletado_em": "2026-12-02T08:00:00-03:00",
+      "redes": [
+        {
+          "rede": "YouTube",
+          "views": 21596,
+          "posts": 74
+        },
+        {
+          "rede": "Instagram",
+          "views": 15212,
+          "posts": 74
+        },
+        {
+          "rede": "Facebook",
+          "views": 12644,
+          "posts": 71
+        },
+        {
+          "rede": "TikTok",
+          "views": 2625,
+          "posts": 38
+        },
+        {
+          "rede": "Meta (IG+FB)",
+          "views": 665,
+          "posts": 1
+        }
+      ]
+    },
+    {
+      "coletado_em": "2026-12-03T10:17:39-03:00",
+      "redes": [
+        {
+          "rede": "YouTube",
+          "views": 22346,
+          "posts": 76
+        },
+        {
+          "rede": "Instagram",
+          "views": 15362,
+          "posts": 76
+        },
+        {
+          "rede": "Facebook",
+          "views": 12648,
+          "posts": 73
+        },
+        {
+          "rede": "TikTok",
+          "views": 2633,
+          "posts": 38
+        },
+        {
+          "rede": "Meta (IG+FB)",
+          "views": 665,
+          "posts": 1
+        }
+      ]
+    }
+  ]
+}
