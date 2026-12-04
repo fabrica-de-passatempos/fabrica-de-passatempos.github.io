@@ -66,3 +66,16 @@ test('one English card, approved copy, privacy and accessible no-motion fallback
   assert.doesNotMatch(html,/consentimento\.js|googletagmanager|gtag\(|localStorage|<video|autoplay/);
   assert.equal((html.match(/<script /g)||[]).length,1);
 });
+
+test('review copy has no extra period and English footer labels target Portuguese', () => {
+  assert.doesNotMatch(html, /Start with Encaixa!\./);
+  assert.match(html, /content="Android games made in Brazil\. Start with Encaixa!"/);
+  assert.match(html, /<p>Android games made in Brazil\. Start with Encaixa!<\/p>/);
+  const footer = html.match(/<footer>([\s\S]*?)<\/footer>/)[1];
+  assert.doesNotMatch(footer, /\slang="pt-BR"/);
+  assert.match(footer, /hreflang="pt-BR">Fábrica de Passatempos · About the studio \(Portuguese\)<\/a>/);
+  assert.match(footer, /hreflang="pt-BR">Website privacy policy \(Portuguese\)<\/a>/);
+  assert.match(html, /Skip to game details/);
+  assert.match(html, /property="og:image" content="https:\/\/fabricadepassatempos\.com\.br\/fabrica-logo\.png"/);
+  assert.match(html, /alt="Encaixa! game board with a score of 26 and a purple L-shaped piece in the tray\."/);
+});
