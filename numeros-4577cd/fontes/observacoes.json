@@ -2698,18 +2698,20 @@
     "01/12: novas peças jn-leve-shiny (JN-LEVE-01, 30/11 12:30), enc-leve-cabe-aqui (LEVE-01 Encaixa reel FB+YT, 30/11 19:30) e enc-storytelling-formas (carrossel IG do mesmo slot, conteúdo distinto). Play com dados até 29/11. TikTok não reaberto (mantém 25/11). YouTube hR0B76pjEzQ (Enviado, não publicado) e S7cnlrEh6yM (privado, 0) fora do inventário.",
     "02/12: novas peças astro-leve-raquete (LEVE-02 reel FB+YT, 01/12 12:30), astro-storytelling-chefoes (carrossel IG do mesmo slot, conteúdo distinto), cacada-leve-conversa (LEVE-03 reel FB+YT, 01/12 19:30) e cacada-storytelling-chefoes (carrossel IG do mesmo slot), mapeadas pelo registro de agendamentos (YouTube ID, data/hora) e legenda; IDs Meta da mídia casados pela legenda. Reels FB de 01/12 com 0 views na leitura. Play: últimos eventos diários ainda em 29/11; totais iguais a 01/12. TikTok não reaberto (mantém 25/11). Meta (IG+FB) do react de 03/11 mantido (linha FB 122104079301528295 mostra 665, igual). YouTube hR0B76pjEzQ e S7cnlrEh6yM seguem privados com 0, fora do inventário.",
     "03/12: Chrome acessível; Meta152linhas (2fotos de perfil/capa fora; reactFB665 não duplicado do agregado Meta histórico), YouTube108Shorts (somente públicos publicados), TikTok38IDs lidos. Novos gameplay Atlas/Pompeia e MdA/verde separados dos carrosséis IG de02/12. Play abriu criação de conta e seletor de login: sem autenticar/criar, downloads ND nesta coleta, valores anteriores e suas datas preservados. Totais misturam datas explicitadas; não representam todos os contadores observados hoje.",
-    "03/12 (complemento Play, 10:50): Play Console acessível na conta da Fábrica; eventos de instalação lidos nos 8 apps, período 03/12/2021–02/12/2026 (console não oferece 03/12). Junta Noel +1 (01/12); demais iguais a 02/12; Mar de Argolas lido em duas páginas da tabela. Total 101."
+    "03/12 (complemento Play, 10:50): Play Console acessível na conta da Fábrica; eventos de instalação lidos nos 8 apps, período 03/12/2021–02/12/2026 (console não oferece 03/12). Junta Noel +1 (01/12); demais iguais a 02/12; Mar de Argolas lido em duas páginas da tabela. Total 101.",
+    "04/12: Chrome dedicado acessível e mudo, mas Google/YouTube, Meta (IG/FB), TikTok e Unity exigem login. Play Console não forneceu métricas: navegação terminou em página de acesso bloqueado; Google também sem sessão. Sem autenticar, preencher formulários, contornar bloqueio ou alterar contas. Contadores e datas comprovados anteriores preservados; ausência de leitura não é zero nem confirmação de estabilidade."
   ],
   "ultima_tentativa": {
-    "em": "2026-12-03T10:50:00-03:00",
-    "status": "OK",
-    "motivo": "Views lidas às 10:17; downloads Play lidos no complemento das 10:50.",
+    "em": "2026-12-04T08:02:22-03:00",
+    "status": "ND",
+    "motivo": "04/12: Chrome dedicado acessível e mudo, mas Google/YouTube, Meta (IG/FB), TikTok e Unity exigem login. Play Console não forneceu métricas: navegação terminou em página de acesso bloqueado; Google também sem sessão. Sem autenticar, preencher formulários, contornar bloqueio ou alterar contas. Contadores e datas comprovados anteriores preservados; ausência de leitura não é zero nem confirmação de estabilidade.",
     "redes": [
       "Play Console",
       "Instagram",
       "Facebook",
       "YouTube",
-      "TikTok"
+      "TikTok",
+      "Unity Ads"
     ]
   }
 }
