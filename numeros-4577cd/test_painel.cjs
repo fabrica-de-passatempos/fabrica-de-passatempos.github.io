@@ -64,3 +64,34 @@ test('failed data load shows an error instead of successful table totals', async
   assert.equal(p.get('coleta').textContent, 'Coleta indisponível');
   assert.equal(p.get('redes').children.length, 0);
 });
+
+test('Unity renders game and format totals with financial ranges, unknown and not applicable', async () => {
+  const data = sample();
+  data.unity_ads = {
+    schema: 1, coletado_em: '2026-12-03', atualizado_em: '2026-12-03T23:00:00Z', receita_metodo: 'estimada_ecpm_arredondado',
+    cambio: { usd_brl: 5.6065, data: '2026-12-03', fonte: 'BCB PTAX venda' },
+    periodos: ['dia', 'acumulado'].map(tipo => ({ tipo, inicio: tipo === 'dia' ? '2026-12-03' : '2026-11-20', fim: '2026-12-03', fuso: 'UTC', parcial: true,
+      linhas: [
+        { jogo: 'Todos os jogos', formato: 'total', pedidos: 48, impressoes: 19, videos_completos: null, receita_usd_faixa: { minimo: 0, maximo: 1 }, receita_brl_faixa: { minimo: 0, maximo: 5.61 }, ecpm_usd_faixa: { minimo: 0, maximo: 1 } },
+        { jogo: 'Junta Noel', formato: 'rewarded', pedidos: null, impressoes: 3, videos_completos: null, receita_usd_faixa: null, receita_brl_faixa: null, ecpm_usd_faixa: null },
+        { jogo: 'Junta Noel', formato: 'banner', pedidos: null, impressoes: 3, videos_completos: 'na', receita_usd_faixa: null, receita_brl_faixa: null, ecpm_usd_faixa: null },
+      ],
+    })),
+  };
+  const p = await page(data);
+  const rows = p.text('unity-dia').map(row => row.map(value => value.replace(/\s/g, ' ')));
+  assert.deepEqual(rows[0], ['Todos os jogos · Total', '48', '19', '—', '< US$ 1,00', '< R$ 5,61', '< US$ 1,00']);
+  assert.deepEqual(rows[1], ['Junta Noel · Rewarded', '—', '3', '—', '—', '—', '—']);
+  assert.deepEqual(rows[2], ['Junta Noel · Banner', '—', '3', 'N/A', '—', '—', '—']);
+  assert.match(p.get('unity-dia-titulo').textContent, /03\/12\/2026.*UTC.*parcial/);
+  assert.match(p.get('unity-acumulado-titulo').textContent, /20\/11\/2026.*03\/12\/2026/);
+  assert.match(p.get('unity-receita-nota').textContent, /eCPMs arredondados/);
+  assert.match(p.get('unity-cambio').textContent, /5,6065/);
+});
+
+test('absent Unity collection does not appear as zero revenue or erase network tables', async () => {
+  const p = await page(sample());
+  assert.equal(p.get('unity-dados').hidden, true);
+  assert.match(p.get('unity-coleta').textContent, /pendente/);
+  assert.equal(p.get('redes').children.length, 5);
+});

@@ -147,12 +147,27 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--fonte', type=Path, default=ROOT/'fontes/observacoes.json')
     parser.add_argument('--historico', type=Path, default=ROOT/'fontes/historico-redes.json')
+    parser.add_argument('--unity-privado', type=Path, help='Retrato Unity interno fora do repositório; publica somente faixas')
     args = parser.parse_args()
     history = json.loads(args.historico.read_text(encoding='utf-8')) if args.historico.exists() else dict(schema=1, coletas=[])
     if history['schema'] != 1:
         raise ValueError('Schema de histórico desconhecido')
-    data = build(json.loads(args.fonte.read_text(encoding='utf-8')), history['coletas'])
+    args_source = json.loads(args.fonte.read_text(encoding='utf-8'))
+    data = build(args_source, history['coletas'])
+    from unity_ads import public_report, validate_public
+    unity_path = ROOT/'fontes/unity-publico.json'
+    if args.unity_privado:
+        private_path = args.unity_privado.resolve()
+        if ROOT.parent in private_path.parents or 'numeros-4577cd' in private_path.parts:
+            raise ValueError('Retrato financeiro interno deve ficar fora do repositório')
+        raw = json.loads(private_path.read_text(encoding='utf-8'))
+        data['unity_ads'] = public_report(raw, [g['nome'] for g in args_source['jogos'] if g['publicado'] is True])
+    else:
+        data['unity_ads'] = validate_public(json.loads(unity_path.read_text(encoding='utf-8'))) if unity_path.exists() else None
+    privacy(data)
     write_json(args.historico, dict(schema=1, coletas=data['historico_redes']))
+    if args.unity_privado:
+        write_json(unity_path, data['unity_ads'])
     write_json(ROOT/'dados.json', data)
     print('dados.json: %d apps e %d peças no ranking' % (len(data['jogos']), len(data['posts'])))
 
