@@ -32,6 +32,41 @@ function networkTables(data) {
     ? `Coletas disponíveis de ${collectionDate(history[0].coletado_em)} a ${collectionDate(history.at(-1).coletado_em)}. Contadores acumulados; dias sem nova coleta não são preenchidos.`
     : 'Histórico por rede ainda sem coleta disponível.';
 }
+
+function moneyBand(value, currency) {
+  if (value === null) return '—';
+  const money = new Intl.NumberFormat('pt-BR', {style: 'currency', currency});
+  return value.minimo === 0 ? '< ' + money.format(value.maximo)
+    : money.format(value.minimo) + ' a < ' + money.format(value.maximo);
+}
+
+function unityTables(data) {
+  const content = document.getElementById('unity-dados');
+  content.hidden = !data;
+  if (!data) {
+    document.getElementById('unity-coleta').textContent = 'Coleta Unity pendente; ausência de dados não significa zero.';
+    return;
+  }
+  const day = value => value.split('-').reverse().join('/');
+  const updated = new Date(data.atualizado_em).toLocaleString('pt-BR', {timeZone: 'UTC'});
+  document.getElementById('unity-coleta').textContent = `Retrato de ${day(data.coletado_em)}. Painel atualizado em ${updated} UTC.`;
+  document.getElementById('unity-receita-nota').textContent = data.receita_metodo === 'estimada_ecpm_arredondado'
+    ? 'Receitas em faixas estimadas a partir dos eCPMs arredondados e impressões. Não são valores exatos nem pagamentos recebidos.'
+    : 'Receitas e eCPMs em faixas para preservar os valores financeiros internos. Receita estimada não equivale a pagamento recebido.';
+  document.getElementById('unity-cambio').textContent = data.cambio
+    ? `${data.cambio.fonte} de ${day(data.cambio.data)}: US$ 1 = R$ ${new Intl.NumberFormat('pt-BR', {minimumFractionDigits: 4, maximumFractionDigits: 4}).format(data.cambio.usd_brl)}. Conversão referencial das faixas, não câmbio de recebimento.`
+    : 'Cotação não informada: conversão em BRL indisponível.';
+  const formats = {total: 'Total', rewarded: 'Rewarded', banner: 'Banner'};
+  data.periodos.forEach(period => {
+    const id = 'unity-' + period.tipo;
+    document.getElementById(id + '-titulo').textContent = (period.tipo === 'dia'
+      ? 'Dia ' + day(period.fim)
+      : `Acumulado de ${day(period.inicio)} a ${day(period.fim)}`) + ` · ${period.fuso}${period.parcial ? ' · parcial' : ''}`;
+    tableRows(id, period.linhas.map(row => [`${row.jogo} · ${formats[row.formato]}`,
+      number(row.pedidos), number(row.impressoes), row.videos_completos === 'na' ? 'N/A' : number(row.videos_completos),
+      moneyBand(row.receita_usd_faixa, 'USD'), moneyBand(row.receita_brl_faixa, 'BRL'), moneyBand(row.ecpm_usd_faixa, 'USD')]));
+  });
+}
 function ranking(id, rows, field, empty) {
   const list = document.getElementById(id);
   list.replaceChildren();
@@ -80,6 +115,7 @@ async function load() {
     ranking('apps', data.jogos, 'downloads', 'Coleta de downloads pendente.');
     ranking('posts', data.posts, 'views', 'Nenhum post com contagem confirmada.');
     networkTables(data);
+    unityTables(data.unity_ads);
     const date = new Date(data.coletado_em);
     document.getElementById('coleta').textContent = 'Coleta: ' + date.toLocaleDateString('pt-BR', {timeZone: 'America/Sao_Paulo'});
   } catch (error) {

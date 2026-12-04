@@ -52,3 +52,24 @@ Reobservadas 198 publicações editoriais nas quatro redes, incluindo as novas d
 Backfill a partir do Git de `fontes/observacoes.json`: primeira coleta schema2 de10/11 (`3e7f408`), depois23/11 (`e219b93`),24 (`f5d3dd9`),25 (`d0f21b6`),26 (`d757446`),27 (`516432c`),28 (`5cfab91`),29 (`296ed63`),30 (`4887683`),01/12 (`aba17a0`),02 (`f3129e1`) e03 (`f4a80be`). A atualização posterior só de downloads03/12 (`af7701f`) tem o mesmo instante/contadores e não duplica a coleta. Fonte schema1 anterior de10/11 já está coberta pela migração daquele dia. Tentativas ND mantiveram a data da coleta anterior e não viraram pontos fictícios. São12 datas disponíveis; não houve nova coleta entre11 e22/11.
 
 A evolução mostra **contadores acumulados disponíveis na coleta**, não views ocorridas naquele dia. Inventário de posts novo, leituras preservadas de datas anteriores e revisões das plataformas afetam diferenças entre snapshots. Não preencher buracos nem distribuir Meta combinado entre IG/FB. A tabela informa esses limites e permite rolagem em celular sem alterar o restante do layout.
+
+
+## Unity Ads — coleta diária e privacidade (03/12/2026)
+
+A rotina das08h incorpora o retrato Unity coletado pelo responsável pelo Chrome logado, sem criar outro agendamento. Somente leitura em Monetization → Performance/Reporting: tabela por jogo, por formato (rewarded/banner) e por dia; registrar período, fuso e atualização real. Registrar pedidos, impressões, vídeos completos quando disponíveis, receita estimada reportada e eCPM; campos indisponíveis ficam null. Não confundir completos com impressões nem atribuir pedidos de Unspecified aos formatos. Banner não é vídeo completo: N/A. Não calcular fill rate de contadores incompatíveis.
+
+O retrato inicial cobre20/11–03/12, UTC, primeiro dado27/11, atualizado03/12 às23hUTC. O dia03/12 é parcial; não representa o dia BRT fechado. O acumulado é do período informado, não lifetime certificado. Na próxima coleta, preservar início20/11 ou reconciliar histórico antes de chamá-lo acumulado; uma janela móvel de14dias não é acumulado permanente. Não há separação de teste/produção nem vídeos completos neste primeiro relatório.
+
+Os jogos sem linha em alguns dias tiveram zero de pedidos/impressões **derivado por reconciliação**: a soma das linhas diárias disponíveis coincide com o total de cada jogo no mesmo período. Não generalizar ausência como zero em outra coleta. Atribuição das impressões do dia03 a banner deriva dos totais por formato: só Junta tem rewarded no acumulado e nesse dia teve zero impressão. Pedidos por formato continuam indisponíveis. Astrofauna apresenta impressões com zero pedidos no acumulado; preservar a observação, sem corrigir por suposição.
+
+Receita é interna. Publicar **somente faixas amplas**, também para eCPM (valor exato permitiria reconstruir a receita com impressões). USD abaixo de1 vira[0,1); depois[1,10),[10,100) etc. A primeira receita é apenas estimativa baseada em impressões × eCPM arredondado/1000: não é receita exata nem recebimento. O valor nativo arredondado a zero não comprova receita exata zero. A faixa BRL deriva dos extremos da faixa USD, arredondados para fora; nunca do valor financeiro privado. Conversão inicial PTAX venda BCB03/12:5,6065, referência informativa, sem equivalência com câmbio de pagamento. Sem cotação, BRL permanece indisponível.
+
+Retrato interno, eCPMs pontuais, proveniência do painel e reconciliação ficam **fora de todo repositório público**, na ponte privada. Importação:
+
+```sh
+python3 numeros-4577cd/gerar_dados.py --unity-privado /caminho/privado/SNAPSHOT-UNITY-INTERNO.json
+```
+
+O schema interno é1, com coletado_em (dia), atualizado_em (ISO com fuso), cambio opcional, receita_metodo (reportada ou estimada_ecpm_arredondado) e dois periodos (dia/acumulado). Cada período contém inicio/fim/fuso/parcial, total e jogos; jogo contém nome, pedidos/impressoes/videos_completos, receita_usd/ecpm_usd internos e formatos. O módulo valida contadores e concilia totais conhecidos, descarta campos privados e grava só `fontes/unity-publico.json` e `dados.json`. O cache recusa campos financeiros exatos, faixas USD estreitas e conversão BRL que revele valor interno. Testes usam valores financeiros fictícios.
+
+Execução diária sem novo retrato preserva cache e **data Unity anterior**; a coleta social não renova a data da monetização. Falha de leitura exige registrar ND/motivo no relatório privado, não inventar receita nem apagar a última coleta. Nenhuma configuração de anúncios é alterada. Não enviar org ID, URL autenticada, credencial ou valores financeiros exatos no PR, Git ou página.

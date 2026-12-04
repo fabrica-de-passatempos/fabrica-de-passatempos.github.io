@@ -173,6 +173,7 @@ class Tests(unittest.TestCase):
             root = Path(folder)
             script = root / 'gerar_dados.py'
             script.write_text((Path(__file__).parent / 'gerar_dados.py').read_text())
+            (root / 'unity_ads.py').write_text((Path(__file__).parent / 'unity_ads.py').read_text())
             source_path, history_path = root / 'source.json', root / 'history.json'
             source = sample()
             source_path.write_text(json.dumps(source))
