@@ -1,8 +1,8 @@
 {
   "schema": 3,
-  "coletado_em": "2026-12-03T10:17:39-03:00",
+  "coletado_em": "2026-12-04T08:20:00-03:00",
   "downloads_totais": 101,
-  "visualizacoes_totais": 53654,
+  "visualizacoes_totais": 54588,
   "jogos": [
     {
       "nome": "Mar de Argolas",
@@ -72,13 +72,13 @@
       "id": "mda-narrado-nostalgia",
       "titulo": "Lembra desse quase? · narrado",
       "jogo": "Mar de Argolas",
-      "views": 1708
+      "views": 1709
     },
     {
       "id": "cacada-caranguejeira-narrado",
       "titulo": "Olha o tamanho dessa Caranguejeira!",
       "jogo": "Caçada Estelar",
-      "views": 1566
+      "views": 1570
     },
     {
       "id": "l2-01-cacada-radio",
@@ -96,43 +96,43 @@
       "id": "tafim-mda-botoes",
       "titulo": "Dois botões. Você lembra do resto?",
       "jogo": "Mar de Argolas",
-      "views": 1412
+      "views": 1415
     }
   ],
   "redes": [
     {
       "rede": "YouTube",
-      "views": 22346,
-      "posts": 76,
-      "percentual": 41.65,
-      "media": 294.03
+      "views": 22886,
+      "posts": 78,
+      "percentual": 41.92,
+      "media": 293.41
     },
     {
       "rede": "Instagram",
-      "views": 15362,
-      "posts": 76,
-      "percentual": 28.63,
-      "media": 202.13
+      "views": 15536,
+      "posts": 78,
+      "percentual": 28.46,
+      "media": 199.18
     },
     {
       "rede": "Facebook",
-      "views": 12648,
-      "posts": 73,
+      "views": 12868,
+      "posts": 75,
       "percentual": 23.57,
-      "media": 173.26
+      "media": 171.57
     },
     {
       "rede": "TikTok",
       "views": 2633,
       "posts": 38,
-      "percentual": 4.91,
+      "percentual": 4.82,
       "media": 69.29
     },
     {
       "rede": "Meta (IG+FB)",
       "views": 665,
       "posts": 1,
-      "percentual": 1.24,
+      "percentual": 1.22,
       "media": 665.0
     }
   ],
@@ -496,12 +496,42 @@
           "posts": 1
         }
       ]
+    },
+    {
+      "coletado_em": "2026-12-04T08:20:00-03:00",
+      "redes": [
+        {
+          "rede": "YouTube",
+          "views": 22886,
+          "posts": 78
+        },
+        {
+          "rede": "Instagram",
+          "views": 15536,
+          "posts": 78
+        },
+        {
+          "rede": "Facebook",
+          "views": 12868,
+          "posts": 75
+        },
+        {
+          "rede": "TikTok",
+          "views": 2633,
+          "posts": 38
+        },
+        {
+          "rede": "Meta (IG+FB)",
+          "views": 665,
+          "posts": 1
+        }
+      ]
     }
   ],
   "unity_ads": {
     "schema": 1,
-    "coletado_em": "2026-12-03",
-    "atualizado_em": "2026-12-03T23:00:00Z",
+    "coletado_em": "2026-12-04",
+    "atualizado_em": "2026-12-04T02:00:00Z",
     "receita_metodo": "estimada_ecpm_arredondado",
     "cambio": {
       "usd_brl": 5.6065,
@@ -514,7 +544,7 @@
         "inicio": "2026-12-03",
         "fim": "2026-12-03",
         "fuso": "UTC",
-        "parcial": true,
+        "parcial": false,
         "linhas": [
           {
             "jogo": "Todos os jogos",
@@ -818,7 +848,7 @@
         "inicio": "2026-11-20",
         "fim": "2026-12-03",
         "fuso": "UTC",
-        "parcial": true,
+        "parcial": false,
         "linhas": [
           {
             "jogo": "Todos os jogos",
