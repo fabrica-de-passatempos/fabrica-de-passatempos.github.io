@@ -390,6 +390,36 @@
           "posts": 1
         }
       ]
+    },
+    {
+      "coletado_em": "2026-12-05T08:15:56-03:00",
+      "redes": [
+        {
+          "rede": "YouTube",
+          "views": 25103,
+          "posts": 80
+        },
+        {
+          "rede": "Instagram",
+          "views": 15863,
+          "posts": 80
+        },
+        {
+          "rede": "Facebook",
+          "views": 12878,
+          "posts": 77
+        },
+        {
+          "rede": "TikTok",
+          "views": 2633,
+          "posts": 38
+        },
+        {
+          "rede": "Meta (IG+FB)",
+          "views": 665,
+          "posts": 1
+        }
+      ]
     }
   ]
 }
