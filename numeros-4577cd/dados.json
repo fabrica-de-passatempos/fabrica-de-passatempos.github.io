@@ -1,12 +1,12 @@
 {
   "schema": 3,
-  "coletado_em": "2026-12-05T08:15:56-03:00",
-  "downloads_totais": 102,
-  "visualizacoes_totais": 57142,
+  "coletado_em": "2026-12-06T11:46:20-03:00",
+  "downloads_totais": 103,
+  "visualizacoes_totais": 61464,
   "jogos": [
     {
       "nome": "Mar de Argolas",
-      "downloads": 25
+      "downloads": 26
     },
     {
       "nome": "Astrofauna",
@@ -39,22 +39,34 @@
   ],
   "posts": [
     {
+      "id": "enc-combo4",
+      "titulo": "Uma peça pequena. Um combo de quatro!",
+      "jogo": "Encaixa!",
+      "views": 2749
+    },
+    {
+      "id": "tafim-enc-gelo",
+      "titulo": "E quando o gelo começa a subir?",
+      "jogo": "Encaixa!",
+      "views": 2634
+    },
+    {
       "id": "falta-uma",
       "titulo": "Falta uma",
       "jogo": "Mar de Argolas",
-      "views": 2292
+      "views": 2293
     },
     {
       "id": "marte",
       "titulo": "Contra o relógio em Marte",
       "jogo": "Encaixa!",
-      "views": 2271
+      "views": 2272
     },
     {
       "id": "mda-ultima-narrado",
       "titulo": "Quase entrou! Falta só uma argola",
       "jogo": "Mar de Argolas",
-      "views": 2257
+      "views": 2258
     },
     {
       "id": "react",
@@ -75,64 +87,52 @@
       "views": 1710
     },
     {
+      "id": "enc-avalanche-narrado",
+      "titulo": "O gelo sobe, e cada encaixe abre espaço",
+      "jogo": "Encaixa!",
+      "views": 1646
+    },
+    {
       "id": "cacada-caranguejeira-narrado",
       "titulo": "Olha o tamanho dessa Caranguejeira!",
       "jogo": "Caçada Estelar",
       "views": 1570
-    },
-    {
-      "id": "l2-01-cacada-radio",
-      "titulo": "Que missão veio pelo rádio?",
-      "jogo": "Caçada Estelar",
-      "views": 1513
-    },
-    {
-      "id": "enc-combo4",
-      "titulo": "Uma peça pequena. Um combo de quatro!",
-      "jogo": "Encaixa!",
-      "views": 1478
-    },
-    {
-      "id": "tafim-mda-botoes",
-      "titulo": "Dois botões. Você lembra do resto?",
-      "jogo": "Mar de Argolas",
-      "views": 1419
     }
   ],
   "redes": [
     {
       "rede": "YouTube",
-      "views": 25103,
-      "posts": 80,
-      "percentual": 43.93,
-      "media": 313.79
+      "views": 29163,
+      "posts": 82,
+      "percentual": 47.45,
+      "media": 355.65
     },
     {
       "rede": "Instagram",
-      "views": 15863,
-      "posts": 80,
-      "percentual": 27.76,
-      "media": 198.29
+      "views": 16115,
+      "posts": 82,
+      "percentual": 26.22,
+      "media": 196.52
     },
     {
       "rede": "Facebook",
-      "views": 12878,
-      "posts": 77,
-      "percentual": 22.54,
-      "media": 167.25
+      "views": 12888,
+      "posts": 79,
+      "percentual": 20.97,
+      "media": 163.14
     },
     {
       "rede": "TikTok",
       "views": 2633,
       "posts": 38,
-      "percentual": 4.61,
+      "percentual": 4.28,
       "media": 69.29
     },
     {
       "rede": "Meta (IG+FB)",
       "views": 665,
       "posts": 1,
-      "percentual": 1.16,
+      "percentual": 1.08,
       "media": 665.0
     }
   ],
@@ -556,12 +556,42 @@
           "posts": 1
         }
       ]
+    },
+    {
+      "coletado_em": "2026-12-06T11:46:20-03:00",
+      "redes": [
+        {
+          "rede": "YouTube",
+          "views": 29163,
+          "posts": 82
+        },
+        {
+          "rede": "Instagram",
+          "views": 16115,
+          "posts": 82
+        },
+        {
+          "rede": "Facebook",
+          "views": 12888,
+          "posts": 79
+        },
+        {
+          "rede": "TikTok",
+          "views": 2633,
+          "posts": 38
+        },
+        {
+          "rede": "Meta (IG+FB)",
+          "views": 665,
+          "posts": 1
+        }
+      ]
     }
   ],
   "unity_ads": {
     "schema": 1,
-    "coletado_em": "2026-12-05",
-    "atualizado_em": "2026-12-05T03:00:00Z",
+    "coletado_em": "2026-12-06",
+    "atualizado_em": "2026-12-06T14:00:00Z",
     "receita_metodo": "estimada_ecpm_arredondado",
     "cambio": {
       "usd_brl": 5.6065,
@@ -571,20 +601,29 @@
     "periodos": [
       {
         "tipo": "dia",
-        "inicio": "2026-12-05",
-        "fim": "2026-12-05",
+        "inicio": "2026-12-06",
+        "fim": "2026-12-06",
         "fuso": "UTC",
         "parcial": true,
         "linhas": [
           {
             "jogo": "Todos os jogos",
             "formato": "total",
-            "pedidos": 1,
-            "impressoes": 0,
+            "pedidos": 9,
+            "impressoes": 9,
             "videos_completos": null,
-            "receita_usd_faixa": null,
-            "receita_brl_faixa": null,
-            "ecpm_usd_faixa": null
+            "receita_usd_faixa": {
+              "minimo": 0.0,
+              "maximo": 1.0
+            },
+            "receita_brl_faixa": {
+              "minimo": 0.0,
+              "maximo": 5.61
+            },
+            "ecpm_usd_faixa": {
+              "minimo": 0.0,
+              "maximo": 1.0
+            }
           },
           {
             "jogo": "Astrofauna",
@@ -649,7 +688,7 @@
           {
             "jogo": "Caçada Estelar",
             "formato": "total",
-            "pedidos": 1,
+            "pedidos": 0,
             "impressoes": 0,
             "videos_completos": null,
             "receita_usd_faixa": null,
@@ -679,18 +718,27 @@
           {
             "jogo": "Encaixa!",
             "formato": "total",
-            "pedidos": 0,
-            "impressoes": 0,
+            "pedidos": 9,
+            "impressoes": 9,
             "videos_completos": null,
-            "receita_usd_faixa": null,
-            "receita_brl_faixa": null,
-            "ecpm_usd_faixa": null
+            "receita_usd_faixa": {
+              "minimo": 0.0,
+              "maximo": 1.0
+            },
+            "receita_brl_faixa": {
+              "minimo": 0.0,
+              "maximo": 5.61
+            },
+            "ecpm_usd_faixa": {
+              "minimo": 0.0,
+              "maximo": 1.0
+            }
           },
           {
             "jogo": "Encaixa!",
             "formato": "rewarded",
             "pedidos": null,
-            "impressoes": 0,
+            "impressoes": null,
             "videos_completos": null,
             "receita_usd_faixa": null,
             "receita_brl_faixa": null,
@@ -700,11 +748,20 @@
             "jogo": "Encaixa!",
             "formato": "banner",
             "pedidos": null,
-            "impressoes": 0,
+            "impressoes": 9,
             "videos_completos": "na",
-            "receita_usd_faixa": null,
-            "receita_brl_faixa": null,
-            "ecpm_usd_faixa": null
+            "receita_usd_faixa": {
+              "minimo": 0.0,
+              "maximo": 1.0
+            },
+            "receita_brl_faixa": {
+              "minimo": 0.0,
+              "maximo": 5.61
+            },
+            "ecpm_usd_faixa": {
+              "minimo": 0.0,
+              "maximo": 1.0
+            }
           },
           {
             "jogo": "Junta Noel",
@@ -831,15 +888,15 @@
       {
         "tipo": "acumulado",
         "inicio": "2026-11-20",
-        "fim": "2026-12-05",
+        "fim": "2026-12-06",
         "fuso": "UTC",
         "parcial": true,
         "linhas": [
           {
             "jogo": "Todos os jogos",
             "formato": "total",
-            "pedidos": 55,
-            "impressoes": 21,
+            "pedidos": 78,
+            "impressoes": 34,
             "videos_completos": null,
             "receita_usd_faixa": {
               "minimo": 0.0,
@@ -877,10 +934,16 @@
             "jogo": "Astrofauna",
             "formato": "rewarded",
             "pedidos": null,
-            "impressoes": 0,
+            "impressoes": null,
             "videos_completos": null,
-            "receita_usd_faixa": null,
-            "receita_brl_faixa": null,
+            "receita_usd_faixa": {
+              "minimo": 0.0,
+              "maximo": 1.0
+            },
+            "receita_brl_faixa": {
+              "minimo": 0.0,
+              "maximo": 5.61
+            },
             "ecpm_usd_faixa": null
           },
           {
@@ -925,10 +988,16 @@
             "jogo": "Atlas do Tempo",
             "formato": "rewarded",
             "pedidos": null,
-            "impressoes": 0,
+            "impressoes": null,
             "videos_completos": null,
-            "receita_usd_faixa": null,
-            "receita_brl_faixa": null,
+            "receita_usd_faixa": {
+              "minimo": 0.0,
+              "maximo": 1.0
+            },
+            "receita_brl_faixa": {
+              "minimo": 0.0,
+              "maximo": 5.61
+            },
             "ecpm_usd_faixa": null
           },
           {
@@ -973,10 +1042,16 @@
             "jogo": "Caçada Estelar",
             "formato": "rewarded",
             "pedidos": null,
-            "impressoes": 0,
+            "impressoes": null,
             "videos_completos": null,
-            "receita_usd_faixa": null,
-            "receita_brl_faixa": null,
+            "receita_usd_faixa": {
+              "minimo": 0.0,
+              "maximo": 1.0
+            },
+            "receita_brl_faixa": {
+              "minimo": 0.0,
+              "maximo": 5.61
+            },
             "ecpm_usd_faixa": null
           },
           {
@@ -1001,8 +1076,8 @@
           {
             "jogo": "Encaixa!",
             "formato": "total",
-            "pedidos": 6,
-            "impressoes": 2,
+            "pedidos": 29,
+            "impressoes": 15,
             "videos_completos": null,
             "receita_usd_faixa": {
               "minimo": 0.0,
@@ -1021,17 +1096,23 @@
             "jogo": "Encaixa!",
             "formato": "rewarded",
             "pedidos": null,
-            "impressoes": 0,
+            "impressoes": null,
             "videos_completos": null,
-            "receita_usd_faixa": null,
-            "receita_brl_faixa": null,
+            "receita_usd_faixa": {
+              "minimo": 0.0,
+              "maximo": 1.0
+            },
+            "receita_brl_faixa": {
+              "minimo": 0.0,
+              "maximo": 5.61
+            },
             "ecpm_usd_faixa": null
           },
           {
             "jogo": "Encaixa!",
             "formato": "banner",
             "pedidos": null,
-            "impressoes": 2,
+            "impressoes": 14,
             "videos_completos": "na",
             "receita_usd_faixa": {
               "minimo": 0.0,
@@ -1126,10 +1207,16 @@
             "jogo": "Mar de Argolas",
             "formato": "rewarded",
             "pedidos": null,
-            "impressoes": 0,
+            "impressoes": null,
             "videos_completos": null,
-            "receita_usd_faixa": null,
-            "receita_brl_faixa": null,
+            "receita_usd_faixa": {
+              "minimo": 0.0,
+              "maximo": 1.0
+            },
+            "receita_brl_faixa": {
+              "minimo": 0.0,
+              "maximo": 5.61
+            },
             "ecpm_usd_faixa": null
           },
           {
@@ -1173,8 +1260,14 @@
             "pedidos": null,
             "impressoes": 0,
             "videos_completos": null,
-            "receita_usd_faixa": null,
-            "receita_brl_faixa": null,
+            "receita_usd_faixa": {
+              "minimo": 0.0,
+              "maximo": 1.0
+            },
+            "receita_brl_faixa": {
+              "minimo": 0.0,
+              "maximo": 5.61
+            },
             "ecpm_usd_faixa": null
           },
           {
@@ -1183,8 +1276,14 @@
             "pedidos": null,
             "impressoes": 0,
             "videos_completos": "na",
-            "receita_usd_faixa": null,
-            "receita_brl_faixa": null,
+            "receita_usd_faixa": {
+              "minimo": 0.0,
+              "maximo": 1.0
+            },
+            "receita_brl_faixa": {
+              "minimo": 0.0,
+              "maximo": 5.61
+            },
             "ecpm_usd_faixa": null
           },
           {
@@ -1209,8 +1308,14 @@
             "pedidos": null,
             "impressoes": 0,
             "videos_completos": null,
-            "receita_usd_faixa": null,
-            "receita_brl_faixa": null,
+            "receita_usd_faixa": {
+              "minimo": 0.0,
+              "maximo": 1.0
+            },
+            "receita_brl_faixa": {
+              "minimo": 0.0,
+              "maximo": 5.61
+            },
             "ecpm_usd_faixa": null
           },
           {
@@ -1219,8 +1324,14 @@
             "pedidos": null,
             "impressoes": 0,
             "videos_completos": "na",
-            "receita_usd_faixa": null,
-            "receita_brl_faixa": null,
+            "receita_usd_faixa": {
+              "minimo": 0.0,
+              "maximo": 1.0
+            },
+            "receita_brl_faixa": {
+              "minimo": 0.0,
+              "maximo": 5.61
+            },
             "ecpm_usd_faixa": null
           }
         ]
