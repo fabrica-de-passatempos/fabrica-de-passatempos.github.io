@@ -1,12 +1,12 @@
 {
   "schema": 3,
-  "coletado_em": "2026-12-07T09:39:01-03:00",
-  "downloads_totais": 132,
-  "visualizacoes_totais": 63128,
+  "coletado_em": "2026-12-08T11:44:15-03:00",
+  "downloads_totais": 157,
+  "visualizacoes_totais": 65282,
   "jogos": [
     {
       "nome": "Encaixa!",
-      "downloads": 51
+      "downloads": 76
     },
     {
       "nome": "Mar de Argolas",
@@ -42,13 +42,13 @@
       "id": "enc-combo4",
       "titulo": "Uma peça pequena. Um combo de quatro!",
       "jogo": "Encaixa!",
-      "views": 2942
+      "views": 3249
     },
     {
       "id": "tafim-enc-gelo",
       "titulo": "E quando o gelo começa a subir?",
       "jogo": "Encaixa!",
-      "views": 2807
+      "views": 3148
     },
     {
       "id": "falta-uma",
@@ -60,7 +60,7 @@
       "id": "marte",
       "titulo": "Contra o relógio em Marte",
       "jogo": "Encaixa!",
-      "views": 2272
+      "views": 2273
     },
     {
       "id": "mda-ultima-narrado",
@@ -81,16 +81,16 @@
       "views": 1875
     },
     {
+      "id": "enc-avalanche-narrado",
+      "titulo": "O gelo sobe, e cada encaixe abre espaço",
+      "jogo": "Encaixa!",
+      "views": 1755
+    },
+    {
       "id": "mda-narrado-nostalgia",
       "titulo": "Lembra desse quase? · narrado",
       "jogo": "Mar de Argolas",
       "views": 1710
-    },
-    {
-      "id": "enc-avalanche-narrado",
-      "titulo": "O gelo sobe, e cada encaixe abre espaço",
-      "jogo": "Encaixa!",
-      "views": 1675
     },
     {
       "id": "cacada-caranguejeira-narrado",
@@ -102,37 +102,37 @@
   "redes": [
     {
       "rede": "YouTube",
-      "views": 30680,
-      "posts": 84,
-      "percentual": 48.6,
-      "media": 365.24
+      "views": 32724,
+      "posts": 86,
+      "percentual": 50.13,
+      "media": 380.51
     },
     {
       "rede": "Instagram",
-      "views": 16261,
-      "posts": 84,
-      "percentual": 25.76,
-      "media": 193.58
+      "views": 16363,
+      "posts": 86,
+      "percentual": 25.07,
+      "media": 190.27
     },
     {
       "rede": "Facebook",
-      "views": 12889,
-      "posts": 81,
-      "percentual": 20.42,
-      "media": 159.12
+      "views": 12897,
+      "posts": 83,
+      "percentual": 19.76,
+      "media": 155.39
     },
     {
       "rede": "TikTok",
       "views": 2633,
       "posts": 38,
-      "percentual": 4.17,
+      "percentual": 4.03,
       "media": 69.29
     },
     {
       "rede": "Meta (IG+FB)",
       "views": 665,
       "posts": 1,
-      "percentual": 1.05,
+      "percentual": 1.02,
       "media": 665.0
     }
   ],
@@ -616,12 +616,42 @@
           "posts": 1
         }
       ]
+    },
+    {
+      "coletado_em": "2026-12-08T11:44:15-03:00",
+      "redes": [
+        {
+          "rede": "YouTube",
+          "views": 32724,
+          "posts": 86
+        },
+        {
+          "rede": "Instagram",
+          "views": 16363,
+          "posts": 86
+        },
+        {
+          "rede": "Facebook",
+          "views": 12897,
+          "posts": 83
+        },
+        {
+          "rede": "TikTok",
+          "views": 2633,
+          "posts": 38
+        },
+        {
+          "rede": "Meta (IG+FB)",
+          "views": 665,
+          "posts": 1
+        }
+      ]
     }
   ],
   "unity_ads": {
     "schema": 1,
-    "coletado_em": "2026-12-07",
-    "atualizado_em": "2026-12-07T11:00:00Z",
+    "coletado_em": "2026-12-08",
+    "atualizado_em": "2026-12-08T13:00:00Z",
     "receita_metodo": "estimada_ecpm_arredondado",
     "cambio": {
       "usd_brl": 5.6065,
@@ -631,16 +661,16 @@
     "periodos": [
       {
         "tipo": "dia",
-        "inicio": "2026-12-07",
-        "fim": "2026-12-07",
+        "inicio": "2026-12-08",
+        "fim": "2026-12-08",
         "fuso": "UTC",
         "parcial": true,
         "linhas": [
           {
             "jogo": "Todos os jogos",
             "formato": "total",
-            "pedidos": 4,
-            "impressoes": 3,
+            "pedidos": 10,
+            "impressoes": 6,
             "videos_completos": null,
             "receita_usd_faixa": {
               "minimo": 0.0,
@@ -659,7 +689,97 @@
             "jogo": "Astrofauna",
             "formato": "total",
             "pedidos": 0,
-            "impressoes": 3,
+            "impressoes": 0,
+            "videos_completos": null,
+            "receita_usd_faixa": null,
+            "receita_brl_faixa": null,
+            "ecpm_usd_faixa": null
+          },
+          {
+            "jogo": "Astrofauna",
+            "formato": "rewarded",
+            "pedidos": null,
+            "impressoes": 0,
+            "videos_completos": null,
+            "receita_usd_faixa": null,
+            "receita_brl_faixa": null,
+            "ecpm_usd_faixa": null
+          },
+          {
+            "jogo": "Astrofauna",
+            "formato": "banner",
+            "pedidos": null,
+            "impressoes": 0,
+            "videos_completos": "na",
+            "receita_usd_faixa": null,
+            "receita_brl_faixa": null,
+            "ecpm_usd_faixa": null
+          },
+          {
+            "jogo": "Atlas do Tempo",
+            "formato": "total",
+            "pedidos": 0,
+            "impressoes": 0,
+            "videos_completos": null,
+            "receita_usd_faixa": null,
+            "receita_brl_faixa": null,
+            "ecpm_usd_faixa": null
+          },
+          {
+            "jogo": "Atlas do Tempo",
+            "formato": "rewarded",
+            "pedidos": null,
+            "impressoes": 0,
+            "videos_completos": null,
+            "receita_usd_faixa": null,
+            "receita_brl_faixa": null,
+            "ecpm_usd_faixa": null
+          },
+          {
+            "jogo": "Atlas do Tempo",
+            "formato": "banner",
+            "pedidos": null,
+            "impressoes": 0,
+            "videos_completos": "na",
+            "receita_usd_faixa": null,
+            "receita_brl_faixa": null,
+            "ecpm_usd_faixa": null
+          },
+          {
+            "jogo": "Caçada Estelar",
+            "formato": "total",
+            "pedidos": 0,
+            "impressoes": 0,
+            "videos_completos": null,
+            "receita_usd_faixa": null,
+            "receita_brl_faixa": null,
+            "ecpm_usd_faixa": null
+          },
+          {
+            "jogo": "Caçada Estelar",
+            "formato": "rewarded",
+            "pedidos": null,
+            "impressoes": 0,
+            "videos_completos": null,
+            "receita_usd_faixa": null,
+            "receita_brl_faixa": null,
+            "ecpm_usd_faixa": null
+          },
+          {
+            "jogo": "Caçada Estelar",
+            "formato": "banner",
+            "pedidos": null,
+            "impressoes": 0,
+            "videos_completos": "na",
+            "receita_usd_faixa": null,
+            "receita_brl_faixa": null,
+            "ecpm_usd_faixa": null
+          },
+          {
+            "jogo": "Encaixa!",
+            "formato": "total",
+            "pedidos": 9,
+            "impressoes": 6,
             "videos_completos": null,
             "receita_usd_faixa": {
               "minimo": 0.0,
@@ -675,7 +795,7 @@
             }
           },
           {
-            "jogo": "Astrofauna",
+            "jogo": "Encaixa!",
             "formato": "rewarded",
             "pedidos": null,
             "impressoes": null,
@@ -685,10 +805,10 @@
             "ecpm_usd_faixa": null
           },
           {
-            "jogo": "Astrofauna",
+            "jogo": "Encaixa!",
             "formato": "banner",
             "pedidos": null,
-            "impressoes": 3,
+            "impressoes": 6,
             "videos_completos": "na",
             "receita_usd_faixa": {
               "minimo": 0.0,
@@ -702,96 +822,6 @@
               "minimo": 0.0,
               "maximo": 1.0
             }
-          },
-          {
-            "jogo": "Atlas do Tempo",
-            "formato": "total",
-            "pedidos": 0,
-            "impressoes": 0,
-            "videos_completos": null,
-            "receita_usd_faixa": null,
-            "receita_brl_faixa": null,
-            "ecpm_usd_faixa": null
-          },
-          {
-            "jogo": "Atlas do Tempo",
-            "formato": "rewarded",
-            "pedidos": null,
-            "impressoes": 0,
-            "videos_completos": null,
-            "receita_usd_faixa": null,
-            "receita_brl_faixa": null,
-            "ecpm_usd_faixa": null
-          },
-          {
-            "jogo": "Atlas do Tempo",
-            "formato": "banner",
-            "pedidos": null,
-            "impressoes": 0,
-            "videos_completos": "na",
-            "receita_usd_faixa": null,
-            "receita_brl_faixa": null,
-            "ecpm_usd_faixa": null
-          },
-          {
-            "jogo": "Caçada Estelar",
-            "formato": "total",
-            "pedidos": 0,
-            "impressoes": 0,
-            "videos_completos": null,
-            "receita_usd_faixa": null,
-            "receita_brl_faixa": null,
-            "ecpm_usd_faixa": null
-          },
-          {
-            "jogo": "Caçada Estelar",
-            "formato": "rewarded",
-            "pedidos": null,
-            "impressoes": 0,
-            "videos_completos": null,
-            "receita_usd_faixa": null,
-            "receita_brl_faixa": null,
-            "ecpm_usd_faixa": null
-          },
-          {
-            "jogo": "Caçada Estelar",
-            "formato": "banner",
-            "pedidos": null,
-            "impressoes": 0,
-            "videos_completos": "na",
-            "receita_usd_faixa": null,
-            "receita_brl_faixa": null,
-            "ecpm_usd_faixa": null
-          },
-          {
-            "jogo": "Encaixa!",
-            "formato": "total",
-            "pedidos": 4,
-            "impressoes": 0,
-            "videos_completos": null,
-            "receita_usd_faixa": null,
-            "receita_brl_faixa": null,
-            "ecpm_usd_faixa": null
-          },
-          {
-            "jogo": "Encaixa!",
-            "formato": "rewarded",
-            "pedidos": null,
-            "impressoes": 0,
-            "videos_completos": null,
-            "receita_usd_faixa": null,
-            "receita_brl_faixa": null,
-            "ecpm_usd_faixa": null
-          },
-          {
-            "jogo": "Encaixa!",
-            "formato": "banner",
-            "pedidos": null,
-            "impressoes": 0,
-            "videos_completos": "na",
-            "receita_usd_faixa": null,
-            "receita_brl_faixa": null,
-            "ecpm_usd_faixa": null
           },
           {
             "jogo": "Junta Noel",
@@ -826,7 +856,7 @@
           {
             "jogo": "Mar de Argolas",
             "formato": "total",
-            "pedidos": 0,
+            "pedidos": 1,
             "impressoes": 0,
             "videos_completos": null,
             "receita_usd_faixa": null,
@@ -918,15 +948,15 @@
       {
         "tipo": "acumulado",
         "inicio": "2026-11-20",
-        "fim": "2026-12-07",
+        "fim": "2026-12-08",
         "fuso": "UTC",
         "parcial": true,
         "linhas": [
           {
             "jogo": "Todos os jogos",
             "formato": "total",
-            "pedidos": 114,
-            "impressoes": 54,
+            "pedidos": 148,
+            "impressoes": 65,
             "videos_completos": null,
             "receita_usd_faixa": {
               "minimo": 0.0,
@@ -992,7 +1022,7 @@
           {
             "jogo": "Atlas do Tempo",
             "formato": "total",
-            "pedidos": 5,
+            "pedidos": 15,
             "impressoes": 3,
             "videos_completos": null,
             "receita_usd_faixa": {
@@ -1022,20 +1052,11 @@
             "jogo": "Atlas do Tempo",
             "formato": "banner",
             "pedidos": null,
-            "impressoes": 3,
+            "impressoes": null,
             "videos_completos": "na",
-            "receita_usd_faixa": {
-              "minimo": 0.0,
-              "maximo": 1.0
-            },
-            "receita_brl_faixa": {
-              "minimo": 0.0,
-              "maximo": 5.61
-            },
-            "ecpm_usd_faixa": {
-              "minimo": 0.0,
-              "maximo": 1.0
-            }
+            "receita_usd_faixa": null,
+            "receita_brl_faixa": null,
+            "ecpm_usd_faixa": null
           },
           {
             "jogo": "Caçada Estelar",
@@ -1079,8 +1100,8 @@
           {
             "jogo": "Encaixa!",
             "formato": "total",
-            "pedidos": 64,
-            "impressoes": 32,
+            "pedidos": 87,
+            "impressoes": 43,
             "videos_completos": null,
             "receita_usd_faixa": {
               "minimo": 0.0,
@@ -1099,7 +1120,7 @@
             "jogo": "Encaixa!",
             "formato": "rewarded",
             "pedidos": null,
-            "impressoes": 1,
+            "impressoes": 4,
             "videos_completos": null,
             "receita_usd_faixa": {
               "minimo": 0.0,
@@ -1118,7 +1139,7 @@
             "jogo": "Encaixa!",
             "formato": "banner",
             "pedidos": null,
-            "impressoes": 31,
+            "impressoes": 39,
             "videos_completos": "na",
             "receita_usd_faixa": {
               "minimo": 0.0,
@@ -1193,7 +1214,7 @@
           {
             "jogo": "Mar de Argolas",
             "formato": "total",
-            "pedidos": 24,
+            "pedidos": 25,
             "impressoes": 3,
             "videos_completos": null,
             "receita_usd_faixa": {
@@ -1223,20 +1244,11 @@
             "jogo": "Mar de Argolas",
             "formato": "banner",
             "pedidos": null,
-            "impressoes": 3,
+            "impressoes": null,
             "videos_completos": "na",
-            "receita_usd_faixa": {
-              "minimo": 0.0,
-              "maximo": 1.0
-            },
-            "receita_brl_faixa": {
-              "minimo": 0.0,
-              "maximo": 5.61
-            },
-            "ecpm_usd_faixa": {
-              "minimo": 0.0,
-              "maximo": 1.0
-            }
+            "receita_usd_faixa": null,
+            "receita_brl_faixa": null,
+            "ecpm_usd_faixa": null
           },
           {
             "jogo": "Na Mesma Pilha",
