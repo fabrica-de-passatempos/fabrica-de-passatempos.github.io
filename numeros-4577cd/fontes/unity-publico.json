@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "coletado_em": "2026-12-08",
-  "atualizado_em": "2026-12-08T13:00:00Z",
+  "coletado_em": "2026-12-09",
+  "atualizado_em": "2026-12-09T06:00:00Z",
   "receita_metodo": "estimada_ecpm_arredondado",
   "cambio": {
     "usd_brl": 5.6065,
@@ -11,16 +11,16 @@
   "periodos": [
     {
       "tipo": "dia",
-      "inicio": "2026-12-08",
-      "fim": "2026-12-08",
+      "inicio": "2026-12-09",
+      "fim": "2026-12-09",
       "fuso": "UTC",
       "parcial": true,
       "linhas": [
         {
           "jogo": "Todos os jogos",
           "formato": "total",
-          "pedidos": 10,
-          "impressoes": 6,
+          "pedidos": 1,
+          "impressoes": 1,
           "videos_completos": null,
           "receita_usd_faixa": {
             "minimo": 0.0,
@@ -31,8 +31,8 @@
             "maximo": 5.61
           },
           "ecpm_usd_faixa": {
-            "minimo": 0.0,
-            "maximo": 1.0
+            "minimo": 1.0,
+            "maximo": 10.0
           }
         },
         {
@@ -98,38 +98,8 @@
         {
           "jogo": "Caçada Estelar",
           "formato": "total",
-          "pedidos": 0,
-          "impressoes": 0,
-          "videos_completos": null,
-          "receita_usd_faixa": null,
-          "receita_brl_faixa": null,
-          "ecpm_usd_faixa": null
-        },
-        {
-          "jogo": "Caçada Estelar",
-          "formato": "rewarded",
-          "pedidos": null,
-          "impressoes": 0,
-          "videos_completos": null,
-          "receita_usd_faixa": null,
-          "receita_brl_faixa": null,
-          "ecpm_usd_faixa": null
-        },
-        {
-          "jogo": "Caçada Estelar",
-          "formato": "banner",
-          "pedidos": null,
-          "impressoes": 0,
-          "videos_completos": "na",
-          "receita_usd_faixa": null,
-          "receita_brl_faixa": null,
-          "ecpm_usd_faixa": null
-        },
-        {
-          "jogo": "Encaixa!",
-          "formato": "total",
-          "pedidos": 9,
-          "impressoes": 6,
+          "pedidos": 1,
+          "impressoes": 1,
           "videos_completos": null,
           "receita_usd_faixa": {
             "minimo": 0.0,
@@ -140,15 +110,54 @@
             "maximo": 5.61
           },
           "ecpm_usd_faixa": {
-            "minimo": 0.0,
-            "maximo": 1.0
+            "minimo": 1.0,
+            "maximo": 10.0
           }
         },
         {
-          "jogo": "Encaixa!",
+          "jogo": "Caçada Estelar",
           "formato": "rewarded",
+          "pedidos": null,
+          "impressoes": 1,
+          "videos_completos": null,
+          "receita_usd_faixa": {
+            "minimo": 0.0,
+            "maximo": 1.0
+          },
+          "receita_brl_faixa": {
+            "minimo": 0.0,
+            "maximo": 5.61
+          },
+          "ecpm_usd_faixa": {
+            "minimo": 1.0,
+            "maximo": 10.0
+          }
+        },
+        {
+          "jogo": "Caçada Estelar",
+          "formato": "banner",
           "pedidos": null,
           "impressoes": null,
+          "videos_completos": "na",
+          "receita_usd_faixa": null,
+          "receita_brl_faixa": null,
+          "ecpm_usd_faixa": null
+        },
+        {
+          "jogo": "Encaixa!",
+          "formato": "total",
+          "pedidos": 0,
+          "impressoes": 0,
+          "videos_completos": null,
+          "receita_usd_faixa": null,
+          "receita_brl_faixa": null,
+          "ecpm_usd_faixa": null
+        },
+        {
+          "jogo": "Encaixa!",
+          "formato": "rewarded",
+          "pedidos": null,
+          "impressoes": 0,
           "videos_completos": null,
           "receita_usd_faixa": null,
           "receita_brl_faixa": null,
@@ -158,20 +167,11 @@
           "jogo": "Encaixa!",
           "formato": "banner",
           "pedidos": null,
-          "impressoes": 6,
+          "impressoes": 0,
           "videos_completos": "na",
-          "receita_usd_faixa": {
-            "minimo": 0.0,
-            "maximo": 1.0
-          },
-          "receita_brl_faixa": {
-            "minimo": 0.0,
-            "maximo": 5.61
-          },
-          "ecpm_usd_faixa": {
-            "minimo": 0.0,
-            "maximo": 1.0
-          }
+          "receita_usd_faixa": null,
+          "receita_brl_faixa": null,
+          "ecpm_usd_faixa": null
         },
         {
           "jogo": "Junta Noel",
@@ -206,7 +206,7 @@
         {
           "jogo": "Mar de Argolas",
           "formato": "total",
-          "pedidos": 1,
+          "pedidos": 0,
           "impressoes": 0,
           "videos_completos": null,
           "receita_usd_faixa": null,
@@ -298,15 +298,15 @@
     {
       "tipo": "acumulado",
       "inicio": "2026-11-20",
-      "fim": "2026-12-08",
+      "fim": "2026-12-09",
       "fuso": "UTC",
       "parcial": true,
       "linhas": [
         {
           "jogo": "Todos os jogos",
           "formato": "total",
-          "pedidos": 148,
-          "impressoes": 65,
+          "pedidos": 158,
+          "impressoes": 74,
           "videos_completos": null,
           "receita_usd_faixa": {
             "minimo": 0.0,
@@ -354,20 +354,11 @@
           "jogo": "Astrofauna",
           "formato": "banner",
           "pedidos": null,
-          "impressoes": 8,
+          "impressoes": null,
           "videos_completos": "na",
-          "receita_usd_faixa": {
-            "minimo": 0.0,
-            "maximo": 1.0
-          },
-          "receita_brl_faixa": {
-            "minimo": 0.0,
-            "maximo": 5.61
-          },
-          "ecpm_usd_faixa": {
-            "minimo": 0.0,
-            "maximo": 1.0
-          }
+          "receita_usd_faixa": null,
+          "receita_brl_faixa": null,
+          "ecpm_usd_faixa": null
         },
         {
           "jogo": "Atlas do Tempo",
@@ -411,8 +402,8 @@
         {
           "jogo": "Caçada Estelar",
           "formato": "total",
-          "pedidos": 5,
-          "impressoes": 2,
+          "pedidos": 7,
+          "impressoes": 4,
           "videos_completos": null,
           "receita_usd_faixa": {
             "minimo": 0.0,
@@ -431,27 +422,45 @@
           "jogo": "Caçada Estelar",
           "formato": "rewarded",
           "pedidos": null,
-          "impressoes": null,
+          "impressoes": 1,
           "videos_completos": null,
-          "receita_usd_faixa": null,
-          "receita_brl_faixa": null,
-          "ecpm_usd_faixa": null
+          "receita_usd_faixa": {
+            "minimo": 0.0,
+            "maximo": 1.0
+          },
+          "receita_brl_faixa": {
+            "minimo": 0.0,
+            "maximo": 5.61
+          },
+          "ecpm_usd_faixa": {
+            "minimo": 1.0,
+            "maximo": 10.0
+          }
         },
         {
           "jogo": "Caçada Estelar",
           "formato": "banner",
           "pedidos": null,
-          "impressoes": null,
+          "impressoes": 3,
           "videos_completos": "na",
-          "receita_usd_faixa": null,
-          "receita_brl_faixa": null,
-          "ecpm_usd_faixa": null
+          "receita_usd_faixa": {
+            "minimo": 0.0,
+            "maximo": 1.0
+          },
+          "receita_brl_faixa": {
+            "minimo": 0.0,
+            "maximo": 5.61
+          },
+          "ecpm_usd_faixa": {
+            "minimo": 0.0,
+            "maximo": 1.0
+          }
         },
         {
           "jogo": "Encaixa!",
           "formato": "total",
-          "pedidos": 87,
-          "impressoes": 43,
+          "pedidos": 93,
+          "impressoes": 49,
           "videos_completos": null,
           "receita_usd_faixa": {
             "minimo": 0.0,
@@ -489,7 +498,7 @@
           "jogo": "Encaixa!",
           "formato": "banner",
           "pedidos": null,
-          "impressoes": 39,
+          "impressoes": 45,
           "videos_completos": "na",
           "receita_usd_faixa": {
             "minimo": 0.0,
@@ -507,8 +516,8 @@
         {
           "jogo": "Junta Noel",
           "formato": "total",
-          "pedidos": 8,
-          "impressoes": 6,
+          "pedidos": 10,
+          "impressoes": 7,
           "videos_completos": null,
           "receita_usd_faixa": {
             "minimo": 0.0,
@@ -546,7 +555,7 @@
           "jogo": "Junta Noel",
           "formato": "banner",
           "pedidos": null,
-          "impressoes": 3,
+          "impressoes": 4,
           "videos_completos": "na",
           "receita_usd_faixa": {
             "minimo": 0.0,
