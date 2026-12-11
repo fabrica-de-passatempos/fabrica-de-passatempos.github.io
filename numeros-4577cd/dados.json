@@ -1,8 +1,8 @@
 {
   "schema": 3,
-  "coletado_em": "2026-12-10T08:10:31-03:00",
-  "downloads_totais": 227,
-  "visualizacoes_totais": 68280,
+  "coletado_em": "2026-12-11T11:02:00-03:00",
+  "downloads_totais": 228,
+  "visualizacoes_totais": 68723,
   "jogos": [
     {
       "nome": "Encaixa!",
@@ -10,7 +10,7 @@
     },
     {
       "nome": "Mar de Argolas",
-      "downloads": 31
+      "downloads": 32
     },
     {
       "nome": "Astrofauna",
@@ -102,30 +102,30 @@
   "redes": [
     {
       "rede": "YouTube",
-      "views": 35251,
-      "posts": 90,
-      "percentual": 51.63,
-      "media": 391.68
+      "views": 35500,
+      "posts": 92,
+      "percentual": 51.66,
+      "media": 385.87
     },
     {
       "rede": "Instagram",
-      "views": 16608,
-      "posts": 90,
-      "percentual": 24.32,
-      "media": 184.53
+      "views": 16793,
+      "posts": 92,
+      "percentual": 24.44,
+      "media": 182.53
     },
     {
       "rede": "Facebook",
-      "views": 13123,
-      "posts": 87,
-      "percentual": 19.22,
-      "media": 150.84
+      "views": 13132,
+      "posts": 89,
+      "percentual": 19.11,
+      "media": 147.55
     },
     {
       "rede": "TikTok",
       "views": 2633,
       "posts": 38,
-      "percentual": 3.86,
+      "percentual": 3.83,
       "media": 69.29
     },
     {
@@ -706,12 +706,42 @@
           "posts": 1
         }
       ]
+    },
+    {
+      "coletado_em": "2026-12-11T11:02:00-03:00",
+      "redes": [
+        {
+          "rede": "YouTube",
+          "views": 35500,
+          "posts": 92
+        },
+        {
+          "rede": "Instagram",
+          "views": 16793,
+          "posts": 92
+        },
+        {
+          "rede": "Facebook",
+          "views": 13132,
+          "posts": 89
+        },
+        {
+          "rede": "TikTok",
+          "views": 2633,
+          "posts": 38
+        },
+        {
+          "rede": "Meta (IG+FB)",
+          "views": 665,
+          "posts": 1
+        }
+      ]
     }
   ],
   "unity_ads": {
     "schema": 1,
-    "coletado_em": "2026-12-10",
-    "atualizado_em": "2026-12-10T06:00:00Z",
+    "coletado_em": "2026-12-11",
+    "atualizado_em": "2026-12-11T00:00:00Z",
     "receita_metodo": "estimada_ecpm_arredondado",
     "cambio": {
       "usd_brl": 5.6065,
@@ -721,29 +751,20 @@
     "periodos": [
       {
         "tipo": "dia",
-        "inicio": "2026-12-10",
-        "fim": "2026-12-10",
+        "inicio": "2026-12-11",
+        "fim": "2026-12-11",
         "fuso": "UTC",
         "parcial": true,
         "linhas": [
           {
             "jogo": "Todos os jogos",
             "formato": "total",
-            "pedidos": 3,
-            "impressoes": 1,
+            "pedidos": 0,
+            "impressoes": 0,
             "videos_completos": null,
-            "receita_usd_faixa": {
-              "minimo": 0.0,
-              "maximo": 1.0
-            },
-            "receita_brl_faixa": {
-              "minimo": 0.0,
-              "maximo": 5.61
-            },
-            "ecpm_usd_faixa": {
-              "minimo": 0.0,
-              "maximo": 1.0
-            }
+            "receita_usd_faixa": null,
+            "receita_brl_faixa": null,
+            "ecpm_usd_faixa": null
           },
           {
             "jogo": "Astrofauna",
@@ -838,7 +859,7 @@
           {
             "jogo": "Encaixa!",
             "formato": "total",
-            "pedidos": 1,
+            "pedidos": 0,
             "impressoes": 0,
             "videos_completos": null,
             "receita_usd_faixa": null,
@@ -898,27 +919,18 @@
           {
             "jogo": "Mar de Argolas",
             "formato": "total",
-            "pedidos": 2,
-            "impressoes": 1,
+            "pedidos": 0,
+            "impressoes": 0,
             "videos_completos": null,
-            "receita_usd_faixa": {
-              "minimo": 0.0,
-              "maximo": 1.0
-            },
-            "receita_brl_faixa": {
-              "minimo": 0.0,
-              "maximo": 5.61
-            },
-            "ecpm_usd_faixa": {
-              "minimo": 0.0,
-              "maximo": 1.0
-            }
+            "receita_usd_faixa": null,
+            "receita_brl_faixa": null,
+            "ecpm_usd_faixa": null
           },
           {
             "jogo": "Mar de Argolas",
             "formato": "rewarded",
             "pedidos": null,
-            "impressoes": null,
+            "impressoes": 0,
             "videos_completos": null,
             "receita_usd_faixa": null,
             "receita_brl_faixa": null,
@@ -928,20 +940,11 @@
             "jogo": "Mar de Argolas",
             "formato": "banner",
             "pedidos": null,
-            "impressoes": 1,
+            "impressoes": 0,
             "videos_completos": "na",
-            "receita_usd_faixa": {
-              "minimo": 0.0,
-              "maximo": 1.0
-            },
-            "receita_brl_faixa": {
-              "minimo": 0.0,
-              "maximo": 5.61
-            },
-            "ecpm_usd_faixa": {
-              "minimo": 0.0,
-              "maximo": 1.0
-            }
+            "receita_usd_faixa": null,
+            "receita_brl_faixa": null,
+            "ecpm_usd_faixa": null
           },
           {
             "jogo": "Na Mesma Pilha",
@@ -1008,15 +1011,15 @@
       {
         "tipo": "acumulado",
         "inicio": "2026-11-20",
-        "fim": "2026-12-10",
+        "fim": "2026-12-11",
         "fuso": "UTC",
         "parcial": true,
         "linhas": [
           {
             "jogo": "Todos os jogos",
             "formato": "total",
-            "pedidos": 169,
-            "impressoes": 80,
+            "pedidos": 177,
+            "impressoes": 83,
             "videos_completos": null,
             "receita_usd_faixa": {
               "minimo": 0.0,
@@ -1169,8 +1172,8 @@
           {
             "jogo": "Encaixa!",
             "formato": "total",
-            "pedidos": 95,
-            "impressoes": 50,
+            "pedidos": 101,
+            "impressoes": 53,
             "videos_completos": null,
             "receita_usd_faixa": {
               "minimo": 0.0,
@@ -1208,7 +1211,7 @@
             "jogo": "Encaixa!",
             "formato": "banner",
             "pedidos": null,
-            "impressoes": 46,
+            "impressoes": 49,
             "videos_completos": "na",
             "receita_usd_faixa": {
               "minimo": 0.0,
@@ -1283,7 +1286,7 @@
           {
             "jogo": "Mar de Argolas",
             "formato": "total",
-            "pedidos": 34,
+            "pedidos": 36,
             "impressoes": 8,
             "videos_completos": null,
             "receita_usd_faixa": {
