@@ -1571,5 +1571,1035 @@
         ]
       }
     ]
+  },
+  "organico_pos_campanha": {
+    "coletado_em": "2026-12-16T13:24:03.922666-03:00",
+    "nota": "Novos usuários, não eventos de reinstalação. Pagas e diretas não isola campanha. Traço e dia ausente são ND, nunca zero. Busca não foi oferecida nesta leitura; navegação isolada não é orgânico total. DAU recente com ícone informativo é provisório. Instalações retidas ND: definição e janela ainda não confirmadas; D7 é outra métrica e não foi substituída. Releitura diária de 1–2 dias, preservando recibos privados. Médias e tendência consideram somente datas até D−2; a janela durante ainda termina em 14/12 nesta coleta, antes de estar disponível o dia 15.",
+    "escopo": "Todos os países, sem filtro adicional; datas conforme Play. Base fixa 18/11–03/12, durante 04–15/12, pós desde 16/12.",
+    "inicio_acompanhamento": "2026-12-16",
+    "jogos": [
+      {
+        "jogo": "Encaixa!",
+        "periodos": {
+          "antes": {
+            "busca": {
+              "media": null,
+              "dias_observados": 0,
+              "dias_janela": 16
+            },
+            "explorar": {
+              "media": null,
+              "dias_observados": 0,
+              "dias_janela": 16
+            },
+            "pagas_diretas": {
+              "media": null,
+              "dias_observados": 0,
+              "dias_janela": 16
+            },
+            "nao_atribuido": {
+              "media": null,
+              "dias_observados": 0,
+              "dias_janela": 16
+            },
+            "novos_total": {
+              "media": 1.0,
+              "dias_observados": 3,
+              "dias_janela": 16
+            },
+            "ativos_dau": {
+              "media": 2.31,
+              "dias_observados": 16,
+              "dias_janela": 16
+            },
+            "instalacoes_retidas": {
+              "media": null,
+              "dias_observados": 0,
+              "dias_janela": 16
+            },
+            "organico": {
+              "media": null,
+              "dias_observados": 0,
+              "dias_janela": 16
+            }
+          },
+          "durante": {
+            "busca": {
+              "media": null,
+              "dias_observados": 0,
+              "dias_janela": 11
+            },
+            "explorar": {
+              "media": null,
+              "dias_observados": 0,
+              "dias_janela": 11
+            },
+            "pagas_diretas": {
+              "media": 34.25,
+              "dias_observados": 8,
+              "dias_janela": 11
+            },
+            "nao_atribuido": {
+              "media": 2.43,
+              "dias_observados": 7,
+              "dias_janela": 11
+            },
+            "novos_total": {
+              "media": 36.62,
+              "dias_observados": 8,
+              "dias_janela": 11
+            },
+            "ativos_dau": {
+              "media": 15.1,
+              "dias_observados": 10,
+              "dias_janela": 11
+            },
+            "instalacoes_retidas": {
+              "media": null,
+              "dias_observados": 0,
+              "dias_janela": 11
+            },
+            "organico": {
+              "media": null,
+              "dias_observados": 0,
+              "dias_janela": 11
+            }
+          },
+          "pos": {
+            "busca": {
+              "media": null,
+              "dias_observados": 0,
+              "dias_janela": 0
+            },
+            "explorar": {
+              "media": null,
+              "dias_observados": 0,
+              "dias_janela": 0
+            },
+            "pagas_diretas": {
+              "media": null,
+              "dias_observados": 0,
+              "dias_janela": 0
+            },
+            "nao_atribuido": {
+              "media": null,
+              "dias_observados": 0,
+              "dias_janela": 0
+            },
+            "novos_total": {
+              "media": null,
+              "dias_observados": 0,
+              "dias_janela": 0
+            },
+            "ativos_dau": {
+              "media": null,
+              "dias_observados": 0,
+              "dias_janela": 0
+            },
+            "instalacoes_retidas": {
+              "media": null,
+              "dias_observados": 0,
+              "dias_janela": 0
+            },
+            "organico": {
+              "media": null,
+              "dias_observados": 0,
+              "dias_janela": 0
+            }
+          }
+        },
+        "tendencia": "aguardando dados comparáveis",
+        "variacao_percentual": null
+      },
+      {
+        "jogo": "Mar de Argolas",
+        "periodos": {
+          "antes": {
+            "busca": {
+              "media": null,
+              "dias_observados": 0,
+              "dias_janela": 16
+            },
+            "explorar": {
+              "media": 2.2,
+              "dias_observados": 5,
+              "dias_janela": 16
+            },
+            "pagas_diretas": {
+              "media": 1.0,
+              "dias_observados": 1,
+              "dias_janela": 16
+            },
+            "nao_atribuido": {
+              "media": null,
+              "dias_observados": 0,
+              "dias_janela": 16
+            },
+            "novos_total": {
+              "media": 2.4,
+              "dias_observados": 5,
+              "dias_janela": 16
+            },
+            "ativos_dau": {
+              "media": 2.31,
+              "dias_observados": 13,
+              "dias_janela": 16
+            },
+            "instalacoes_retidas": {
+              "media": null,
+              "dias_observados": 0,
+              "dias_janela": 16
+            },
+            "organico": {
+              "media": null,
+              "dias_observados": 0,
+              "dias_janela": 16
+            }
+          },
+          "durante": {
+            "busca": {
+              "media": null,
+              "dias_observados": 0,
+              "dias_janela": 11
+            },
+            "explorar": {
+              "media": 1.33,
+              "dias_observados": 6,
+              "dias_janela": 11
+            },
+            "pagas_diretas": {
+              "media": 134.0,
+              "dias_observados": 4,
+              "dias_janela": 11
+            },
+            "nao_atribuido": {
+              "media": 8.0,
+              "dias_observados": 5,
+              "dias_janela": 11
+            },
+            "novos_total": {
+              "media": 83.43,
+              "dias_observados": 7,
+              "dias_janela": 11
+            },
+            "ativos_dau": {
+              "media": 25.0,
+              "dias_observados": 8,
+              "dias_janela": 11
+            },
+            "instalacoes_retidas": {
+              "media": null,
+              "dias_observados": 0,
+              "dias_janela": 11
+            },
+            "organico": {
+              "media": null,
+              "dias_observados": 0,
+              "dias_janela": 11
+            }
+          },
+          "pos": {
+            "busca": {
+              "media": null,
+              "dias_observados": 0,
+              "dias_janela": 0
+            },
+            "explorar": {
+              "media": null,
+              "dias_observados": 0,
+              "dias_janela": 0
+            },
+            "pagas_diretas": {
+              "media": null,
+              "dias_observados": 0,
+              "dias_janela": 0
+            },
+            "nao_atribuido": {
+              "media": null,
+              "dias_observados": 0,
+              "dias_janela": 0
+            },
+            "novos_total": {
+              "media": null,
+              "dias_observados": 0,
+              "dias_janela": 0
+            },
+            "ativos_dau": {
+              "media": null,
+              "dias_observados": 0,
+              "dias_janela": 0
+            },
+            "instalacoes_retidas": {
+              "media": null,
+              "dias_observados": 0,
+              "dias_janela": 0
+            },
+            "organico": {
+              "media": null,
+              "dias_observados": 0,
+              "dias_janela": 0
+            }
+          }
+        },
+        "tendencia": "aguardando dados comparáveis",
+        "variacao_percentual": null
+      }
+    ],
+    "dias": [
+      {
+        "jogo": "Mar de Argolas",
+        "data": "2026-12-16",
+        "busca": null,
+        "explorar": null,
+        "pagas_diretas": null,
+        "nao_atribuido": null,
+        "novos_total": null,
+        "ativos_dau": null,
+        "instalacoes_retidas": null,
+        "organico": null,
+        "periodo": "pos"
+      },
+      {
+        "jogo": "Encaixa!",
+        "data": "2026-12-16",
+        "busca": null,
+        "explorar": null,
+        "pagas_diretas": null,
+        "nao_atribuido": null,
+        "novos_total": null,
+        "ativos_dau": null,
+        "instalacoes_retidas": null,
+        "organico": null,
+        "periodo": "pos"
+      },
+      {
+        "jogo": "Mar de Argolas",
+        "data": "2026-12-15",
+        "busca": null,
+        "explorar": null,
+        "pagas_diretas": null,
+        "nao_atribuido": null,
+        "novos_total": null,
+        "ativos_dau": null,
+        "instalacoes_retidas": null,
+        "organico": null,
+        "periodo": "durante"
+      },
+      {
+        "jogo": "Encaixa!",
+        "data": "2026-12-15",
+        "busca": null,
+        "explorar": null,
+        "pagas_diretas": null,
+        "nao_atribuido": null,
+        "novos_total": null,
+        "ativos_dau": null,
+        "instalacoes_retidas": null,
+        "organico": null,
+        "periodo": "durante"
+      },
+      {
+        "jogo": "Mar de Argolas",
+        "data": "2026-12-14",
+        "busca": null,
+        "explorar": 1,
+        "pagas_diretas": 225,
+        "nao_atribuido": 13,
+        "novos_total": 239,
+        "ativos_dau": null,
+        "instalacoes_retidas": null,
+        "organico": null,
+        "periodo": "durante"
+      },
+      {
+        "jogo": "Encaixa!",
+        "data": "2026-12-14",
+        "busca": null,
+        "explorar": null,
+        "pagas_diretas": 38,
+        "nao_atribuido": 3,
+        "novos_total": 41,
+        "ativos_dau": null,
+        "instalacoes_retidas": null,
+        "organico": null,
+        "periodo": "durante"
+      },
+      {
+        "jogo": "Mar de Argolas",
+        "data": "2026-12-13",
+        "busca": null,
+        "explorar": 1,
+        "pagas_diretas": 123,
+        "nao_atribuido": 7,
+        "novos_total": 131,
+        "ativos_dau": 90,
+        "instalacoes_retidas": null,
+        "organico": null,
+        "periodo": "durante"
+      },
+      {
+        "jogo": "Encaixa!",
+        "data": "2026-12-13",
+        "busca": null,
+        "explorar": null,
+        "pagas_diretas": 35,
+        "nao_atribuido": 4,
+        "novos_total": 39,
+        "ativos_dau": 38,
+        "instalacoes_retidas": null,
+        "organico": null,
+        "periodo": "durante"
+      },
+      {
+        "jogo": "Mar de Argolas",
+        "data": "2026-12-12",
+        "busca": null,
+        "explorar": 1,
+        "pagas_diretas": 94,
+        "nao_atribuido": 9,
+        "novos_total": 104,
+        "ativos_dau": 59,
+        "instalacoes_retidas": null,
+        "organico": null,
+        "periodo": "durante"
+      },
+      {
+        "jogo": "Encaixa!",
+        "data": "2026-12-12",
+        "busca": null,
+        "explorar": null,
+        "pagas_diretas": 36,
+        "nao_atribuido": 3,
+        "novos_total": 39,
+        "ativos_dau": 33,
+        "instalacoes_retidas": null,
+        "organico": null,
+        "periodo": "durante"
+      },
+      {
+        "jogo": "Mar de Argolas",
+        "data": "2026-12-11",
+        "busca": null,
+        "explorar": null,
+        "pagas_diretas": 94,
+        "nao_atribuido": 10,
+        "novos_total": 104,
+        "ativos_dau": 42,
+        "instalacoes_retidas": null,
+        "organico": null,
+        "periodo": "durante"
+      },
+      {
+        "jogo": "Encaixa!",
+        "data": "2026-12-11",
+        "busca": null,
+        "explorar": null,
+        "pagas_diretas": 61,
+        "nao_atribuido": 1,
+        "novos_total": 63,
+        "ativos_dau": 24,
+        "instalacoes_retidas": null,
+        "organico": null,
+        "periodo": "durante"
+      },
+      {
+        "jogo": "Mar de Argolas",
+        "data": "2026-12-10",
+        "busca": null,
+        "explorar": null,
+        "pagas_diretas": null,
+        "nao_atribuido": null,
+        "novos_total": null,
+        "ativos_dau": 1,
+        "instalacoes_retidas": null,
+        "organico": null,
+        "periodo": "durante"
+      },
+      {
+        "jogo": "Encaixa!",
+        "data": "2026-12-10",
+        "busca": null,
+        "explorar": null,
+        "pagas_diretas": null,
+        "nao_atribuido": null,
+        "novos_total": null,
+        "ativos_dau": 6,
+        "instalacoes_retidas": null,
+        "organico": null,
+        "periodo": "durante"
+      },
+      {
+        "jogo": "Mar de Argolas",
+        "data": "2026-12-09",
+        "busca": null,
+        "explorar": 2,
+        "pagas_diretas": null,
+        "nao_atribuido": null,
+        "novos_total": 2,
+        "ativos_dau": 3,
+        "instalacoes_retidas": null,
+        "organico": null,
+        "periodo": "durante"
+      },
+      {
+        "jogo": "Encaixa!",
+        "data": "2026-12-09",
+        "busca": null,
+        "explorar": null,
+        "pagas_diretas": null,
+        "nao_atribuido": null,
+        "novos_total": null,
+        "ativos_dau": 2,
+        "instalacoes_retidas": null,
+        "organico": null,
+        "periodo": "durante"
+      },
+      {
+        "jogo": "Mar de Argolas",
+        "data": "2026-12-08",
+        "busca": null,
+        "explorar": null,
+        "pagas_diretas": null,
+        "nao_atribuido": null,
+        "novos_total": null,
+        "ativos_dau": 1,
+        "instalacoes_retidas": null,
+        "organico": null,
+        "periodo": "durante"
+      },
+      {
+        "jogo": "Encaixa!",
+        "data": "2026-12-08",
+        "busca": null,
+        "explorar": null,
+        "pagas_diretas": 23,
+        "nao_atribuido": 2,
+        "novos_total": 25,
+        "ativos_dau": 11,
+        "instalacoes_retidas": null,
+        "organico": null,
+        "periodo": "durante"
+      },
+      {
+        "jogo": "Mar de Argolas",
+        "data": "2026-12-07",
+        "busca": null,
+        "explorar": 2,
+        "pagas_diretas": null,
+        "nao_atribuido": 1,
+        "novos_total": 3,
+        "ativos_dau": 3,
+        "instalacoes_retidas": null,
+        "organico": null,
+        "periodo": "durante"
+      },
+      {
+        "jogo": "Encaixa!",
+        "data": "2026-12-07",
+        "busca": null,
+        "explorar": null,
+        "pagas_diretas": 29,
+        "nao_atribuido": 1,
+        "novos_total": 31,
+        "ativos_dau": 13,
+        "instalacoes_retidas": null,
+        "organico": null,
+        "periodo": "durante"
+      },
+      {
+        "jogo": "Mar de Argolas",
+        "data": "2026-12-06",
+        "busca": null,
+        "explorar": null,
+        "pagas_diretas": null,
+        "nao_atribuido": null,
+        "novos_total": null,
+        "ativos_dau": 1,
+        "instalacoes_retidas": null,
+        "organico": null,
+        "periodo": "durante"
+      },
+      {
+        "jogo": "Encaixa!",
+        "data": "2026-12-06",
+        "busca": null,
+        "explorar": null,
+        "pagas_diretas": 21,
+        "nao_atribuido": 3,
+        "novos_total": 24,
+        "ativos_dau": 11,
+        "instalacoes_retidas": null,
+        "organico": null,
+        "periodo": "durante"
+      },
+      {
+        "jogo": "Mar de Argolas",
+        "data": "2026-12-05",
+        "busca": null,
+        "explorar": null,
+        "pagas_diretas": null,
+        "nao_atribuido": null,
+        "novos_total": null,
+        "ativos_dau": null,
+        "instalacoes_retidas": null,
+        "organico": null,
+        "periodo": "durante"
+      },
+      {
+        "jogo": "Encaixa!",
+        "data": "2026-12-05",
+        "busca": null,
+        "explorar": null,
+        "pagas_diretas": 31,
+        "nao_atribuido": null,
+        "novos_total": 31,
+        "ativos_dau": 10,
+        "instalacoes_retidas": null,
+        "organico": null,
+        "periodo": "durante"
+      },
+      {
+        "jogo": "Mar de Argolas",
+        "data": "2026-12-04",
+        "busca": null,
+        "explorar": 1,
+        "pagas_diretas": null,
+        "nao_atribuido": null,
+        "novos_total": 1,
+        "ativos_dau": null,
+        "instalacoes_retidas": null,
+        "organico": null,
+        "periodo": "durante"
+      },
+      {
+        "jogo": "Encaixa!",
+        "data": "2026-12-04",
+        "busca": null,
+        "explorar": null,
+        "pagas_diretas": null,
+        "nao_atribuido": null,
+        "novos_total": null,
+        "ativos_dau": 3,
+        "instalacoes_retidas": null,
+        "organico": null,
+        "periodo": "durante"
+      },
+      {
+        "jogo": "Mar de Argolas",
+        "data": "2026-12-03",
+        "busca": null,
+        "explorar": null,
+        "pagas_diretas": null,
+        "nao_atribuido": null,
+        "novos_total": null,
+        "ativos_dau": 1,
+        "instalacoes_retidas": null,
+        "organico": null,
+        "periodo": "antes"
+      },
+      {
+        "jogo": "Encaixa!",
+        "data": "2026-12-03",
+        "busca": null,
+        "explorar": null,
+        "pagas_diretas": null,
+        "nao_atribuido": null,
+        "novos_total": null,
+        "ativos_dau": 3,
+        "instalacoes_retidas": null,
+        "organico": null,
+        "periodo": "antes"
+      },
+      {
+        "jogo": "Mar de Argolas",
+        "data": "2026-12-02",
+        "busca": null,
+        "explorar": null,
+        "pagas_diretas": null,
+        "nao_atribuido": null,
+        "novos_total": null,
+        "ativos_dau": 1,
+        "instalacoes_retidas": null,
+        "organico": null,
+        "periodo": "antes"
+      },
+      {
+        "jogo": "Encaixa!",
+        "data": "2026-12-02",
+        "busca": null,
+        "explorar": null,
+        "pagas_diretas": null,
+        "nao_atribuido": null,
+        "novos_total": null,
+        "ativos_dau": 2,
+        "instalacoes_retidas": null,
+        "organico": null,
+        "periodo": "antes"
+      },
+      {
+        "jogo": "Mar de Argolas",
+        "data": "2026-12-01",
+        "busca": null,
+        "explorar": null,
+        "pagas_diretas": null,
+        "nao_atribuido": null,
+        "novos_total": null,
+        "ativos_dau": 3,
+        "instalacoes_retidas": null,
+        "organico": null,
+        "periodo": "antes"
+      },
+      {
+        "jogo": "Encaixa!",
+        "data": "2026-12-01",
+        "busca": null,
+        "explorar": null,
+        "pagas_diretas": null,
+        "nao_atribuido": null,
+        "novos_total": null,
+        "ativos_dau": 2,
+        "instalacoes_retidas": null,
+        "organico": null,
+        "periodo": "antes"
+      },
+      {
+        "jogo": "Mar de Argolas",
+        "data": "2026-11-30",
+        "busca": null,
+        "explorar": null,
+        "pagas_diretas": null,
+        "nao_atribuido": null,
+        "novos_total": null,
+        "ativos_dau": null,
+        "instalacoes_retidas": null,
+        "organico": null,
+        "periodo": "antes"
+      },
+      {
+        "jogo": "Encaixa!",
+        "data": "2026-11-30",
+        "busca": null,
+        "explorar": null,
+        "pagas_diretas": null,
+        "nao_atribuido": null,
+        "novos_total": null,
+        "ativos_dau": 2,
+        "instalacoes_retidas": null,
+        "organico": null,
+        "periodo": "antes"
+      },
+      {
+        "jogo": "Mar de Argolas",
+        "data": "2026-11-29",
+        "busca": null,
+        "explorar": null,
+        "pagas_diretas": null,
+        "nao_atribuido": null,
+        "novos_total": null,
+        "ativos_dau": null,
+        "instalacoes_retidas": null,
+        "organico": null,
+        "periodo": "antes"
+      },
+      {
+        "jogo": "Encaixa!",
+        "data": "2026-11-29",
+        "busca": null,
+        "explorar": null,
+        "pagas_diretas": null,
+        "nao_atribuido": null,
+        "novos_total": null,
+        "ativos_dau": 1,
+        "instalacoes_retidas": null,
+        "organico": null,
+        "periodo": "antes"
+      },
+      {
+        "jogo": "Mar de Argolas",
+        "data": "2026-11-28",
+        "busca": null,
+        "explorar": null,
+        "pagas_diretas": null,
+        "nao_atribuido": null,
+        "novos_total": null,
+        "ativos_dau": 1,
+        "instalacoes_retidas": null,
+        "organico": null,
+        "periodo": "antes"
+      },
+      {
+        "jogo": "Encaixa!",
+        "data": "2026-11-28",
+        "busca": null,
+        "explorar": null,
+        "pagas_diretas": null,
+        "nao_atribuido": null,
+        "novos_total": 1,
+        "ativos_dau": 2,
+        "instalacoes_retidas": null,
+        "organico": null,
+        "periodo": "antes"
+      },
+      {
+        "jogo": "Mar de Argolas",
+        "data": "2026-11-27",
+        "busca": null,
+        "explorar": null,
+        "pagas_diretas": null,
+        "nao_atribuido": null,
+        "novos_total": null,
+        "ativos_dau": 1,
+        "instalacoes_retidas": null,
+        "organico": null,
+        "periodo": "antes"
+      },
+      {
+        "jogo": "Encaixa!",
+        "data": "2026-11-27",
+        "busca": null,
+        "explorar": null,
+        "pagas_diretas": null,
+        "nao_atribuido": null,
+        "novos_total": 1,
+        "ativos_dau": 3,
+        "instalacoes_retidas": null,
+        "organico": null,
+        "periodo": "antes"
+      },
+      {
+        "jogo": "Mar de Argolas",
+        "data": "2026-11-26",
+        "busca": null,
+        "explorar": null,
+        "pagas_diretas": null,
+        "nao_atribuido": null,
+        "novos_total": null,
+        "ativos_dau": 2,
+        "instalacoes_retidas": null,
+        "organico": null,
+        "periodo": "antes"
+      },
+      {
+        "jogo": "Encaixa!",
+        "data": "2026-11-26",
+        "busca": null,
+        "explorar": null,
+        "pagas_diretas": null,
+        "nao_atribuido": null,
+        "novos_total": null,
+        "ativos_dau": 2,
+        "instalacoes_retidas": null,
+        "organico": null,
+        "periodo": "antes"
+      },
+      {
+        "jogo": "Mar de Argolas",
+        "data": "2026-11-25",
+        "busca": null,
+        "explorar": null,
+        "pagas_diretas": null,
+        "nao_atribuido": null,
+        "novos_total": null,
+        "ativos_dau": 1,
+        "instalacoes_retidas": null,
+        "organico": null,
+        "periodo": "antes"
+      },
+      {
+        "jogo": "Encaixa!",
+        "data": "2026-11-25",
+        "busca": null,
+        "explorar": null,
+        "pagas_diretas": null,
+        "nao_atribuido": null,
+        "novos_total": null,
+        "ativos_dau": 2,
+        "instalacoes_retidas": null,
+        "organico": null,
+        "periodo": "antes"
+      },
+      {
+        "jogo": "Mar de Argolas",
+        "data": "2026-11-24",
+        "busca": null,
+        "explorar": null,
+        "pagas_diretas": null,
+        "nao_atribuido": null,
+        "novos_total": null,
+        "ativos_dau": 3,
+        "instalacoes_retidas": null,
+        "organico": null,
+        "periodo": "antes"
+      },
+      {
+        "jogo": "Encaixa!",
+        "data": "2026-11-24",
+        "busca": null,
+        "explorar": null,
+        "pagas_diretas": null,
+        "nao_atribuido": null,
+        "novos_total": null,
+        "ativos_dau": 4,
+        "instalacoes_retidas": null,
+        "organico": null,
+        "periodo": "antes"
+      },
+      {
+        "jogo": "Mar de Argolas",
+        "data": "2026-11-23",
+        "busca": null,
+        "explorar": 2,
+        "pagas_diretas": null,
+        "nao_atribuido": null,
+        "novos_total": 2,
+        "ativos_dau": 5,
+        "instalacoes_retidas": null,
+        "organico": null,
+        "periodo": "antes"
+      },
+      {
+        "jogo": "Encaixa!",
+        "data": "2026-11-23",
+        "busca": null,
+        "explorar": null,
+        "pagas_diretas": null,
+        "nao_atribuido": null,
+        "novos_total": null,
+        "ativos_dau": 4,
+        "instalacoes_retidas": null,
+        "organico": null,
+        "periodo": "antes"
+      },
+      {
+        "jogo": "Mar de Argolas",
+        "data": "2026-11-22",
+        "busca": null,
+        "explorar": 4,
+        "pagas_diretas": 1,
+        "nao_atribuido": null,
+        "novos_total": 5,
+        "ativos_dau": 5,
+        "instalacoes_retidas": null,
+        "organico": null,
+        "periodo": "antes"
+      },
+      {
+        "jogo": "Encaixa!",
+        "data": "2026-11-22",
+        "busca": null,
+        "explorar": null,
+        "pagas_diretas": null,
+        "nao_atribuido": null,
+        "novos_total": 1,
+        "ativos_dau": 4,
+        "instalacoes_retidas": null,
+        "organico": null,
+        "periodo": "antes"
+      },
+      {
+        "jogo": "Mar de Argolas",
+        "data": "2026-11-21",
+        "busca": null,
+        "explorar": 2,
+        "pagas_diretas": null,
+        "nao_atribuido": null,
+        "novos_total": 2,
+        "ativos_dau": 2,
+        "instalacoes_retidas": null,
+        "organico": null,
+        "periodo": "antes"
+      },
+      {
+        "jogo": "Encaixa!",
+        "data": "2026-11-21",
+        "busca": null,
+        "explorar": null,
+        "pagas_diretas": null,
+        "nao_atribuido": null,
+        "novos_total": null,
+        "ativos_dau": 2,
+        "instalacoes_retidas": null,
+        "organico": null,
+        "periodo": "antes"
+      },
+      {
+        "jogo": "Mar de Argolas",
+        "data": "2026-11-20",
+        "busca": null,
+        "explorar": 2,
+        "pagas_diretas": null,
+        "nao_atribuido": null,
+        "novos_total": 2,
+        "ativos_dau": 4,
+        "instalacoes_retidas": null,
+        "organico": null,
+        "periodo": "antes"
+      },
+      {
+        "jogo": "Encaixa!",
+        "data": "2026-11-20",
+        "busca": null,
+        "explorar": null,
+        "pagas_diretas": null,
+        "nao_atribuido": null,
+        "novos_total": null,
+        "ativos_dau": 1,
+        "instalacoes_retidas": null,
+        "organico": null,
+        "periodo": "antes"
+      },
+      {
+        "jogo": "Mar de Argolas",
+        "data": "2026-11-19",
+        "busca": null,
+        "explorar": 1,
+        "pagas_diretas": null,
+        "nao_atribuido": null,
+        "novos_total": 1,
+        "ativos_dau": 1,
+        "instalacoes_retidas": null,
+        "organico": null,
+        "periodo": "antes"
+      },
+      {
+        "jogo": "Encaixa!",
+        "data": "2026-11-19",
+        "busca": null,
+        "explorar": null,
+        "pagas_diretas": null,
+        "nao_atribuido": null,
+        "novos_total": null,
+        "ativos_dau": 2,
+        "instalacoes_retidas": null,
+        "organico": null,
+        "periodo": "antes"
+      },
+      {
+        "jogo": "Mar de Argolas",
+        "data": "2026-11-18",
+        "busca": null,
+        "explorar": null,
+        "pagas_diretas": null,
+        "nao_atribuido": null,
+        "novos_total": null,
+        "ativos_dau": null,
+        "instalacoes_retidas": null,
+        "organico": null,
+        "periodo": "antes"
+      },
+      {
+        "jogo": "Encaixa!",
+        "data": "2026-11-18",
+        "busca": null,
+        "explorar": null,
+        "pagas_diretas": null,
+        "nao_atribuido": null,
+        "novos_total": null,
+        "ativos_dau": 1,
+        "instalacoes_retidas": null,
+        "organico": null,
+        "periodo": "antes"
+      }
+    ]
   }
 }

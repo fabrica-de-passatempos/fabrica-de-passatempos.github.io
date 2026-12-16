@@ -164,6 +164,11 @@ def main():
         data['unity_ads'] = public_report(raw, [g['nome'] for g in args_source['jogos'] if g['publicado'] is True])
     else:
         data['unity_ads'] = validate_public(json.loads(unity_path.read_text(encoding='utf-8'))) if unity_path.exists() else None
+    organic_path = ROOT/'fontes/organico-pos-campanha.json'
+    data['organico_pos_campanha'] = None
+    if organic_path.exists():
+        from organico import report as organic_report
+        data['organico_pos_campanha'] = organic_report(json.loads(organic_path.read_text(encoding='utf-8')))
     privacy(data)
     write_json(args.historico, dict(schema=1, coletas=data['historico_redes']))
     if args.unity_privado:
