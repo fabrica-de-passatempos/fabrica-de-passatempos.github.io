@@ -105,6 +105,14 @@ function ranking(id, rows, field, empty) {
     list.append(item);
   });
 }
+function organicTables(data) {
+  if (!data) return;
+  document.getElementById('organico-resumo').textContent = data.jogos.map(g => `${g.jogo}: ${g.tendencia}${g.variacao_percentual === null ? '' : ` (${g.variacao_percentual > 0 ? '+' : ''}${g.variacao_percentual}%)`}`).join(' · ');
+  const avg = x => `${x.media === null ? 'ND' : x.media.toLocaleString('pt-BR', {maximumFractionDigits: 2})} (${x.dias_observados}/${x.dias_janela})`;
+  tableRows('organico-medias', data.jogos.flatMap(g => ['antes', 'durante', 'pos'].map(p => [`${g.jogo} · ${p === 'pos' ? 'pós' : p}`, ...['organico','novos_total','ativos_dau','instalacoes_retidas'].map(f => avg(g.periodos[p][f]))])));
+  tableRows('organico-dias', data.dias.map(r => [`${r.data.split('-').reverse().join('/')} · ${r.jogo}`, ...['busca','explorar','pagas_diretas','nao_atribuido','novos_total','ativos_dau','instalacoes_retidas'].map(f => r[f] === null ? 'ND' : format.format(r[f]))]));
+  document.getElementById('organico-nota').textContent = data.escopo + ' ' + data.nota;
+}
 async function load() {
   try {
     const response = await fetch('dados.json', {cache: 'no-store'});
@@ -116,6 +124,7 @@ async function load() {
     ranking('posts', data.posts, 'views', 'Nenhum post com contagem confirmada.');
     networkTables(data);
     unityTables(data.unity_ads);
+    organicTables(data.organico_pos_campanha);
     const date = new Date(data.coletado_em);
     document.getElementById('coleta').textContent = 'Coleta: ' + date.toLocaleDateString('pt-BR', {timeZone: 'America/Sao_Paulo'});
   } catch (error) {

@@ -95,3 +95,12 @@ test('absent Unity collection does not appear as zero revenue or erase network t
   assert.match(p.get('unity-coleta').textContent, /pendente/);
   assert.equal(p.get('redes').children.length, 5);
 });
+
+ test('organic pending line preserves ND, period coverage and other totals', async () => {
+ const data=sample();const metric={media:null,dias_observados:0,dias_janela:16};
+ const period={organico:metric,novos_total:metric,ativos_dau:metric,instalacoes_retidas:metric};
+ data.organico_pos_campanha={jogos:[{jogo:'Encaixa!',tendencia:'aguardando dados comparáveis',variacao_percentual:null,periodos:{antes:period,durante:period,pos:period}}],dias:[{jogo:'Encaixa!',data:'2026-12-16',busca:null,explorar:0,pagas_diretas:null,nao_atribuido:null,novos_total:null,ativos_dau:null,instalacoes_retidas:null}],nota:'Atraso de 1–2 dias.',escopo:'Mesmo escopo.'};
+ const p=await page(data);assert.match(p.get('organico-resumo').textContent,/aguardando dados/);
+ assert.equal(p.text('organico-dias')[0][1],'ND');assert.equal(p.text('organico-dias')[0][2],'0');
+ assert.equal(p.text('organico-medias')[0][1],'ND (0/16)');assert.equal(p.get('downloads').textContent,'101');
+ });
