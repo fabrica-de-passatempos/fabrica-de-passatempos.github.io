@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-11-24",
+  "atualizado": "2026-12-21",
   "roadmap_fim": "2027-05-17",
   "devs": [
     {
@@ -298,6 +298,16 @@
       "diversao": 5,
       "etiqueta": "No ar",
       "issue": 56
+    },
+    {
+      "nome": "Rota da Horda",
+      "resumo": "Runner vertical 2D: você junta um pelotão de bonequinhos que atiram, escolhe portões de +/− e armas e enfrenta hordas de zumbis em lugares famosos do Brasil, uma fase por capital (Ponte Rio-Niterói, Av. Paulista...). MVP com 3 capitais. Ideia #256, do Alisson.",
+      "esforco": "M",
+      "semanas": "6 a 8 semanas",
+      "hype": 4,
+      "diversao": 4,
+      "etiqueta": "Protótipo de 1 fase",
+      "issue": 256
     }
   ],
   "roadmap": [
