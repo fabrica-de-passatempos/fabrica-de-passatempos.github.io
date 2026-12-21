@@ -1,8 +1,8 @@
 {
   "schema": 3,
-  "coletado_em": "2026-12-21T07:28:18-03:00",
+  "coletado_em": "2026-12-21T08:08:10-03:00",
   "downloads_totais": 1682,
-  "visualizacoes_totais": 92518,
+  "visualizacoes_totais": 92532,
   "jogos": [
     {
       "nome": "Mar de Argolas",
@@ -109,10 +109,10 @@
     },
     {
       "rede": "Instagram",
-      "views": 22998,
+      "views": 23012,
       "posts": 110,
-      "percentual": 24.86,
-      "media": 209.07
+      "percentual": 24.87,
+      "media": 209.2
     },
     {
       "rede": "Facebook",
@@ -1008,7 +1008,7 @@
       ]
     },
     {
-      "coletado_em": "2026-12-21T07:28:18-03:00",
+      "coletado_em": "2026-12-21T08:08:10-03:00",
       "redes": [
         {
           "rede": "YouTube",
@@ -1017,7 +1017,7 @@
         },
         {
           "rede": "Instagram",
-          "views": 22998,
+          "views": 23012,
           "posts": 110
         },
         {
@@ -1765,7 +1765,7 @@
     ]
   },
   "organico_pos_campanha": {
-    "coletado_em": "2026-12-21T07:28:18-03:00",
+    "coletado_em": "2026-12-21T08:08:10-03:00",
     "nota": "Novos usuários, não eventos de reinstalação. Pagas e diretas não isola campanha. Traço/linha ausente/dia não atualizado são ND. Navegação não é orgânico total sem Busca conhecida; Busca não comprovada nas opções lidas, manter ND. DAU recente com info é provisório; não é retenção. Instalações retidas ND: definição/janela não confirmadas, D7 não substituída. Base fixa18/11–03/12; durante04–15/12; pós desde16/12. Releitura21/12: Encaixa aquisições até15/12, MdA até16/12; DAU18/12 Encaixa18/MdA41. CorteD−2=19/12: quatro datas pós maduras não equivalem a três dias completos observados; cobertura incompleta e BuscaND impedem tendência/causalidade. Recibos detalhados só na ponte.",
     "escopo": "Todos os países, sem filtro adicional; datas conforme Play. Base fixa 18/11–03/12, durante 04–15/12, pós desde 16/12.",
     "inicio_acompanhamento": "2026-12-16",

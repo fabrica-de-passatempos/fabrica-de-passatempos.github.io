@@ -1,61 +1,61 @@
 {
   "schema": 2,
-  "coletado_em": "2026-12-21T07:28:18-03:00",
+  "coletado_em": "2026-12-21T08:08:10-03:00",
   "jogos": [
     {
       "nome": "Na Mesma Pilha",
       "publicado": true,
       "downloads": 10,
-      "coletado_em": "2026-12-21T10:17:23.014+00:00",
+      "coletado_em": "2026-12-21T11:02:31.389+00:00",
       "fonte": "Play Console21/12/2026, Eventos de instalação, Todos os países (primeira coluna), histórico19/12/2021–20/12/2026, todas as linhas. Inclui reinstalações; não usuários únicos ou aquisições28dias. Último dia disponível: 3 de nov. de 2026; ausências não viram zero."
     },
     {
       "nome": "Caçada Estelar",
       "publicado": true,
       "downloads": 9,
-      "coletado_em": "2026-12-21T10:17:32.650+00:00",
+      "coletado_em": "2026-12-21T11:04:04.004+00:00",
       "fonte": "Play Console21/12/2026, Eventos de instalação, Todos os países (primeira coluna), histórico19/12/2021–20/12/2026, todas as linhas. Inclui reinstalações; não usuários únicos ou aquisições28dias. Último dia disponível: 3 de dez. de 2026; ausências não viram zero."
     },
     {
       "nome": "Atlas do Tempo",
       "publicado": true,
       "downloads": 5,
-      "coletado_em": "2026-12-21T10:17:20.286+00:00",
+      "coletado_em": "2026-12-21T11:02:27.736+00:00",
       "fonte": "Play Console21/12/2026, Eventos de instalação, Todos os países (primeira coluna), histórico19/12/2021–20/12/2026, todas as linhas. Inclui reinstalações; não usuários únicos ou aquisições28dias. Último dia disponível: 7 de dez. de 2026; ausências não viram zero."
     },
     {
       "nome": "Pula-Pulso",
       "publicado": true,
       "downloads": 6,
-      "coletado_em": "2026-12-21T10:17:28.218+00:00",
+      "coletado_em": "2026-12-21T11:03:59.870+00:00",
       "fonte": "Play Console21/12/2026, Eventos de instalação, Todos os países (primeira coluna), histórico19/12/2021–20/12/2026, todas as linhas. Inclui reinstalações; não usuários únicos ou aquisições28dias. Último dia disponível: 27 de nov. de 2026; ausências não viram zero."
     },
     {
       "nome": "Astrofauna",
       "publicado": true,
       "downloads": 24,
-      "coletado_em": "2026-12-21T10:17:37.851+00:00",
+      "coletado_em": "2026-12-21T11:04:10.045+00:00",
       "fonte": "Play Console21/12/2026, Eventos de instalação, Todos os países (primeira coluna), histórico19/12/2021–20/12/2026, todas as linhas. Inclui reinstalações; não usuários únicos ou aquisições28dias. Último dia disponível: 29 de nov. de 2026; ausências não viram zero."
     },
     {
       "nome": "Encaixa!",
       "publicado": true,
       "downloads": 377,
-      "coletado_em": "2026-12-21T10:17:14.827+00:00",
+      "coletado_em": "2026-12-21T11:03:53.623+00:00",
       "fonte": "Play Console21/12/2026, Eventos de instalação, Todos os países (primeira coluna), histórico19/12/2021–20/12/2026, todas as linhas. Inclui reinstalações; não usuários únicos ou aquisições28dias. Último dia disponível: 15 de dez. de 2026; ausências não viram zero."
     },
     {
       "nome": "Mar de Argolas",
       "publicado": true,
       "downloads": 1006,
-      "coletado_em": "2026-12-21T10:16:47.554+00:00",
+      "coletado_em": "2026-12-21T11:03:47.288+00:00",
       "fonte": "Play Console21/12/2026, Eventos de instalação, Todos os países (primeira coluna), histórico19/12/2021–20/12/2026, todas as linhas. Inclui reinstalações; não usuários únicos ou aquisições28dias. Último dia disponível: 19 de dez. de 2026; ausências não viram zero."
     },
     {
       "nome": "Junta Noel",
       "publicado": true,
       "downloads": 245,
-      "coletado_em": "2026-12-21T10:17:41.687+00:00",
+      "coletado_em": "2026-12-21T11:04:15.609+00:00",
       "fonte": "Play Console21/12/2026, Eventos de instalação, Todos os países (primeira coluna), histórico19/12/2021–20/12/2026, todas as linhas. Inclui reinstalações; não usuários únicos ou aquisições28dias. Último dia disponível: 19 de dez. de 2026; ausências não viram zero."
     }
   ],
@@ -889,7 +889,7 @@
       "id": "18087298022738799",
       "peca": "cacada-react-dev",
       "views": 114,
-      "coletado_em": "2026-12-21T10:25:56.248+00:00",
+      "coletado_em": "2026-12-21T11:06:15.793+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -897,7 +897,7 @@
       "id": "122114097135528295",
       "peca": "cacada-react-dev",
       "views": 142,
-      "coletado_em": "2026-12-21T10:25:56.248+00:00",
+      "coletado_em": "2026-12-21T11:06:15.793+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -905,7 +905,7 @@
       "id": "AEAZDIp0ds0",
       "peca": "cacada-react-dev",
       "views": 49,
-      "coletado_em": "2026-12-21T10:25:58.490+00:00",
+      "coletado_em": "2026-12-21T11:05:54.238+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -913,7 +913,7 @@
       "id": "18018540689981183",
       "peca": "jn-leve-limpa-neve",
       "views": 91,
-      "coletado_em": "2026-12-21T10:25:56.248+00:00",
+      "coletado_em": "2026-12-21T11:06:15.793+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -921,7 +921,7 @@
       "id": "122114164281528295",
       "peca": "jn-leve-limpa-neve",
       "views": 57,
-      "coletado_em": "2026-12-21T10:25:56.248+00:00",
+      "coletado_em": "2026-12-21T11:06:15.793+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -929,7 +929,7 @@
       "id": "oCQ3Wu22GO8",
       "peca": "jn-leve-limpa-neve",
       "views": 305,
-      "coletado_em": "2026-12-21T10:25:58.490+00:00",
+      "coletado_em": "2026-12-21T11:05:54.238+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -937,7 +937,7 @@
       "id": "18138787219735212",
       "peca": "mda-ultima-narrado",
       "views": 668,
-      "coletado_em": "2026-12-21T10:25:56.248+00:00",
+      "coletado_em": "2026-12-21T11:06:15.793+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -945,7 +945,7 @@
       "id": "122111309625528295",
       "peca": "mda-ultima-narrado",
       "views": 126,
-      "coletado_em": "2026-12-21T10:25:56.248+00:00",
+      "coletado_em": "2026-12-21T11:06:15.793+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -953,7 +953,7 @@
       "id": "17898323640614172",
       "peca": "hist-mda-carrossel",
       "views": 337,
-      "coletado_em": "2026-12-21T10:25:56.248+00:00",
+      "coletado_em": "2026-12-21T11:06:15.793+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -961,7 +961,7 @@
       "id": "122111039343528295",
       "peca": "hist-mda-carrossel",
       "views": 1,
-      "coletado_em": "2026-12-21T10:25:56.248+00:00",
+      "coletado_em": "2026-12-21T11:06:15.793+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -969,7 +969,7 @@
       "id": "17895844959621414",
       "peca": "mda-narrado-nostalgia",
       "views": 173,
-      "coletado_em": "2026-12-21T10:25:56.248+00:00",
+      "coletado_em": "2026-12-21T11:06:15.793+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -977,7 +977,7 @@
       "id": "122110834389528295",
       "peca": "mda-narrado-nostalgia",
       "views": 165,
-      "coletado_em": "2026-12-21T10:25:56.248+00:00",
+      "coletado_em": "2026-12-21T11:06:15.793+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -985,7 +985,7 @@
       "id": "17866784358694764",
       "peca": "cacada-divida",
       "views": 155,
-      "coletado_em": "2026-12-21T10:25:56.248+00:00",
+      "coletado_em": "2026-12-21T11:06:15.793+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -993,7 +993,7 @@
       "id": "122110752825528295",
       "peca": "cacada-divida",
       "views": 67,
-      "coletado_em": "2026-12-21T10:25:56.248+00:00",
+      "coletado_em": "2026-12-21T11:06:15.793+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -1001,7 +1001,7 @@
       "id": "18344571610275258",
       "peca": "astro-bh",
       "views": 43,
-      "coletado_em": "2026-12-21T10:25:56.248+00:00",
+      "coletado_em": "2026-12-21T11:06:15.793+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -1009,7 +1009,7 @@
       "id": "122110548531528295",
       "peca": "astro-bh",
       "views": 10,
-      "coletado_em": "2026-12-21T10:25:56.248+00:00",
+      "coletado_em": "2026-12-21T11:06:15.793+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -1017,7 +1017,7 @@
       "id": "18134987152754019",
       "peca": "atlas-ordem",
       "views": 151,
-      "coletado_em": "2026-12-21T10:25:56.248+00:00",
+      "coletado_em": "2026-12-21T11:06:15.793+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -1025,7 +1025,7 @@
       "id": "122110465791528295",
       "peca": "atlas-ordem",
       "views": 184,
-      "coletado_em": "2026-12-21T10:25:56.248+00:00",
+      "coletado_em": "2026-12-21T11:06:15.793+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -1033,7 +1033,7 @@
       "id": "18649847773052025",
       "peca": "hist-cacada",
       "views": 377,
-      "coletado_em": "2026-12-21T10:25:56.248+00:00",
+      "coletado_em": "2026-12-21T11:06:15.793+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -1041,7 +1041,7 @@
       "id": "122110255035528295",
       "peca": "hist-cacada",
       "views": 1,
-      "coletado_em": "2026-12-21T10:25:56.248+00:00",
+      "coletado_em": "2026-12-21T11:06:15.793+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -1049,7 +1049,7 @@
       "id": "18176735182402714",
       "peca": "encaixa-marte-narrado",
       "views": 124,
-      "coletado_em": "2026-12-21T10:25:56.248+00:00",
+      "coletado_em": "2026-12-21T11:06:15.793+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -1057,7 +1057,7 @@
       "id": "122110171101528295",
       "peca": "encaixa-marte-narrado",
       "views": 233,
-      "coletado_em": "2026-12-21T10:25:56.248+00:00",
+      "coletado_em": "2026-12-21T11:06:15.793+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -1065,7 +1065,7 @@
       "id": "18119517254091343",
       "peca": "pp-narrado",
       "views": 134,
-      "coletado_em": "2026-12-21T10:25:56.248+00:00",
+      "coletado_em": "2026-12-21T11:06:15.793+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -1073,7 +1073,7 @@
       "id": "122109979065528295",
       "peca": "pp-narrado",
       "views": 137,
-      "coletado_em": "2026-12-21T10:25:56.248+00:00",
+      "coletado_em": "2026-12-21T11:06:15.793+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -1081,7 +1081,7 @@
       "id": "18154715503527804",
       "peca": "hist-nmp",
       "views": 82,
-      "coletado_em": "2026-12-21T10:25:56.248+00:00",
+      "coletado_em": "2026-12-21T11:06:15.793+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -1089,7 +1089,7 @@
       "id": "122109900771528295",
       "peca": "hist-nmp",
       "views": 3,
-      "coletado_em": "2026-12-21T10:25:56.248+00:00",
+      "coletado_em": "2026-12-21T11:06:15.793+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -1097,7 +1097,7 @@
       "id": "18101932676541214",
       "peca": "cacada-so-atirar",
       "views": 176,
-      "coletado_em": "2026-12-21T10:25:56.248+00:00",
+      "coletado_em": "2026-12-21T11:06:15.793+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -1105,7 +1105,7 @@
       "id": "122109707865528295",
       "peca": "cacada-so-atirar",
       "views": 121,
-      "coletado_em": "2026-12-21T10:25:56.248+00:00",
+      "coletado_em": "2026-12-21T11:06:15.793+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -1113,7 +1113,7 @@
       "id": "18155726368553977",
       "peca": "hist-encaixa",
       "views": 332,
-      "coletado_em": "2026-12-21T10:25:56.248+00:00",
+      "coletado_em": "2026-12-21T11:06:15.793+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -1121,7 +1121,7 @@
       "id": "122109616497528295",
       "peca": "hist-encaixa",
       "views": 1,
-      "coletado_em": "2026-12-21T10:25:56.248+00:00",
+      "coletado_em": "2026-12-21T11:06:15.793+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -1129,7 +1129,7 @@
       "id": "18414969844082162",
       "peca": "anti-brainrot",
       "views": 61,
-      "coletado_em": "2026-12-21T10:25:56.248+00:00",
+      "coletado_em": "2026-12-21T11:06:15.793+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -1137,7 +1137,7 @@
       "id": "122109425745528295",
       "peca": "anti-brainrot",
       "views": 226,
-      "coletado_em": "2026-12-21T10:25:56.248+00:00",
+      "coletado_em": "2026-12-21T11:06:15.793+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -1145,7 +1145,7 @@
       "id": "18080855939412336",
       "peca": "terra",
       "views": 84,
-      "coletado_em": "2026-12-21T10:25:56.248+00:00",
+      "coletado_em": "2026-12-21T11:06:15.793+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -1153,7 +1153,7 @@
       "id": "122109329091528295",
       "peca": "terra",
       "views": 229,
-      "coletado_em": "2026-12-21T10:25:56.248+00:00",
+      "coletado_em": "2026-12-21T11:06:15.793+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -1161,7 +1161,7 @@
       "id": "18130745878838336",
       "peca": "nmp-narrado",
       "views": 95,
-      "coletado_em": "2026-12-21T10:25:56.248+00:00",
+      "coletado_em": "2026-12-21T11:06:15.793+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -1169,7 +1169,7 @@
       "id": "122109126711528295",
       "peca": "nmp-narrado",
       "views": 107,
-      "coletado_em": "2026-12-21T10:25:56.248+00:00",
+      "coletado_em": "2026-12-21T11:06:15.793+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -1177,7 +1177,7 @@
       "id": "18119886295791245",
       "peca": "cacada-lancamento",
       "views": 118,
-      "coletado_em": "2026-12-21T10:25:56.248+00:00",
+      "coletado_em": "2026-12-21T11:06:15.793+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -1185,7 +1185,7 @@
       "id": "122109045351528295",
       "peca": "cacada-lancamento",
       "views": 26,
-      "coletado_em": "2026-12-21T10:25:56.248+00:00",
+      "coletado_em": "2026-12-21T11:06:15.793+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -1193,7 +1193,7 @@
       "id": "18128493962309585",
       "peca": "atlas-lancamento",
       "views": 160,
-      "coletado_em": "2026-12-21T10:25:56.248+00:00",
+      "coletado_em": "2026-12-21T11:06:15.793+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -1201,7 +1201,7 @@
       "id": "122108847237528295",
       "peca": "atlas-lancamento",
       "views": 13,
-      "coletado_em": "2026-12-21T10:25:56.248+00:00",
+      "coletado_em": "2026-12-21T11:06:15.793+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -1209,7 +1209,7 @@
       "id": "18059573174573930",
       "peca": "mda-frase-passado",
       "views": 143,
-      "coletado_em": "2026-12-21T10:25:56.248+00:00",
+      "coletado_em": "2026-12-21T11:06:15.793+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -1217,7 +1217,7 @@
       "id": "122108842491528295",
       "peca": "mda-frase-passado",
       "views": 209,
-      "coletado_em": "2026-12-21T10:25:56.248+00:00",
+      "coletado_em": "2026-12-21T11:06:15.793+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -1225,7 +1225,7 @@
       "id": "17933906520421835",
       "peca": "cacada-historia-narrado",
       "views": 147,
-      "coletado_em": "2026-12-21T10:25:56.248+00:00",
+      "coletado_em": "2026-12-21T11:06:15.793+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -1233,7 +1233,7 @@
       "id": "122108818881528295",
       "peca": "cacada-historia-narrado",
       "views": 223,
-      "coletado_em": "2026-12-21T10:25:56.248+00:00",
+      "coletado_em": "2026-12-21T11:06:15.793+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -1241,7 +1241,7 @@
       "id": "18648826003047387",
       "peca": "astro-lancamento",
       "views": 61,
-      "coletado_em": "2026-12-21T10:25:56.248+00:00",
+      "coletado_em": "2026-12-21T11:06:15.793+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -1249,7 +1249,7 @@
       "id": "122108794155528295",
       "peca": "astro-lancamento",
       "views": 24,
-      "coletado_em": "2026-12-21T10:25:56.248+00:00",
+      "coletado_em": "2026-12-21T11:06:15.793+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -1257,7 +1257,7 @@
       "id": "17956264824295557",
       "peca": "encaixa-escolha-coluna",
       "views": 160,
-      "coletado_em": "2026-12-21T10:25:56.248+00:00",
+      "coletado_em": "2026-12-21T11:06:15.793+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -1265,7 +1265,7 @@
       "id": "122108747529528295",
       "peca": "encaixa-escolha-coluna",
       "views": 178,
-      "coletado_em": "2026-12-21T10:25:56.248+00:00",
+      "coletado_em": "2026-12-21T11:06:15.793+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -1273,7 +1273,7 @@
       "id": "18169798675484014",
       "peca": "encaixa-pecas-vida",
       "views": 139,
-      "coletado_em": "2026-12-21T10:25:56.248+00:00",
+      "coletado_em": "2026-12-21T11:06:15.793+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -1281,7 +1281,7 @@
       "id": "122108499795528295",
       "peca": "encaixa-pecas-vida",
       "views": 212,
-      "coletado_em": "2026-12-21T10:25:56.248+00:00",
+      "coletado_em": "2026-12-21T11:06:15.793+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -1289,7 +1289,7 @@
       "id": "17980091931158365",
       "peca": "pp-reflexos",
       "views": 75,
-      "coletado_em": "2026-12-21T10:25:56.248+00:00",
+      "coletado_em": "2026-12-21T11:06:15.793+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -1297,7 +1297,7 @@
       "id": "122108471031528295",
       "peca": "pp-reflexos",
       "views": 139,
-      "coletado_em": "2026-12-21T10:25:56.248+00:00",
+      "coletado_em": "2026-12-21T11:06:15.793+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -1305,7 +1305,7 @@
       "id": "17882579478545642",
       "peca": "nmp-coisa-vo",
       "views": 142,
-      "coletado_em": "2026-12-21T10:25:56.248+00:00",
+      "coletado_em": "2026-12-21T11:06:15.793+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -1313,7 +1313,7 @@
       "id": "122108412237528295",
       "peca": "nmp-coisa-vo",
       "views": 48,
-      "coletado_em": "2026-12-21T10:25:56.248+00:00",
+      "coletado_em": "2026-12-21T11:06:15.793+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -1321,7 +1321,7 @@
       "id": "18089965487307439",
       "peca": "nmp-japao",
       "views": 93,
-      "coletado_em": "2026-12-21T10:25:56.248+00:00",
+      "coletado_em": "2026-12-21T11:06:15.793+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -1329,7 +1329,7 @@
       "id": "122108170437528295",
       "peca": "nmp-japao",
       "views": 237,
-      "coletado_em": "2026-12-21T10:25:56.248+00:00",
+      "coletado_em": "2026-12-21T11:06:15.793+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -1337,7 +1337,7 @@
       "id": "17992551594073973",
       "peca": "mda-brinquedo",
       "views": 155,
-      "coletado_em": "2026-12-21T10:25:56.248+00:00",
+      "coletado_em": "2026-12-21T11:06:15.793+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -1345,7 +1345,7 @@
       "id": "122108148849528295",
       "peca": "mda-brinquedo",
       "views": 212,
-      "coletado_em": "2026-12-21T10:25:56.248+00:00",
+      "coletado_em": "2026-12-21T11:06:15.793+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -1353,7 +1353,7 @@
       "id": "17953873860048956",
       "peca": "encaixa-tabuleiro-cheio",
       "views": 193,
-      "coletado_em": "2026-12-21T10:25:56.248+00:00",
+      "coletado_em": "2026-12-21T11:06:15.793+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -1361,7 +1361,7 @@
       "id": "122108071893528295",
       "peca": "encaixa-tabuleiro-cheio",
       "views": 948,
-      "coletado_em": "2026-12-21T10:25:56.248+00:00",
+      "coletado_em": "2026-12-21T11:06:15.793+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -1369,7 +1369,7 @@
       "id": "17898556071418203",
       "peca": "encaixa-escolha-3linhas",
       "views": 156,
-      "coletado_em": "2026-12-21T10:25:56.248+00:00",
+      "coletado_em": "2026-12-21T11:06:15.793+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -1377,7 +1377,7 @@
       "id": "122107847355528295",
       "peca": "encaixa-escolha-3linhas",
       "views": 666,
-      "coletado_em": "2026-12-21T10:25:56.248+00:00",
+      "coletado_em": "2026-12-21T11:06:15.793+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -1385,7 +1385,7 @@
       "id": "18111424136623419",
       "peca": "pp-orbita-pre",
       "views": 104,
-      "coletado_em": "2026-12-21T10:25:56.248+00:00",
+      "coletado_em": "2026-12-21T11:06:15.793+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -1393,7 +1393,7 @@
       "id": "122107827537528295",
       "peca": "pp-orbita-pre",
       "views": 227,
-      "coletado_em": "2026-12-21T10:25:56.248+00:00",
+      "coletado_em": "2026-12-21T11:06:15.793+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -1401,7 +1401,7 @@
       "id": "18114956108467821",
       "peca": "relax",
       "views": 207,
-      "coletado_em": "2026-12-21T10:25:56.248+00:00",
+      "coletado_em": "2026-12-21T11:06:15.793+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -1409,7 +1409,7 @@
       "id": "122107756473528295",
       "peca": "relax",
       "views": 134,
-      "coletado_em": "2026-12-21T10:25:56.248+00:00",
+      "coletado_em": "2026-12-21T11:06:15.793+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -1417,7 +1417,7 @@
       "id": "18099823643559002",
       "peca": "nostalgia-09",
       "views": 188,
-      "coletado_em": "2026-12-21T10:25:56.248+00:00",
+      "coletado_em": "2026-12-21T11:06:15.793+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -1425,7 +1425,7 @@
       "id": "122107480479528295",
       "peca": "nostalgia-09",
       "views": 2,
-      "coletado_em": "2026-12-21T10:25:56.248+00:00",
+      "coletado_em": "2026-12-21T11:06:15.793+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -1433,7 +1433,7 @@
       "id": "18119270453099313",
       "peca": "atlas-sarah",
       "views": 87,
-      "coletado_em": "2026-12-21T10:25:56.248+00:00",
+      "coletado_em": "2026-12-21T11:06:15.793+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -1441,7 +1441,7 @@
       "id": "122107454151528295",
       "peca": "atlas-sarah",
       "views": 3,
-      "coletado_em": "2026-12-21T10:25:56.248+00:00",
+      "coletado_em": "2026-12-21T11:06:15.793+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -1449,7 +1449,7 @@
       "id": "18035842775907731",
       "peca": "portfolio",
       "views": 884,
-      "coletado_em": "2026-12-21T10:25:56.248+00:00",
+      "coletado_em": "2026-12-21T11:06:15.793+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -1457,7 +1457,7 @@
       "id": "122107374483528295",
       "peca": "portfolio",
       "views": 8,
-      "coletado_em": "2026-12-21T10:25:56.248+00:00",
+      "coletado_em": "2026-12-21T11:06:15.793+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -1465,7 +1465,7 @@
       "id": "17907300381354053",
       "peca": "teaser-cacada",
       "views": 172,
-      "coletado_em": "2026-12-21T10:25:56.248+00:00",
+      "coletado_em": "2026-12-21T11:06:15.793+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -1473,7 +1473,7 @@
       "id": "122107105539528295",
       "peca": "teaser-cacada",
       "views": 211,
-      "coletado_em": "2026-12-21T10:25:56.248+00:00",
+      "coletado_em": "2026-12-21T11:06:15.793+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -1481,7 +1481,7 @@
       "id": "18130531648851451",
       "peca": "dourado-b",
       "views": 86,
-      "coletado_em": "2026-12-21T10:25:56.248+00:00",
+      "coletado_em": "2026-12-21T11:06:15.793+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -1489,7 +1489,7 @@
       "id": "18096183407169291",
       "peca": "marte",
       "views": 232,
-      "coletado_em": "2026-12-21T10:25:56.248+00:00",
+      "coletado_em": "2026-12-21T11:06:15.793+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -1497,7 +1497,7 @@
       "id": "122107007463528295",
       "peca": "marte",
       "views": 226,
-      "coletado_em": "2026-12-21T10:25:56.248+00:00",
+      "coletado_em": "2026-12-21T11:06:15.793+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -1505,7 +1505,7 @@
       "id": "17915883264508630",
       "peca": "lua",
       "views": 152,
-      "coletado_em": "2026-12-21T10:25:56.248+00:00",
+      "coletado_em": "2026-12-21T11:06:15.793+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -1513,7 +1513,7 @@
       "id": "122106718137528295",
       "peca": "lua",
       "views": 196,
-      "coletado_em": "2026-12-21T10:25:56.248+00:00",
+      "coletado_em": "2026-12-21T11:06:15.793+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -1521,7 +1521,7 @@
       "id": "18178847920453229",
       "peca": "dourado-a",
       "views": 63,
-      "coletado_em": "2026-12-21T10:25:56.248+00:00",
+      "coletado_em": "2026-12-21T11:06:15.793+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -1529,7 +1529,7 @@
       "id": "18415100011080884",
       "peca": "nostalgia-07",
       "views": 207,
-      "coletado_em": "2026-12-21T10:25:56.248+00:00",
+      "coletado_em": "2026-12-21T11:06:15.793+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -1537,7 +1537,7 @@
       "id": "122106616809528295",
       "peca": "nostalgia-07",
       "views": 205,
-      "coletado_em": "2026-12-21T10:25:56.248+00:00",
+      "coletado_em": "2026-12-21T11:06:15.793+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -1545,7 +1545,7 @@
       "id": "18341105881257121",
       "peca": "pipo",
       "views": 190,
-      "coletado_em": "2026-12-21T10:25:56.248+00:00",
+      "coletado_em": "2026-12-21T11:06:15.793+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -1553,7 +1553,7 @@
       "id": "122106326859528295",
       "peca": "pipo",
       "views": 211,
-      "coletado_em": "2026-12-21T10:25:56.248+00:00",
+      "coletado_em": "2026-12-21T11:06:15.793+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -1561,7 +1561,7 @@
       "id": "18111776651180301",
       "peca": "duelo",
       "views": 334,
-      "coletado_em": "2026-12-21T10:25:56.248+00:00",
+      "coletado_em": "2026-12-21T11:06:15.793+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -1569,7 +1569,7 @@
       "id": "122106298089528295",
       "peca": "duelo",
       "views": 257,
-      "coletado_em": "2026-12-21T10:25:56.248+00:00",
+      "coletado_em": "2026-12-21T11:06:15.793+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -1577,7 +1577,7 @@
       "id": "17914238157490249",
       "peca": "nmp-categorias",
       "views": 97,
-      "coletado_em": "2026-12-21T10:25:56.248+00:00",
+      "coletado_em": "2026-12-21T11:06:15.793+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -1585,7 +1585,7 @@
       "id": "122106207861528295",
       "peca": "nmp-categorias",
       "views": 539,
-      "coletado_em": "2026-12-21T10:25:56.248+00:00",
+      "coletado_em": "2026-12-21T11:06:15.793+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -1593,7 +1593,7 @@
       "id": "18123927829955477",
       "peca": "cabe",
       "views": 177,
-      "coletado_em": "2026-12-21T10:25:56.248+00:00",
+      "coletado_em": "2026-12-21T11:06:15.793+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -1601,7 +1601,7 @@
       "id": "122105857749528295",
       "peca": "cabe",
       "views": 187,
-      "coletado_em": "2026-12-21T10:25:56.248+00:00",
+      "coletado_em": "2026-12-21T11:06:15.793+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -1609,7 +1609,7 @@
       "id": "18091462496251115",
       "peca": "cosplay",
       "views": 206,
-      "coletado_em": "2026-12-21T10:25:56.248+00:00",
+      "coletado_em": "2026-12-21T11:06:15.793+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -1617,7 +1617,7 @@
       "id": "122105717595528295",
       "peca": "cosplay",
       "views": 257,
-      "coletado_em": "2026-12-21T10:25:56.248+00:00",
+      "coletado_em": "2026-12-21T11:06:15.793+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -1625,7 +1625,7 @@
       "id": "18571882300077006",
       "peca": "marte",
       "views": 1004,
-      "coletado_em": "2026-12-21T10:25:56.248+00:00",
+      "coletado_em": "2026-12-21T11:06:15.793+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -1633,7 +1633,7 @@
       "id": "122105717313528295",
       "peca": "marte",
       "views": 207,
-      "coletado_em": "2026-12-21T10:25:56.248+00:00",
+      "coletado_em": "2026-12-21T11:06:15.793+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -1641,7 +1641,7 @@
       "id": "17935702491142397",
       "peca": "falta-uma",
       "views": 1328,
-      "coletado_em": "2026-12-21T10:25:56.248+00:00",
+      "coletado_em": "2026-12-21T11:06:15.793+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -1649,7 +1649,7 @@
       "id": "122105351043528295",
       "peca": "falta-uma",
       "views": 249,
-      "coletado_em": "2026-12-21T10:25:56.248+00:00",
+      "coletado_em": "2026-12-21T11:06:15.793+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -1817,7 +1817,7 @@
       "id": "61a2W0ggt30",
       "peca": "mda-ultima-narrado",
       "views": 4510,
-      "coletado_em": "2026-12-21T10:25:58.490+00:00",
+      "coletado_em": "2026-12-21T11:05:54.238+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -1825,7 +1825,7 @@
       "id": "7GgB3m_R98Q",
       "peca": "hist-mda-video",
       "views": 1250,
-      "coletado_em": "2026-12-21T10:25:58.490+00:00",
+      "coletado_em": "2026-12-21T11:05:54.238+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -1833,7 +1833,7 @@
       "id": "GI5qLfTQjko",
       "peca": "mda-narrado-nostalgia",
       "views": 7438,
-      "coletado_em": "2026-12-21T10:25:58.490+00:00",
+      "coletado_em": "2026-12-21T11:05:54.238+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -1841,7 +1841,7 @@
       "id": "ML_aoTDxLGk",
       "peca": "cacada-divida",
       "views": 334,
-      "coletado_em": "2026-12-21T10:26:00.057+00:00",
+      "coletado_em": "2026-12-21T11:06:47.614+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -1849,7 +1849,7 @@
       "id": "ZghiSlqXnxU",
       "peca": "astro-bh",
       "views": 76,
-      "coletado_em": "2026-12-21T10:26:00.057+00:00",
+      "coletado_em": "2026-12-21T11:06:47.614+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -1857,7 +1857,7 @@
       "id": "L_hmTh_z220",
       "peca": "atlas-ordem",
       "views": 117,
-      "coletado_em": "2026-12-21T10:26:00.057+00:00",
+      "coletado_em": "2026-12-21T11:06:47.614+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -1865,7 +1865,7 @@
       "id": "3E54ccEtAwc",
       "peca": "encaixa-marte-narrado",
       "views": 315,
-      "coletado_em": "2026-12-21T10:26:00.057+00:00",
+      "coletado_em": "2026-12-21T11:06:47.614+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -1873,7 +1873,7 @@
       "id": "5vGpeAiecSI",
       "peca": "pp-narrado",
       "views": 30,
-      "coletado_em": "2026-12-21T10:26:00.057+00:00",
+      "coletado_em": "2026-12-21T11:06:47.614+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -1881,7 +1881,7 @@
       "id": "VAfTPhIWiXE",
       "peca": "cacada-so-atirar",
       "views": 61,
-      "coletado_em": "2026-12-21T10:26:00.057+00:00",
+      "coletado_em": "2026-12-21T11:06:47.614+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -1889,7 +1889,7 @@
       "id": "wdKQ4v8jBK8",
       "peca": "anti-brainrot",
       "views": 52,
-      "coletado_em": "2026-12-21T10:26:00.057+00:00",
+      "coletado_em": "2026-12-21T11:06:47.614+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -1897,7 +1897,7 @@
       "id": "npAI43RR8EE",
       "peca": "nmp-narrado",
       "views": 548,
-      "coletado_em": "2026-12-21T10:26:00.057+00:00",
+      "coletado_em": "2026-12-21T11:06:47.614+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -1905,7 +1905,7 @@
       "id": "rMk0ImDCxi4",
       "peca": "cacada-lancamento",
       "views": 75,
-      "coletado_em": "2026-12-21T10:26:00.057+00:00",
+      "coletado_em": "2026-12-21T11:06:47.614+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -1913,7 +1913,7 @@
       "id": "IjOwVs0Dfyo",
       "peca": "atlas-lancamento",
       "views": 48,
-      "coletado_em": "2026-12-21T10:26:00.057+00:00",
+      "coletado_em": "2026-12-21T11:06:47.614+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -1921,7 +1921,7 @@
       "id": "aoBtnIup2wM",
       "peca": "mda-frase-passado",
       "views": 236,
-      "coletado_em": "2026-12-21T10:26:00.057+00:00",
+      "coletado_em": "2026-12-21T11:06:47.614+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -1929,7 +1929,7 @@
       "id": "C7GeQ_YNa3M",
       "peca": "cacada-historia-narrado",
       "views": 1010,
-      "coletado_em": "2026-12-21T10:26:00.057+00:00",
+      "coletado_em": "2026-12-21T11:06:47.614+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -1937,7 +1937,7 @@
       "id": "Uxs2QehQXyM",
       "peca": "astro-lancamento",
       "views": 17,
-      "coletado_em": "2026-12-21T10:26:00.057+00:00",
+      "coletado_em": "2026-12-21T11:06:47.614+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -1945,7 +1945,7 @@
       "id": "KGp1hMiTQ7s",
       "peca": "encaixa-escolha-coluna",
       "views": 112,
-      "coletado_em": "2026-12-21T10:26:00.057+00:00",
+      "coletado_em": "2026-12-21T11:06:47.614+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -1953,7 +1953,7 @@
       "id": "Txbj0CU2RXU",
       "peca": "encaixa-pecas-vida",
       "views": 54,
-      "coletado_em": "2026-12-21T10:26:00.057+00:00",
+      "coletado_em": "2026-12-21T11:06:47.614+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -1961,7 +1961,7 @@
       "id": "sDVKBdq_tsI",
       "peca": "pp-reflexos",
       "views": 127,
-      "coletado_em": "2026-12-21T10:26:00.057+00:00",
+      "coletado_em": "2026-12-21T11:06:47.614+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -1969,7 +1969,7 @@
       "id": "5bC5-KlmdKE",
       "peca": "nmp-coisa-vo",
       "views": 1,
-      "coletado_em": "2026-12-21T10:26:00.057+00:00",
+      "coletado_em": "2026-12-21T11:06:47.614+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -1977,7 +1977,7 @@
       "id": "f3wk-mj0JDw",
       "peca": "nmp-japao",
       "views": 1,
-      "coletado_em": "2026-12-21T10:26:00.057+00:00",
+      "coletado_em": "2026-12-21T11:06:47.614+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -1985,7 +1985,7 @@
       "id": "KK-qjxGMf0g",
       "peca": "mda-brinquedo",
       "views": 29,
-      "coletado_em": "2026-12-21T10:26:00.057+00:00",
+      "coletado_em": "2026-12-21T11:06:47.614+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -1993,7 +1993,7 @@
       "id": "_9qdkGpFfCk",
       "peca": "encaixa-tabuleiro-cheio",
       "views": 4,
-      "coletado_em": "2026-12-21T10:26:00.057+00:00",
+      "coletado_em": "2026-12-21T11:06:47.614+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -2001,7 +2001,7 @@
       "id": "Xy-VSTTpcjY",
       "peca": "encaixa-escolha-3linhas",
       "views": 14,
-      "coletado_em": "2026-12-21T10:26:00.057+00:00",
+      "coletado_em": "2026-12-21T11:06:47.614+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -2009,7 +2009,7 @@
       "id": "9tOEf-d61uw",
       "peca": "pp-orbita-pre",
       "views": 1,
-      "coletado_em": "2026-12-21T10:26:00.057+00:00",
+      "coletado_em": "2026-12-21T11:06:47.614+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -2017,7 +2017,7 @@
       "id": "WlwLGiwVl8I",
       "peca": "relax",
       "views": 9,
-      "coletado_em": "2026-12-21T10:26:00.057+00:00",
+      "coletado_em": "2026-12-21T11:06:47.614+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -2025,7 +2025,7 @@
       "id": "9LGHDQOkQ_8",
       "peca": "nostalgia-09",
       "views": 797,
-      "coletado_em": "2026-12-21T10:26:00.057+00:00",
+      "coletado_em": "2026-12-21T11:06:47.614+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -2033,7 +2033,7 @@
       "id": "7fwbCxVqwC0",
       "peca": "atlas-sarah",
       "views": 40,
-      "coletado_em": "2026-12-21T10:26:00.057+00:00",
+      "coletado_em": "2026-12-21T11:06:47.614+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -2041,7 +2041,7 @@
       "id": "8NvWQVp4Nyo",
       "peca": "marte",
       "views": 607,
-      "coletado_em": "2026-12-21T10:26:00.057+00:00",
+      "coletado_em": "2026-12-21T11:06:47.614+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -2049,7 +2049,7 @@
       "id": "fgUSSqwSGrI",
       "peca": "teaser-cacada",
       "views": 89,
-      "coletado_em": "2026-12-21T10:26:00.057+00:00",
+      "coletado_em": "2026-12-21T11:06:47.614+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -2057,7 +2057,7 @@
       "id": "bNEC0AtYdq0",
       "peca": "nmp-f14",
       "views": 48,
-      "coletado_em": "2026-12-21T10:26:00.057+00:00",
+      "coletado_em": "2026-12-21T11:06:47.614+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -2065,7 +2065,7 @@
       "id": "VQQaEXot_og",
       "peca": "lua",
       "views": 155,
-      "coletado_em": "2026-12-21T10:26:00.057+00:00",
+      "coletado_em": "2026-12-21T11:06:47.614+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -2073,7 +2073,7 @@
       "id": "bbrvoqQYJ-s",
       "peca": "nostalgia-07",
       "views": 422,
-      "coletado_em": "2026-12-21T10:26:18.534+00:00",
+      "coletado_em": "2026-12-21T11:07:11.313+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -2081,7 +2081,7 @@
       "id": "OeyJqhzO7Nc",
       "peca": "pipo",
       "views": 381,
-      "coletado_em": "2026-12-21T10:26:18.534+00:00",
+      "coletado_em": "2026-12-21T11:07:11.313+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -2089,7 +2089,7 @@
       "id": "cINH4H2Cf3Q",
       "peca": "duelo",
       "views": 88,
-      "coletado_em": "2026-12-21T10:26:18.534+00:00",
+      "coletado_em": "2026-12-21T11:07:11.313+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -2097,7 +2097,7 @@
       "id": "gJn24CWmFmU",
       "peca": "nmp-categorias",
       "views": 25,
-      "coletado_em": "2026-12-21T10:26:18.534+00:00",
+      "coletado_em": "2026-12-21T11:07:11.313+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -2105,7 +2105,7 @@
       "id": "RFNqVkXQTp8",
       "peca": "cabe",
       "views": 219,
-      "coletado_em": "2026-12-21T10:26:18.534+00:00",
+      "coletado_em": "2026-12-21T11:07:11.313+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -2113,7 +2113,7 @@
       "id": "d2aR06c1IwU",
       "peca": "cosplay",
       "views": 43,
-      "coletado_em": "2026-12-21T10:26:18.534+00:00",
+      "coletado_em": "2026-12-21T11:07:11.313+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -2121,7 +2121,7 @@
       "id": "qv0yMtyHTEk",
       "peca": "falta-uma",
       "views": 542,
-      "coletado_em": "2026-12-21T10:26:18.534+00:00",
+      "coletado_em": "2026-12-21T11:07:11.313+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -2129,7 +2129,7 @@
       "id": "Pd6F1a15hto",
       "peca": "alivio",
       "views": 160,
-      "coletado_em": "2026-12-21T10:26:18.534+00:00",
+      "coletado_em": "2026-12-21T11:07:11.313+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -2137,7 +2137,7 @@
       "id": "1mMVJSFGyms",
       "peca": "terra",
       "views": 50,
-      "coletado_em": "2026-12-21T10:26:18.534+00:00",
+      "coletado_em": "2026-12-21T11:07:11.313+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -2145,7 +2145,7 @@
       "id": "xej7Ja_aTn4",
       "peca": "goiabada",
       "views": 194,
-      "coletado_em": "2026-12-21T10:26:18.534+00:00",
+      "coletado_em": "2026-12-21T11:07:11.313+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -2153,7 +2153,7 @@
       "id": "jyRUo1_0q5Y",
       "peca": "react",
       "views": 1213,
-      "coletado_em": "2026-12-21T10:26:18.534+00:00",
+      "coletado_em": "2026-12-21T11:07:11.313+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -2161,7 +2161,7 @@
       "id": "paTptAeeVy4",
       "peca": "tres-linhas",
       "views": 255,
-      "coletado_em": "2026-12-21T10:26:18.534+00:00",
+      "coletado_em": "2026-12-21T11:07:11.313+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -2169,7 +2169,7 @@
       "id": "gCJGhbINH5k",
       "peca": "atlas-gameplay",
       "views": 165,
-      "coletado_em": "2026-12-21T10:26:18.534+00:00",
+      "coletado_em": "2026-12-21T11:07:11.313+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -2177,7 +2177,7 @@
       "id": "GID44TyKCJo",
       "peca": "gato",
       "views": 1225,
-      "coletado_em": "2026-12-21T10:26:18.534+00:00",
+      "coletado_em": "2026-12-21T11:07:11.313+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -2185,7 +2185,7 @@
       "id": "l_MMCuAePv0",
       "peca": "caranguejeira",
       "views": 78,
-      "coletado_em": "2026-12-21T10:26:18.534+00:00",
+      "coletado_em": "2026-12-21T11:07:11.313+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -2193,7 +2193,7 @@
       "id": "2dMBRxaZzuU",
       "peca": "base",
       "views": 82,
-      "coletado_em": "2026-12-21T10:26:18.534+00:00",
+      "coletado_em": "2026-12-21T11:07:11.313+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -2201,7 +2201,7 @@
       "id": "2t5McyAXXBY",
       "peca": "dourado-original",
       "views": 71,
-      "coletado_em": "2026-12-21T10:26:18.534+00:00",
+      "coletado_em": "2026-12-21T11:07:11.313+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -2209,7 +2209,7 @@
       "id": "UpA8CNE2jT4",
       "peca": "fase1",
       "views": 59,
-      "coletado_em": "2026-12-21T10:26:18.534+00:00",
+      "coletado_em": "2026-12-21T11:07:11.313+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -2569,7 +2569,7 @@
       "id": "18162185428516000",
       "peca": "tafim-astro-bh",
       "views": 88,
-      "coletado_em": "2026-12-21T10:25:56.248+00:00",
+      "coletado_em": "2026-12-21T11:06:15.793+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -2577,7 +2577,7 @@
       "id": "122111663373528295",
       "peca": "tafim-astro-bh",
       "views": 157,
-      "coletado_em": "2026-12-21T10:25:56.248+00:00",
+      "coletado_em": "2026-12-21T11:06:15.793+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -2585,7 +2585,7 @@
       "id": "18077751191770046",
       "peca": "pp-meteoro",
       "views": 61,
-      "coletado_em": "2026-12-21T10:25:56.248+00:00",
+      "coletado_em": "2026-12-21T11:06:15.793+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -2593,7 +2593,7 @@
       "id": "122111584929528295",
       "peca": "pp-meteoro",
       "views": 5,
-      "coletado_em": "2026-12-21T10:25:56.248+00:00",
+      "coletado_em": "2026-12-21T11:06:15.793+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -2601,7 +2601,7 @@
       "id": "paZtjVsR7EM",
       "peca": "tafim-astro-bh",
       "views": 47,
-      "coletado_em": "2026-12-21T10:25:58.490+00:00",
+      "coletado_em": "2026-12-21T11:05:54.238+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -2609,7 +2609,7 @@
       "id": "zz_1XKRk3h0",
       "peca": "pp-meteoro",
       "views": 76,
-      "coletado_em": "2026-12-21T10:25:58.490+00:00",
+      "coletado_em": "2026-12-21T11:05:54.238+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -2617,7 +2617,7 @@
       "id": "18129001658310394",
       "peca": "l2-01-cacada-radio",
       "views": 147,
-      "coletado_em": "2026-12-21T10:25:56.248+00:00",
+      "coletado_em": "2026-12-21T11:06:15.793+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -2625,7 +2625,7 @@
       "id": "122111938803528295",
       "peca": "l2-01-cacada-radio",
       "views": 276,
-      "coletado_em": "2026-12-21T10:25:56.248+00:00",
+      "coletado_em": "2026-12-21T11:06:15.793+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -2633,7 +2633,7 @@
       "id": "18116759492602873",
       "peca": "enc-combo4",
       "views": 270,
-      "coletado_em": "2026-12-21T10:25:56.248+00:00",
+      "coletado_em": "2026-12-21T11:06:15.793+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -2641,7 +2641,7 @@
       "id": "122111845881528295",
       "peca": "enc-combo4",
       "views": 206,
-      "coletado_em": "2026-12-21T10:25:56.248+00:00",
+      "coletado_em": "2026-12-21T11:06:15.793+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -2649,7 +2649,7 @@
       "id": "Go_dT3zxKgc",
       "peca": "l2-01-cacada-radio",
       "views": 1090,
-      "coletado_em": "2026-12-21T10:25:58.490+00:00",
+      "coletado_em": "2026-12-21T11:05:54.238+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -2657,7 +2657,7 @@
       "id": "5qXCtplsBmg",
       "peca": "enc-combo4",
       "views": 3376,
-      "coletado_em": "2026-12-21T10:25:58.490+00:00",
+      "coletado_em": "2026-12-21T11:05:54.238+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -2665,7 +2665,7 @@
       "id": "17969145294219307",
       "peca": "cacada-caranguejeira-narrado",
       "views": 136,
-      "coletado_em": "2026-12-21T10:25:56.248+00:00",
+      "coletado_em": "2026-12-21T11:06:15.793+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -2673,7 +2673,7 @@
       "id": "122112123795528295",
       "peca": "cacada-caranguejeira-narrado",
       "views": 213,
-      "coletado_em": "2026-12-21T10:25:56.248+00:00",
+      "coletado_em": "2026-12-21T11:06:15.793+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -2681,7 +2681,7 @@
       "id": "OkZM-TZB-ms",
       "peca": "cacada-caranguejeira-narrado",
       "views": 1221,
-      "coletado_em": "2026-12-21T10:25:58.490+00:00",
+      "coletado_em": "2026-12-21T11:05:54.238+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -2689,7 +2689,7 @@
       "id": "18158436244540487",
       "peca": "tafim-nmp-categoria",
       "views": 37,
-      "coletado_em": "2026-12-21T10:25:56.248+00:00",
+      "coletado_em": "2026-12-21T11:06:15.793+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -2697,7 +2697,7 @@
       "id": "122112195609528295",
       "peca": "tafim-nmp-categoria",
       "views": 228,
-      "coletado_em": "2026-12-21T10:25:56.248+00:00",
+      "coletado_em": "2026-12-21T11:06:15.793+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -2705,7 +2705,7 @@
       "id": "cl14J2F2_Es",
       "peca": "tafim-nmp-categoria",
       "views": 47,
-      "coletado_em": "2026-12-21T10:25:58.490+00:00",
+      "coletado_em": "2026-12-21T11:05:54.238+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -2713,7 +2713,7 @@
       "id": "18172641652479935",
       "peca": "nmp-peixes-rio-narrado",
       "views": 45,
-      "coletado_em": "2026-12-21T10:25:56.248+00:00",
+      "coletado_em": "2026-12-21T11:06:15.793+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -2721,7 +2721,7 @@
       "id": "122112449523528295",
       "peca": "nmp-peixes-rio-narrado",
       "views": 39,
-      "coletado_em": "2026-12-21T10:25:56.248+00:00",
+      "coletado_em": "2026-12-21T11:06:15.793+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -2729,7 +2729,7 @@
       "id": "_5yfTC9Z428",
       "peca": "nmp-peixes-rio-narrado",
       "views": 293,
-      "coletado_em": "2026-12-21T10:25:58.490+00:00",
+      "coletado_em": "2026-12-21T11:05:54.238+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -2737,7 +2737,7 @@
       "id": "18650432350008073",
       "peca": "enc-avalanche-narrado",
       "views": 151,
-      "coletado_em": "2026-12-21T10:25:56.248+00:00",
+      "coletado_em": "2026-12-21T11:06:15.793+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -2745,7 +2745,7 @@
       "id": "122112521979528295",
       "peca": "enc-avalanche-narrado",
       "views": 214,
-      "coletado_em": "2026-12-21T10:25:56.248+00:00",
+      "coletado_em": "2026-12-21T11:06:15.793+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -2753,7 +2753,7 @@
       "id": "fWi6C6p9gj0",
       "peca": "enc-avalanche-narrado",
       "views": 1596,
-      "coletado_em": "2026-12-21T10:25:58.490+00:00",
+      "coletado_em": "2026-12-21T11:05:54.238+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -2761,7 +2761,7 @@
       "id": "18255905692310309",
       "peca": "tafim-enc-gelo",
       "views": 173,
-      "coletado_em": "2026-12-21T10:25:56.248+00:00",
+      "coletado_em": "2026-12-21T11:06:15.793+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -2769,7 +2769,7 @@
       "id": "122112764949528295",
       "peca": "tafim-enc-gelo",
       "views": 208,
-      "coletado_em": "2026-12-21T10:25:56.248+00:00",
+      "coletado_em": "2026-12-21T11:06:15.793+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -2777,7 +2777,7 @@
       "id": "b5-PHaSTUrA",
       "peca": "tafim-enc-gelo",
       "views": 3082,
-      "coletado_em": "2026-12-21T10:25:58.490+00:00",
+      "coletado_em": "2026-12-21T11:05:54.238+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -2785,7 +2785,7 @@
       "id": "18116605646154990",
       "peca": "tafim-pp-toque",
       "views": 132,
-      "coletado_em": "2026-12-21T10:25:56.248+00:00",
+      "coletado_em": "2026-12-21T11:06:15.793+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -2793,7 +2793,7 @@
       "id": "122112694677528295",
       "peca": "tafim-pp-toque",
       "views": 33,
-      "coletado_em": "2026-12-21T10:25:56.248+00:00",
+      "coletado_em": "2026-12-21T11:06:15.793+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -2801,7 +2801,7 @@
       "id": "FTpB5iQ6jqw",
       "peca": "tafim-pp-toque",
       "views": 232,
-      "coletado_em": "2026-12-21T10:25:58.490+00:00",
+      "coletado_em": "2026-12-21T11:05:54.238+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -2809,7 +2809,7 @@
       "id": "ypygUxsaHhM",
       "peca": "l2-05-astro-animais",
       "views": 64,
-      "coletado_em": "2026-12-21T10:25:58.490+00:00",
+      "coletado_em": "2026-12-21T11:05:54.238+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -2817,7 +2817,7 @@
       "id": "18110141762362397",
       "peca": "l2-05-astro-animais",
       "views": 155,
-      "coletado_em": "2026-12-21T10:25:56.248+00:00",
+      "coletado_em": "2026-12-21T11:06:15.793+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -2825,7 +2825,7 @@
       "id": "122113004001528295",
       "peca": "l2-05-astro-animais",
       "views": 225,
-      "coletado_em": "2026-12-21T10:25:56.248+00:00",
+      "coletado_em": "2026-12-21T11:06:15.793+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -2833,7 +2833,7 @@
       "id": "WVVi4bJzCkc",
       "peca": "jn-react-lancamento",
       "views": 53,
-      "coletado_em": "2026-12-21T10:25:58.490+00:00",
+      "coletado_em": "2026-12-21T11:05:54.238+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -2841,7 +2841,7 @@
       "id": "18157286785530104",
       "peca": "jn-react-lancamento",
       "views": 407,
-      "coletado_em": "2026-12-21T10:25:56.248+00:00",
+      "coletado_em": "2026-12-21T11:06:15.793+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -2849,7 +2849,7 @@
       "id": "122112940473528295",
       "peca": "jn-react-lancamento",
       "views": 9,
-      "coletado_em": "2026-12-21T10:25:56.248+00:00",
+      "coletado_em": "2026-12-21T11:06:15.793+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -2857,7 +2857,7 @@
       "id": "18151089295533838",
       "peca": "tafim-mda-botoes",
       "views": 285,
-      "coletado_em": "2026-12-21T10:25:56.248+00:00",
+      "coletado_em": "2026-12-21T11:06:15.793+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -2865,7 +2865,7 @@
       "id": "122113240827528295",
       "peca": "tafim-mda-botoes",
       "views": 122,
-      "coletado_em": "2026-12-21T10:25:56.248+00:00",
+      "coletado_em": "2026-12-21T11:06:15.793+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -2873,7 +2873,7 @@
       "id": "17902357356398981",
       "peca": "tafim-cacada-radio",
       "views": 94,
-      "coletado_em": "2026-12-21T10:25:56.248+00:00",
+      "coletado_em": "2026-12-21T11:06:15.793+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -2881,7 +2881,7 @@
       "id": "122113175463528295",
       "peca": "tafim-cacada-radio",
       "views": 235,
-      "coletado_em": "2026-12-21T10:25:56.248+00:00",
+      "coletado_em": "2026-12-21T11:06:15.793+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -2889,7 +2889,7 @@
       "id": "NuebZN_pZO0",
       "peca": "tafim-mda-botoes",
       "views": 1655,
-      "coletado_em": "2026-12-21T10:25:58.490+00:00",
+      "coletado_em": "2026-12-21T11:05:54.238+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -2897,7 +2897,7 @@
       "id": "MCNuQ524-mQ",
       "peca": "tafim-cacada-radio",
       "views": 77,
-      "coletado_em": "2026-12-21T10:25:58.490+00:00",
+      "coletado_em": "2026-12-21T11:05:54.238+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -2905,7 +2905,7 @@
       "id": "17984055984139753",
       "peca": "jn-leve-shiny",
       "views": 62,
-      "coletado_em": "2026-12-21T10:25:56.248+00:00",
+      "coletado_em": "2026-12-21T11:06:15.793+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -2913,7 +2913,7 @@
       "id": "122113411035528295",
       "peca": "jn-leve-shiny",
       "views": 65,
-      "coletado_em": "2026-12-21T10:25:56.248+00:00",
+      "coletado_em": "2026-12-21T11:06:15.793+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -2921,7 +2921,7 @@
       "id": "Eo_UAxsVzfk",
       "peca": "jn-leve-shiny",
       "views": 220,
-      "coletado_em": "2026-12-21T10:25:58.490+00:00",
+      "coletado_em": "2026-12-21T11:05:54.238+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -2929,7 +2929,7 @@
       "id": "gieZ22NiQV0",
       "peca": "enc-leve-cabe-aqui",
       "views": 550,
-      "coletado_em": "2026-12-21T10:25:58.490+00:00",
+      "coletado_em": "2026-12-21T11:05:54.238+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -2937,7 +2937,7 @@
       "id": "122113477227528295",
       "peca": "enc-leve-cabe-aqui",
       "views": 1,
-      "coletado_em": "2026-12-21T10:25:56.248+00:00",
+      "coletado_em": "2026-12-21T11:06:15.793+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -2945,7 +2945,7 @@
       "id": "18443941303198932",
       "peca": "enc-storytelling-formas",
       "views": 85,
-      "coletado_em": "2026-12-21T10:25:56.248+00:00",
+      "coletado_em": "2026-12-21T11:06:15.793+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -2953,7 +2953,7 @@
       "id": "18100336232662446",
       "peca": "astro-storytelling-chefoes",
       "views": 100,
-      "coletado_em": "2026-12-21T10:25:56.248+00:00",
+      "coletado_em": "2026-12-21T11:06:15.793+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -2961,7 +2961,7 @@
       "id": "122113649037528295",
       "peca": "astro-leve-raquete",
       "views": 2,
-      "coletado_em": "2026-12-21T10:25:56.248+00:00",
+      "coletado_em": "2026-12-21T11:06:15.793+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -2969,7 +2969,7 @@
       "id": "7eLkNSJ5LxE",
       "peca": "astro-leve-raquete",
       "views": 155,
-      "coletado_em": "2026-12-21T10:25:58.490+00:00",
+      "coletado_em": "2026-12-21T11:05:54.238+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -2977,7 +2977,7 @@
       "id": "18086083295410900",
       "peca": "cacada-storytelling-chefoes",
       "views": 78,
-      "coletado_em": "2026-12-21T10:25:56.248+00:00",
+      "coletado_em": "2026-12-21T11:06:15.793+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -2985,7 +2985,7 @@
       "id": "122113711401528295",
       "peca": "cacada-leve-conversa",
       "views": 1,
-      "coletado_em": "2026-12-21T10:25:56.248+00:00",
+      "coletado_em": "2026-12-21T11:06:15.793+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -2993,7 +2993,7 @@
       "id": "FyxJyOe5Rf8",
       "peca": "cacada-leve-conversa",
       "views": 142,
-      "coletado_em": "2026-12-21T10:25:58.490+00:00",
+      "coletado_em": "2026-12-21T11:05:54.238+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -3001,7 +3001,7 @@
       "id": "18116812136223913",
       "peca": "atlas-storytelling-pompeia",
       "views": 84,
-      "coletado_em": "2026-12-21T10:25:56.248+00:00",
+      "coletado_em": "2026-12-21T11:06:15.793+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -3009,7 +3009,7 @@
       "id": "122113932147528295",
       "peca": "atlas-leve-pompeia",
       "views": 3,
-      "coletado_em": "2026-12-21T10:25:56.248+00:00",
+      "coletado_em": "2026-12-21T11:06:15.793+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -3017,7 +3017,7 @@
       "id": "18134605423793558",
       "peca": "mda-storytelling-brinquedo",
       "views": 86,
-      "coletado_em": "2026-12-21T10:25:56.248+00:00",
+      "coletado_em": "2026-12-21T11:06:15.793+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -3025,7 +3025,7 @@
       "id": "122113866927528295",
       "peca": "mda-leve-verde",
       "views": 1,
-      "coletado_em": "2026-12-21T10:25:56.248+00:00",
+      "coletado_em": "2026-12-21T11:06:15.793+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -3033,7 +3033,7 @@
       "id": "18BUwd4D1YM",
       "peca": "atlas-leve-pompeia",
       "views": 56,
-      "coletado_em": "2026-12-21T10:25:58.490+00:00",
+      "coletado_em": "2026-12-21T11:05:54.238+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -3041,7 +3041,7 @@
       "id": "SAfpY_fyOqw",
       "peca": "mda-leve-verde",
       "views": 853,
-      "coletado_em": "2026-12-21T10:25:58.490+00:00",
+      "coletado_em": "2026-12-21T11:05:54.238+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -3049,7 +3049,7 @@
       "id": "122114406039528295",
       "peca": "cacada-leve-jararaca",
       "views": 2,
-      "coletado_em": "2026-12-21T10:25:56.248+00:00",
+      "coletado_em": "2026-12-21T11:06:15.793+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -3057,7 +3057,7 @@
       "id": "18355853515253186",
       "peca": "cacada-storytelling-radio",
       "views": 72,
-      "coletado_em": "2026-12-21T10:25:56.248+00:00",
+      "coletado_em": "2026-12-21T11:06:15.793+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -3065,7 +3065,7 @@
       "id": "18136257814794480",
       "peca": "portfolio-oito-dez",
       "views": 277,
-      "coletado_em": "2026-12-21T10:25:56.248+00:00",
+      "coletado_em": "2026-12-21T11:06:15.793+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -3073,7 +3073,7 @@
       "id": "122114326353528295",
       "peca": "portfolio-oito-dez",
       "views": 0,
-      "coletado_em": "2026-12-21T10:25:56.248+00:00",
+      "coletado_em": "2026-12-21T11:06:15.793+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -3081,7 +3081,7 @@
       "id": "_cJKlBNlMCE",
       "peca": "cacada-leve-jararaca",
       "views": 1015,
-      "coletado_em": "2026-12-21T10:25:58.490+00:00",
+      "coletado_em": "2026-12-21T11:05:54.238+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -3089,7 +3089,7 @@
       "id": "de3iMyMV8qU",
       "peca": "mda-dez01-narrado",
       "views": 1150,
-      "coletado_em": "2026-12-21T10:25:58.490+00:00",
+      "coletado_em": "2026-12-21T11:05:54.238+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -3097,7 +3097,7 @@
       "id": "17897885649433658",
       "peca": "pp-storytelling-orbitas",
       "views": 66,
-      "coletado_em": "2026-12-21T10:25:56.248+00:00",
+      "coletado_em": "2026-12-21T11:06:15.793+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -3105,7 +3105,7 @@
       "id": "122114601411528295",
       "peca": "pp-dez-troca",
       "views": 0,
-      "coletado_em": "2026-12-21T10:25:56.248+00:00",
+      "coletado_em": "2026-12-21T11:06:15.793+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -3113,7 +3113,7 @@
       "id": "18380545666209421",
       "peca": "jn-escada-vila",
       "views": 152,
-      "coletado_em": "2026-12-21T10:25:56.248+00:00",
+      "coletado_em": "2026-12-21T11:06:15.793+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -3121,7 +3121,7 @@
       "id": "122114548131528295",
       "peca": "jn-escada-vila",
       "views": 7,
-      "coletado_em": "2026-12-21T10:25:56.248+00:00",
+      "coletado_em": "2026-12-21T11:06:15.793+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -3129,7 +3129,7 @@
       "id": "PyPseiR11n8",
       "peca": "pp-dez-troca",
       "views": 243,
-      "coletado_em": "2026-12-21T10:25:19.368+00:00",
+      "coletado_em": "2026-12-21T11:02:31.949+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -3137,7 +3137,7 @@
       "id": "-L5145dJiPE",
       "peca": "jn-escada-vila",
       "views": 230,
-      "coletado_em": "2026-12-21T10:25:19.368+00:00",
+      "coletado_em": "2026-12-21T11:02:31.949+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -3145,7 +3145,7 @@
       "id": "18121879304098659",
       "peca": "atlas-storytelling-latitude",
       "views": 61,
-      "coletado_em": "2026-12-21T10:25:56.248+00:00",
+      "coletado_em": "2026-12-21T11:06:15.793+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -3153,7 +3153,7 @@
       "id": "122114791101528295",
       "peca": "atlas-leve-data-lugar",
       "views": 1,
-      "coletado_em": "2026-12-21T10:25:56.248+00:00",
+      "coletado_em": "2026-12-21T11:06:15.793+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -3161,7 +3161,7 @@
       "id": "18149675959605404",
       "peca": "jn-colagem-visita",
       "views": 86,
-      "coletado_em": "2026-12-21T10:25:56.248+00:00",
+      "coletado_em": "2026-12-21T11:06:15.793+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -3169,7 +3169,7 @@
       "id": "122114727711528295",
       "peca": "jn-colagem-visita",
       "views": 1,
-      "coletado_em": "2026-12-21T10:25:56.248+00:00",
+      "coletado_em": "2026-12-21T11:06:15.793+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -3177,7 +3177,7 @@
       "id": "AGFbWzCWxmU",
       "peca": "atlas-leve-data-lugar",
       "views": 171,
-      "coletado_em": "2026-12-21T10:25:19.368+00:00",
+      "coletado_em": "2026-12-21T11:02:31.949+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -3185,7 +3185,7 @@
       "id": "oxvDVR2dLUA",
       "peca": "enc-narrado-segunda-jogada",
       "views": 956,
-      "coletado_em": "2026-12-21T10:25:19.368+00:00",
+      "coletado_em": "2026-12-21T11:02:31.949+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -3193,7 +3193,7 @@
       "id": "18176107240461347",
       "peca": "mda-colagem-inteira",
       "views": 60,
-      "coletado_em": "2026-12-21T10:25:56.248+00:00",
+      "coletado_em": "2026-12-21T11:06:15.793+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -3201,7 +3201,7 @@
       "id": "122114984409528295",
       "peca": "mda-colagem-inteira",
       "views": 4,
-      "coletado_em": "2026-12-21T10:25:56.248+00:00",
+      "coletado_em": "2026-12-21T11:06:15.793+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -3209,7 +3209,7 @@
       "id": "18121394506818367",
       "peca": "jn-antiia-noel-caixa",
       "views": 56,
-      "coletado_em": "2026-12-21T10:25:56.248+00:00",
+      "coletado_em": "2026-12-21T11:06:15.793+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -3217,7 +3217,7 @@
       "id": "122114924073528295",
       "peca": "jn-antiia-noel-caixa",
       "views": 2,
-      "coletado_em": "2026-12-21T10:25:56.248+00:00",
+      "coletado_em": "2026-12-21T11:06:15.793+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -3225,7 +3225,7 @@
       "id": "MbiJ7ZCvjBg",
       "peca": "mda-dez02-narrado",
       "views": 1058,
-      "coletado_em": "2026-12-21T10:25:19.368+00:00",
+      "coletado_em": "2026-12-21T11:02:31.949+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -3233,7 +3233,7 @@
       "id": "nq7vOkHSqrI",
       "peca": "nmp-leve-mare-praia",
       "views": 235,
-      "coletado_em": "2026-12-21T10:25:19.368+00:00",
+      "coletado_em": "2026-12-21T11:02:31.949+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -3241,7 +3241,7 @@
       "id": "122115179643528295",
       "peca": "astro-leve-guara",
       "views": 0,
-      "coletado_em": "2026-12-21T10:25:56.248+00:00",
+      "coletado_em": "2026-12-21T11:06:15.793+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -3249,7 +3249,7 @@
       "id": "18339057499263463",
       "peca": "astro-storytelling-buracos-negros",
       "views": 80,
-      "coletado_em": "2026-12-21T10:25:56.248+00:00",
+      "coletado_em": "2026-12-21T11:06:15.793+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -3257,7 +3257,7 @@
       "id": "18250798549315755",
       "peca": "jn-antiia-shiny-bordado",
       "views": 62,
-      "coletado_em": "2026-12-21T10:25:56.248+00:00",
+      "coletado_em": "2026-12-21T11:06:15.793+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -3265,7 +3265,7 @@
       "id": "122115118047528295",
       "peca": "jn-antiia-shiny-bordado",
       "views": 0,
-      "coletado_em": "2026-12-21T10:25:56.248+00:00",
+      "coletado_em": "2026-12-21T11:06:15.793+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -3273,7 +3273,7 @@
       "id": "oV9GOVpjo1I",
       "peca": "astro-leve-guara",
       "views": 133,
-      "coletado_em": "2026-12-21T10:25:19.368+00:00",
+      "coletado_em": "2026-12-21T11:02:31.949+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -3281,7 +3281,7 @@
       "id": "_gAN6Jc8MNY",
       "peca": "tafim-enc-espacinho",
       "views": 255,
-      "coletado_em": "2026-12-21T10:25:19.368+00:00",
+      "coletado_em": "2026-12-21T11:02:31.949+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -3289,7 +3289,7 @@
       "id": "18116468687183387",
       "peca": "tafim-nmp-sentido",
       "views": 114,
-      "coletado_em": "2026-12-21T10:25:56.248+00:00",
+      "coletado_em": "2026-12-21T11:06:15.793+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -3297,7 +3297,7 @@
       "id": "122115356379528295",
       "peca": "tafim-nmp-sentido",
       "views": 238,
-      "coletado_em": "2026-12-21T10:25:56.248+00:00",
+      "coletado_em": "2026-12-21T11:06:15.793+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -3305,7 +3305,7 @@
       "id": "18115621400195546",
       "peca": "jn-antiia-treno-visita",
       "views": 45,
-      "coletado_em": "2026-12-21T10:25:56.248+00:00",
+      "coletado_em": "2026-12-21T11:06:15.793+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -3313,7 +3313,7 @@
       "id": "122115306471528295",
       "peca": "jn-antiia-treno-visita",
       "views": 0,
-      "coletado_em": "2026-12-21T10:25:56.248+00:00",
+      "coletado_em": "2026-12-21T11:06:15.793+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -3321,7 +3321,7 @@
       "id": "ikEIjXpWCMY",
       "peca": "tafim-nmp-sentido",
       "views": 950,
-      "coletado_em": "2026-12-21T10:25:19.368+00:00",
+      "coletado_em": "2026-12-21T11:02:31.949+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -3329,7 +3329,7 @@
       "id": "PIRXjpQLQhA",
       "peca": "mda-leve13-botoes",
       "views": 1113,
-      "coletado_em": "2026-12-21T10:25:19.368+00:00",
+      "coletado_em": "2026-12-21T11:02:31.949+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -3337,7 +3337,7 @@
       "id": "122115556047528295",
       "peca": "cacada-leve14-leque",
       "views": 0,
-      "coletado_em": "2026-12-21T10:25:56.248+00:00",
+      "coletado_em": "2026-12-21T11:06:15.793+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -3345,7 +3345,7 @@
       "id": "18658183609006484",
       "peca": "cacada-storytelling-laser",
       "views": 83,
-      "coletado_em": "2026-12-21T10:25:56.248+00:00",
+      "coletado_em": "2026-12-21T11:06:15.793+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -3353,7 +3353,7 @@
       "id": "17946169188393014",
       "peca": "jn-antiia-combo3",
       "views": 51,
-      "coletado_em": "2026-12-21T10:25:56.248+00:00",
+      "coletado_em": "2026-12-21T11:06:15.793+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -3361,7 +3361,7 @@
       "id": "122115498135528295",
       "peca": "jn-antiia-combo3",
       "views": 2,
-      "coletado_em": "2026-12-21T10:25:56.248+00:00",
+      "coletado_em": "2026-12-21T11:06:15.793+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -3369,7 +3369,7 @@
       "id": "XZxswu7eIeY",
       "peca": "cacada-leve14-leque",
       "views": 142,
-      "coletado_em": "2026-12-21T10:25:19.368+00:00",
+      "coletado_em": "2026-12-21T11:02:31.949+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -3377,7 +3377,7 @@
       "id": "-ot7KWcHOiI",
       "peca": "tafim-enc-espacinho-b",
       "views": 125,
-      "coletado_em": "2026-12-21T10:25:19.368+00:00",
+      "coletado_em": "2026-12-21T11:02:31.949+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -3385,7 +3385,7 @@
       "rede": "Facebook",
       "peca": "pp-leve15-meteoro",
       "views": 1,
-      "coletado_em": "2026-12-21T10:25:56.248+00:00",
+      "coletado_em": "2026-12-21T11:06:15.793+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -3393,7 +3393,7 @@
       "rede": "Instagram",
       "peca": "enc-antiia-onde-cabe",
       "views": 61,
-      "coletado_em": "2026-12-21T10:25:56.248+00:00",
+      "coletado_em": "2026-12-21T11:06:15.793+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -3401,7 +3401,7 @@
       "rede": "Instagram",
       "peca": "jn-antiia-noel-cena",
       "views": 63,
-      "coletado_em": "2026-12-21T10:25:56.248+00:00",
+      "coletado_em": "2026-12-21T11:06:15.793+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -3409,7 +3409,7 @@
       "rede": "Facebook",
       "peca": "jn-antiia-noel-cena",
       "views": 0,
-      "coletado_em": "2026-12-21T10:25:56.248+00:00",
+      "coletado_em": "2026-12-21T11:06:15.793+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -3417,7 +3417,7 @@
       "rede": "YouTube",
       "peca": "pp-leve15-meteoro",
       "views": 148,
-      "coletado_em": "2026-12-21T10:25:19.368+00:00",
+      "coletado_em": "2026-12-21T11:02:31.949+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -3425,7 +3425,7 @@
       "rede": "YouTube",
       "peca": "mda-dez03-narrado",
       "views": 122,
-      "coletado_em": "2026-12-21T10:25:19.368+00:00",
+      "coletado_em": "2026-12-21T11:02:31.949+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -3433,7 +3433,7 @@
       "rede": "Facebook",
       "peca": "jn-colagem-so-caixa-v31",
       "views": 1292,
-      "coletado_em": "2026-12-21T10:25:56.248+00:00",
+      "coletado_em": "2026-12-21T11:06:15.793+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -3441,7 +3441,7 @@
       "rede": "Instagram",
       "peca": "jn-colagem-so-caixa-v31",
       "views": 179,
-      "coletado_em": "2026-12-21T10:25:56.248+00:00",
+      "coletado_em": "2026-12-21T11:06:15.793+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -3449,7 +3449,7 @@
       "rede": "Instagram",
       "peca": "tafim-nmp-sentido",
       "views": 90,
-      "coletado_em": "2026-12-21T10:25:56.248+00:00",
+      "coletado_em": "2026-12-21T11:06:15.793+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -3457,7 +3457,7 @@
       "rede": "Facebook",
       "peca": "tafim-nmp-sentido",
       "views": 260,
-      "coletado_em": "2026-12-21T10:25:56.248+00:00",
+      "coletado_em": "2026-12-21T11:06:15.793+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -3465,7 +3465,7 @@
       "rede": "Instagram",
       "peca": "jn-antiia-combo4",
       "views": 62,
-      "coletado_em": "2026-12-21T10:25:56.248+00:00",
+      "coletado_em": "2026-12-21T11:06:15.793+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -3473,7 +3473,7 @@
       "rede": "Facebook",
       "peca": "jn-antiia-combo4",
       "views": 0,
-      "coletado_em": "2026-12-21T10:25:56.248+00:00",
+      "coletado_em": "2026-12-21T11:06:15.793+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -3481,7 +3481,7 @@
       "rede": "YouTube",
       "peca": "cacada-narrado13dez",
       "views": 108,
-      "coletado_em": "2026-12-21T10:25:19.368+00:00",
+      "coletado_em": "2026-12-21T11:02:31.949+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -3489,7 +3489,7 @@
       "rede": "YouTube",
       "peca": "tafim-nmp-sentido",
       "views": 270,
-      "coletado_em": "2026-12-21T10:25:19.368+00:00",
+      "coletado_em": "2026-12-21T11:02:31.949+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -3497,7 +3497,7 @@
       "rede": "YouTube",
       "peca": "astro-leve16-curva",
       "views": 874,
-      "coletado_em": "2026-12-21T10:25:19.368+00:00",
+      "coletado_em": "2026-12-21T11:02:31.949+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -3505,7 +3505,7 @@
       "rede": "Instagram",
       "peca": "mda-antiia-botoes-animado",
       "views": 1834,
-      "coletado_em": "2026-12-21T10:25:56.248+00:00",
+      "coletado_em": "2026-12-21T11:06:15.793+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -3513,7 +3513,7 @@
       "rede": "Facebook",
       "peca": "atlas-leve-revelacao",
       "views": 1,
-      "coletado_em": "2026-12-21T10:25:56.248+00:00",
+      "coletado_em": "2026-12-21T11:06:15.793+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -3521,7 +3521,7 @@
       "rede": "YouTube",
       "peca": "atlas-dez-narrado-contexto",
       "views": 109,
-      "coletado_em": "2026-12-21T10:25:19.368+00:00",
+      "coletado_em": "2026-12-21T11:02:31.949+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -3529,7 +3529,7 @@
       "rede": "Facebook",
       "peca": "cacada-leve19-boto",
       "views": 0,
-      "coletado_em": "2026-12-21T10:25:56.248+00:00",
+      "coletado_em": "2026-12-21T11:06:15.793+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -3537,7 +3537,7 @@
       "rede": "Instagram",
       "peca": "jn-bordado-resultado-14dez",
       "views": 50,
-      "coletado_em": "2026-12-21T10:25:56.248+00:00",
+      "coletado_em": "2026-12-21T11:06:15.793+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -3545,7 +3545,7 @@
       "rede": "Facebook",
       "peca": "jn-bordado-resultado-14dez",
       "views": 1,
-      "coletado_em": "2026-12-21T10:25:56.248+00:00",
+      "coletado_em": "2026-12-21T11:06:15.793+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -3553,7 +3553,7 @@
       "rede": "YouTube",
       "peca": "cacada-leve19-boto",
       "views": 96,
-      "coletado_em": "2026-12-21T10:25:19.368+00:00",
+      "coletado_em": "2026-12-21T11:02:31.949+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -3561,7 +3561,7 @@
       "rede": "YouTube",
       "peca": "mda-leve18-queda",
       "views": 1011,
-      "coletado_em": "2026-12-21T10:25:19.368+00:00",
+      "coletado_em": "2026-12-21T11:02:31.949+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -3569,7 +3569,7 @@
       "rede": "Instagram",
       "peca": "mda-dez04-narrado",
       "views": 168,
-      "coletado_em": "2026-12-21T10:25:56.248+00:00",
+      "coletado_em": "2026-12-21T11:06:15.793+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -3577,7 +3577,7 @@
       "rede": "Facebook",
       "peca": "mda-dez04-narrado",
       "views": 134,
-      "coletado_em": "2026-12-21T10:25:56.248+00:00",
+      "coletado_em": "2026-12-21T11:06:15.793+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -3585,7 +3585,7 @@
       "rede": "Instagram",
       "peca": "jn-antiia-noel-caixa",
       "views": 47,
-      "coletado_em": "2026-12-21T10:25:56.248+00:00",
+      "coletado_em": "2026-12-21T11:06:15.793+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -3593,7 +3593,7 @@
       "rede": "Facebook",
       "peca": "jn-antiia-noel-caixa",
       "views": 0,
-      "coletado_em": "2026-12-21T10:25:56.248+00:00",
+      "coletado_em": "2026-12-21T11:06:15.793+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -3601,7 +3601,7 @@
       "rede": "YouTube",
       "peca": "mda-dez04-narrado",
       "views": 1015,
-      "coletado_em": "2026-12-21T10:25:19.368+00:00",
+      "coletado_em": "2026-12-21T11:02:31.949+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -3609,7 +3609,7 @@
       "rede": "YouTube",
       "peca": "nmp-leve20-boia",
       "views": 229,
-      "coletado_em": "2026-12-21T10:25:19.368+00:00",
+      "coletado_em": "2026-12-21T11:02:31.949+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -3617,7 +3617,7 @@
       "rede": "Facebook",
       "peca": "enc-leve22-linha-simples",
       "views": 1,
-      "coletado_em": "2026-12-21T10:25:56.248+00:00",
+      "coletado_em": "2026-12-21T11:06:15.793+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -3625,7 +3625,7 @@
       "rede": "Instagram",
       "peca": "jn-antiia-shiny-bordado",
       "views": 392,
-      "coletado_em": "2026-12-21T10:25:56.248+00:00",
+      "coletado_em": "2026-12-21T11:06:15.793+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -3633,7 +3633,7 @@
       "rede": "Facebook",
       "peca": "jn-antiia-shiny-bordado",
       "views": 0,
-      "coletado_em": "2026-12-21T10:25:56.248+00:00",
+      "coletado_em": "2026-12-21T11:06:15.793+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -3641,7 +3641,7 @@
       "rede": "YouTube",
       "peca": "enc-leve22-linha-simples",
       "views": 224,
-      "coletado_em": "2026-12-21T10:25:19.368+00:00",
+      "coletado_em": "2026-12-21T11:02:31.949+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -3649,7 +3649,7 @@
       "rede": "YouTube",
       "peca": "pp-leve21-outra-orbita",
       "views": 216,
-      "coletado_em": "2026-12-21T10:25:19.368+00:00",
+      "coletado_em": "2026-12-21T11:02:31.949+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -3657,7 +3657,7 @@
       "rede": "Instagram",
       "peca": "fabrica-1000-r11",
       "views": 278,
-      "coletado_em": "2026-12-21T10:25:56.248+00:00",
+      "coletado_em": "2026-12-21T11:06:15.793+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -3665,7 +3665,7 @@
       "rede": "Facebook",
       "peca": "fabrica-1000-r11",
       "views": 0,
-      "coletado_em": "2026-12-21T10:25:56.248+00:00",
+      "coletado_em": "2026-12-21T11:06:15.793+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -3673,7 +3673,7 @@
       "rede": "Instagram",
       "peca": "jn-antiia-combo3",
       "views": 40,
-      "coletado_em": "2026-12-21T10:25:56.248+00:00",
+      "coletado_em": "2026-12-21T11:06:15.793+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -3681,7 +3681,7 @@
       "rede": "Facebook",
       "peca": "jn-antiia-combo3",
       "views": 0,
-      "coletado_em": "2026-12-21T10:25:56.248+00:00",
+      "coletado_em": "2026-12-21T11:06:15.793+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -3689,7 +3689,7 @@
       "rede": "YouTube",
       "peca": "astro-leve23-astrodex",
       "views": 169,
-      "coletado_em": "2026-12-21T10:25:19.368+00:00",
+      "coletado_em": "2026-12-21T11:02:31.949+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -3697,7 +3697,7 @@
       "rede": "YouTube",
       "peca": "atlas-l2-04-colecao",
       "views": 121,
-      "coletado_em": "2026-12-21T10:25:19.368+00:00",
+      "coletado_em": "2026-12-21T11:02:31.949+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -3705,7 +3705,7 @@
       "rede": "Instagram",
       "peca": "atlas-l2-04-colecao",
       "views": 52,
-      "coletado_em": "2026-12-21T10:25:56.248+00:00",
+      "coletado_em": "2026-12-21T11:06:15.793+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -3713,7 +3713,7 @@
       "rede": "Facebook",
       "peca": "atlas-l2-04-colecao",
       "views": 176,
-      "coletado_em": "2026-12-21T10:25:56.248+00:00",
+      "coletado_em": "2026-12-21T11:06:15.793+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -3721,7 +3721,7 @@
       "rede": "Instagram",
       "peca": "jn-antiia-noel-cena",
       "views": 79,
-      "coletado_em": "2026-12-21T10:25:56.248+00:00",
+      "coletado_em": "2026-12-21T11:06:15.793+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -3729,7 +3729,7 @@
       "rede": "Facebook",
       "peca": "jn-antiia-noel-cena",
       "views": 1,
-      "coletado_em": "2026-12-21T10:25:56.248+00:00",
+      "coletado_em": "2026-12-21T11:06:15.793+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -3737,7 +3737,7 @@
       "rede": "Instagram",
       "peca": "astro-antiia-rabisco-animado",
       "views": 2268,
-      "coletado_em": "2026-12-21T10:25:56.248+00:00",
+      "coletado_em": "2026-12-21T11:06:15.793+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -3745,7 +3745,7 @@
       "rede": "Facebook",
       "peca": "astro-antiia-rabisco-animado",
       "views": 2,
-      "coletado_em": "2026-12-21T10:25:56.248+00:00",
+      "coletado_em": "2026-12-21T11:06:15.793+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -3753,7 +3753,7 @@
       "rede": "Instagram",
       "peca": "jn-colagem-treno-animado",
       "views": 146,
-      "coletado_em": "2026-12-21T10:25:56.248+00:00",
+      "coletado_em": "2026-12-21T11:06:15.793+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -3761,7 +3761,7 @@
       "rede": "Facebook",
       "peca": "jn-colagem-treno-animado",
       "views": 4,
-      "coletado_em": "2026-12-21T10:25:56.248+00:00",
+      "coletado_em": "2026-12-21T11:06:15.793+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -3769,7 +3769,7 @@
       "rede": "Facebook",
       "peca": "astro-leve23-astrodex",
       "views": 0,
-      "coletado_em": "2026-12-21T10:25:56.248+00:00",
+      "coletado_em": "2026-12-21T11:06:15.793+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -3777,15 +3777,15 @@
       "rede": "Instagram",
       "peca": "astro-leve23-astrodex",
       "views": 29,
-      "coletado_em": "2026-12-21T10:25:56.248+00:00",
+      "coletado_em": "2026-12-21T11:06:15.793+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
       "id": "18191415184426889",
       "rede": "Instagram",
       "peca": "jn-noel20-r2-festa-animado",
-      "views": 204,
-      "coletado_em": "2026-12-21T10:25:56.248+00:00",
+      "views": 218,
+      "coletado_em": "2026-12-21T11:06:15.793+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     },
     {
@@ -3793,7 +3793,7 @@
       "rede": "Facebook",
       "peca": "jn-noel20-r2-festa-animado",
       "views": 1,
-      "coletado_em": "2026-12-21T10:25:56.248+00:00",
+      "coletado_em": "2026-12-21T11:06:15.793+00:00",
       "fonte": "Chrome dedicado21/12/2026; contador acumulado por ID da tabela publicada UI/DOM, sem playback/API oculta. Não pessoas únicas ou views exclusivas do dia."
     }
   ],
@@ -3829,10 +3829,11 @@
     "18/12: Meta200linhas até fim visível; IDs antigos não reencontrados preservam views e datas anteriores. Perfil/capa excluídos. YouTube114Shorts em4páginas, apenas públicos; seis novosIDs e três novas peças com recibos de origem. Noel17 agrupado à peça COMBO x3 já existente. TikTok e UnityND/login, sem renovar a data antiga. Play1507eventos(+54), disponibilidade por app até15/16dez; ausências não são zero. CustosAds só privados; Unity público mantém cache de faixas anterior.",
     "19/12: Meta200linhas até fim visível,2perfil/capa excluídos; IDs antigos ausentes preservam datas/contadores. YouTube114Shorts4páginas, apenas públicos/publicados; revisões para baixo preservadas. Noel18 e Atlas18 ligados às peças editoriais existentes por legenda/ID/formato e recibos prévios. TikTokND/login. Play1595eventos(+88), JuntaNoel161(+79); dados até15/17dez conforme app, não preencher dias ausentes. Orgânico com origemBusca/retidasND, sem tendência ainda; DAU até16/12. Unity novo retrato privado convertido só em faixas públicas. CustosAds só privados.",
     "20/12: Meta200linhas até fim visível,2perfil/capa excluídos; ausentes preservam datas/contadores. YouTube114Shorts4páginas, só públicos/publicados. Astrofauna rabisco animado e Noel trenó animado19/12 ligados por legenda/data/ID e recibos, separados dos estáticos. TikTokND/login. Play1644eventos(+49), JuntaNoel208(+47); cada app tem atraso próprio. OrgânicoBusca/retidasND, DAU até17/12; sem tendência válida. Unity retrato UI privado convertido em faixas; Ads só privado.",
-    "21/12: Meta200linhas até fim visível,2perfil/capa excluídos; ausentes preservam datas/contadores. YouTube114Shorts4páginas, só públicos/publicados. Astrodex LEVE23 e Noel20R2 publicados20/12 ligados por legenda/data/ID e recibos; piloto R5 não publicado. TikTokND/login. Play1682eventos(+38), JuntaNoel245(+37); cada app tem atraso próprio. OrgânicoBusca/retidasND, DAU até18/12; sem tendência válida. Unity retrato UI privado convertido em faixas; Ads só privado."
+    "21/12: Meta200linhas até fim visível,2perfil/capa excluídos; ausentes preservam datas/contadores. YouTube114Shorts4páginas, só públicos/publicados. Astrodex LEVE23 e Noel20R2 publicados20/12 ligados por legenda/data/ID e recibos; piloto R5 não publicado. TikTokND/login. Play1682eventos(+38), JuntaNoel245(+37); cada app tem atraso próprio. OrgânicoBusca/retidasND, DAU até18/12; sem tendência válida. Unity retrato UI privado convertido em faixas; Ads só privado.",
+    "21/12 08h: nova leitura deste disparo.  Meta200linhas até fim visível,2perfil/capa excluídos; ausentes preservam datas/contadores. YouTube114Shorts4páginas, só públicos/publicados. Astrodex LEVE23 e Noel20R2 publicados20/12 ligados por legenda/data/ID e recibos; piloto R5 não publicado. TikTokND/login. Play1682eventos e JuntaNoel245, sem mudança desde a leitura07h28; cada app tem atraso próprio. OrgânicoBusca/retidasND, DAU até18/12; sem tendência válida. Unity retrato UI privado convertido em faixas; Ads só privado."
   ],
   "ultima_tentativa": {
-    "em": "2026-12-21T07:28:18-03:00",
+    "em": "2026-12-21T08:08:10-03:00",
     "status": "PARCIAL",
     "motivo": "Play8apps/Meta200linhas/YouTube114Shorts/Unity/Ads somente leitura. TikTokND/login; busca e instalações retidas ND. Contadores não reencontrados preservam data anterior."
   }
