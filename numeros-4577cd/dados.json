@@ -1224,11 +1224,20 @@
             "jogo": "Junta Noel",
             "formato": "rewarded",
             "pedidos": null,
-            "impressoes": null,
+            "impressoes": 1,
             "videos_completos": null,
-            "receita_usd_faixa": null,
-            "receita_brl_faixa": null,
-            "ecpm_usd_faixa": null
+            "receita_usd_faixa": {
+              "minimo": 0.0,
+              "maximo": 1.0
+            },
+            "receita_brl_faixa": {
+              "minimo": 0.0,
+              "maximo": 5.61
+            },
+            "ecpm_usd_faixa": {
+              "minimo": 0.0,
+              "maximo": 1.0
+            }
           },
           {
             "jogo": "Junta Noel",
