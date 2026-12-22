@@ -35,6 +35,18 @@ function sample() {
     historico_redes: [{ coletado_em: '2026-12-01T08:00:00-03:00', redes: networks }, { coletado_em: '2026-12-03T10:00:00-03:00', redes: networks }] };
 }
 
+test('retention keeps missing rates ND and displays metric dates, preliminary state and coverage', async () => {
+  const data = sample();
+  data.retencao_receita = {coletado_em: '2026-12-22T09:00:00-03:00', fonte: 'Play', nota: 'D2 não substitui D1.', jogos: [
+    {jogo: 'Exemplo', d1_percentual: null, d7: {valor: 0, data: '2026-12-18', provisorio: true},
+     d30_percentual: null, dau: {valor: 6, data: '2026-12-19', provisorio: true},
+     desinstalacoes: {eventos_observados: null, dias_com_linha: 0, dias_janela: 34}, receita_por_jogador: null},
+  ]};
+  const p = await page(data);
+  assert.deepEqual(p.text('retencao-jogos'), [['Exemplo', 'ND', '0,00% · 18/12/2026 · preliminar', 'ND', '6 · 19/12/2026 · preliminar', 'ND (0/34)', 'ND']]);
+  assert.match(p.get('retencao-nota').textContent, /D2 não substitui D1/);
+});
+
 test('network table renders known zero, unknown, unique post count and decimal metrics', async () => {
   const p = await page(sample());
   assert.equal(p.get('downloads').textContent, '101');

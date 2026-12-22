@@ -45,7 +45,7 @@
 <div id="unity-dados" hidden>
 <p class="table-note" id="unity-receita-nota"></p>
 <p class="table-note" id="unity-cambio"></p>
-<p class="table-note" id="unity-limites">Contadores do painel, sem separação entre teste e produção neste retrato. Pedidos estão disponíveis por jogo, mas não atribuídos a formato. Vídeos completos indisponíveis: —; banner: N/A. Zero observado é diferente de campo indisponível. eCPM é por mil impressões; não é média simples entre jogos. Datas Unity em UTC não são dias BRT. Zeros de dias sem linha e formatos do dia foram reconciliados com os totais do período; não são novas leituras individuais.</p>
+<p class="table-note" id="unity-limites">Contadores dos oito apps publicados, sem separação entre teste e produção neste retrato; projetos pré-lançamento ficam fora deste subtotal. Pedidos estão disponíveis por jogo, mas não atribuídos a formato. Vídeos completos indisponíveis: —; banner: N/A. Zero observado é diferente de campo indisponível. eCPM é por mil impressões; não é média simples entre jogos. Datas Unity em UTC não são dias BRT. Ausências ficam indisponíveis; zero derivado exige reconciliação documentada no período.</p>
 <h3 id="unity-dia-titulo"></h3>
 <div class="table-wrap history unity-table" tabindex="0" role="region" aria-labelledby="unity-dia-titulo" aria-describedby="unity-limites">
 <table><caption class="sr-only">Unity Ads: totais por jogo e formato, período dia</caption>
@@ -69,6 +69,14 @@
 <details><summary>Instalações novas por origem e dia</summary><div class="table-wrap history" tabindex="0" role="region" aria-label="Histórico diário de aquisições">
 <table><caption>Dados observados na Play, inclusive dias ND aguardando atualização</caption><thead><tr><th scope="col">Data / jogo</th><th scope="col">Busca</th><th scope="col">Explorar</th><th scope="col">Pagas e diretas</th><th scope="col">Não atribuído</th><th scope="col">Novos · total</th><th scope="col">DAU</th><th scope="col">Retidas</th></tr></thead><tbody id="organico-dias"></tbody></table></div></details>
 <p id="organico-nota" class="table-note"></p>
+</section>
+<section aria-labelledby="retencao-title">
+<p class="eyebrow">07 / Uso e retorno</p><h2 id="retencao-title">Retenção e receita por jogador</h2>
+<p id="retencao-coleta" class="table-note">Aguardando leitura de métricas por jogo.</p>
+<div class="table-wrap history" tabindex="0" role="region" aria-label="Retenção e uso por jogo" aria-describedby="retencao-nota">
+<table><caption>Última linha disponível por métrica; desinstalações no período informado na nota, cobertura de dias entre parênteses</caption>
+<thead><tr><th scope="col">Jogo</th><th scope="col">D1</th><th scope="col">D7 · data</th><th scope="col">D30</th><th scope="col">DAU · data</th><th scope="col">Desinstalações</th><th scope="col">Receita/jogador</th></tr></thead><tbody id="retencao-jogos"></tbody></table>
+</div><p id="retencao-nota" class="table-note"></p>
 </section>
 </main>
 <footer id="coleta">Carregando dados…</footer>

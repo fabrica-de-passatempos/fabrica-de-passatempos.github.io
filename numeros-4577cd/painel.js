@@ -113,6 +113,18 @@ function organicTables(data) {
   tableRows('organico-dias', data.dias.map(r => [`${r.data.split('-').reverse().join('/')} · ${r.jogo}`, ...['busca','explorar','pagas_diretas','nao_atribuido','novos_total','ativos_dau','instalacoes_retidas'].map(f => r[f] === null ? 'ND' : format.format(r[f]))]));
   document.getElementById('organico-nota').textContent = data.escopo + ' ' + data.nota;
 }
+function retentionTables(data) {
+  if (!data) return;
+  const dated = (m, percent = false) => m.valor === null ? 'ND' :
+    `${percent ? fixed(m.valor) + '%' : number(m.valor)} · ${m.data.split('-').reverse().join('/')}${m.provisorio ? ' · preliminar' : ''}`;
+  tableRows('retencao-jogos', data.jogos.map(r => [r.jogo,
+    r.d1_percentual === null ? 'ND' : fixed(r.d1_percentual) + '%', dated(r.d7, true),
+    r.d30_percentual === null ? 'ND' : fixed(r.d30_percentual) + '%', dated(r.dau),
+    `${r.desinstalacoes.eventos_observados === null ? 'ND' : number(r.desinstalacoes.eventos_observados)} (${r.desinstalacoes.dias_com_linha}/${r.desinstalacoes.dias_janela})`,
+    'ND']));
+  document.getElementById('retencao-nota').textContent = data.nota;
+  document.getElementById('retencao-coleta').textContent = 'Leitura: ' + collectionDate(data.coletado_em) + ' · ' + data.fonte;
+}
 async function load() {
   try {
     const response = await fetch('dados.json', {cache: 'no-store'});
@@ -125,6 +137,7 @@ async function load() {
     networkTables(data);
     unityTables(data.unity_ads);
     organicTables(data.organico_pos_campanha);
+    retentionTables(data.retencao_receita);
     const date = new Date(data.coletado_em);
     document.getElementById('coleta').textContent = 'Coleta: ' + date.toLocaleDateString('pt-BR', {timeZone: 'America/Sao_Paulo'});
   } catch (error) {
