@@ -50,6 +50,10 @@ body{background:var(--bg)}
 @media(prefers-reduced-motion:reduce){.card{transition:none}.trilho{scroll-behavior:auto}}
 </style></head><body><a class="pular" href="#jogos">Pular para os jogos</a><div class="w bio"><nav aria-label="Principal"><a class="marca" href="../" aria-label="Fábrica de Passatempos, página inicial"><img src="../img/logo.webp" width="640" height="320" alt="Fábrica de Passatempos"></a><a href="../">Conheça a Fábrica</a></nav>
 <div class="fundo" aria-hidden="true"></div><header class="topo"><p class="rot">Já dá para jogar</p><h1>Escolha seu passatempo</h1></header>
+<aside aria-label="Lançamento do Explode Natal">
+<p><strong>Explode Natal já no Google Play.</strong> Ligue figuras iguais vizinhas e acompanhe as explosões e quedas.</p>
+<p><a class="btn cta" data-jogo="explode-natal" href="https://play.google.com/store/apps/details?id=com.fabricadepassatempos.explodenatal&amp;utm_source=site&amp;utm_medium=web&amp;utm_campaign=explodenatal-lancamento&amp;utm_content=explode-natal"><img src="../img/lojas/googleplay.svg" width="24" height="24" alt="">Baixar Explode Natal no Google Play</a></p>
+</aside>
 <main id="jogos" aria-label="Jogos disponíveis" aria-roledescription="carrossel"><div class="trilho">
 <article class="j card" id="junta-noel" aria-roledescription="slide" aria-label="1 de 8: Junta Noel">
   <header><img class="ic" src="../img/jogos/jn-icone.webp" width="192" height="192" alt=""><div><h3>Junta Noel</h3><p class="gen">Natal · Juntar iguais</p></div></header>
@@ -110,7 +114,7 @@ body{background:var(--bg)}
 // Carrossel nativo (scroll-snap) e infinito: cópias dos cards antes e depois; ao parar numa cópia, salta sem animação para o card real.
 // Abre num jogo sorteado (ou no do #hash). Repassa a origem (utm_source) para o link da Play.
 (()=>{const t=document.querySelector('.trilho'),reais=[...t.children],q=new URLSearchParams(location.search),src=q.get('utm_source');
-if(src)reais.forEach(c=>{const a=c.querySelector('a.cta'),u=new URL(a.href);u.searchParams.set('utm_source',src.slice(0,40));u.searchParams.set('utm_medium',q.get('utm_medium')||'social');a.href=u});
+if(src)document.querySelectorAll('a[data-jogo]').forEach(a=>{const u=new URL(a.href);u.searchParams.set('utm_source',src.slice(0,40));u.searchParams.set('utm_medium',q.get('utm_medium')||'social');a.href=u});
 reais.forEach(c=>c.dataset.j=c.id);
 const clone=c=>{const k=c.cloneNode(true);k.removeAttribute('id');k.classList.add('clone');k.setAttribute('aria-hidden','true');k.inert=true;return k};
 t.prepend(...reais.map(clone));t.append(...reais.map(clone));
