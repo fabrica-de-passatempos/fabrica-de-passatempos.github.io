@@ -79,3 +79,13 @@ Execução diária sem novo retrato preserva cache e **data Unity anterior**; a 
 `fontes/organico-pos-campanha.json` guarda contadores agregados diários Play para Encaixa/MdA. `organico.py` valida dias/jogos/contadores e calcula médias com cobertura, orgânico somente com busca e explorar conhecidos, tendências só com baseline completo e 3 dias pós completos até D−2. Baseline fixa disponível 18/11–03/12, durante 04–15/12, pós desde 16/12. Cada próxima coleta deve reler os dias recentes e atualizar por jogo+data, preservando recibos privados; não há coleta automática no site.
 
 Não atribuído e pagas/diretas não são orgânico nem prova de campanha isolada. Dias ausentes/traços = ND, não zero; médias parciais não substituem a janela completa. DAU não é retenção de coorte. Instalações retidas exigem definição/janela confirmadas: campo ND nesta implantação; retenção D7 não foi usada como substituto. Não comparar esse acompanhamento de novos usuários com o ranking de eventos de instalação, que inclui reinstalações.
+
+## Retenção e receita por jogador (22/12/2026)
+
+`fontes/retencao-receita.json` amplia a coleta diária para todos os oito apps publicados: taxa de retenção de usuários D7, DAU e eventos de desinstalação na Play, com data real, estado preliminar e cobertura. Ler todas as linhas disponíveis, sem preencher dias ausentes. Preservar o rótulo e a data da tabela; não inventar a data da coorte nem confundir usuários com dispositivos. Atualizar o período da nota junto aos registros.
+
+O seletor lido oferece D2/D3/D7/D14/D28. D1 e D30 ficam ND, sem substituir por D2/D28; reavaliar somente com fonte comprovada. Uma taxa zero observada difere de uma tabela sem linhas. Desinstalações incluem eventos, não pessoas únicas; a soma das linhas observadas não é uma série diária completa. Cada métrica tem seu último dia disponível, que pode diferir dos demais jogos.
+
+Receita, eCPM e impressões por jogo/formato seguem na seção Unity. Receita por jogador permanece ND enquanto não houver numerador/denominador no mesmo período, fuso, ambiente e população. Não dividir receita acumulada por DAU de um dia, nem chamar essa razão de LTV de coorte. Valores financeiros exatos e IDs de projetos/contas ficam só na ponte privada; o painel continua usando faixas amplas.
+
+O gerador valida as datas, taxas, contadores e unicidade do jogo antes de publicar. Rodar testes Python+Node da rotina; auto-merge continua restrito a `numeros-4577cd/`. Esta ampliação não autoriza ligar Firebase/GA4, conectar Developer Data/Google Ads ou mudar políticas/consentimento.

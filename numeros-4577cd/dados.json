@@ -2835,5 +2835,221 @@
         "periodo": "antes"
       }
     ]
+  },
+  "retencao_receita": {
+    "schema": 1,
+    "coletado_em": "2026-12-22T09:09:47-03:00",
+    "fonte": "Play Console · Estatísticas · Todos os países; leitura de todas as linhas até500; recibos detalhados privados",
+    "nota": "D7 é a taxa de usuários que abriram o app no sétimo dia após o primeiro acesso, conforme rótuloPlay; data da linha preservada, sem redefinir coorte. D1 e D30 ND: seletor oferece2/3/7/14/28, sem substituirD2/D28. DAU e D7 usam a última linha disponível de cada jogo; info indica dado preliminar, datas podem diferir. Desinstalações: soma apenas das linhas exibidas18/11–21/12, com cobertura; ausências não viram zero. Não são usuários únicos nem retenção. Receita/eCPM/impressões Unity por jogo/formato estão acima, em faixas financeiras. Receita por jogador ND: faltam denominador, fuso/período e distinção teste/produção reconciliados; não dividir receita acumulada por DAU de um dia nem chamar isso LTV.",
+    "jogos": [
+      {
+        "jogo": "Junta Noel",
+        "d1_percentual": null,
+        "d7": {
+          "valor": null,
+          "data": null,
+          "provisorio": false,
+          "coletado_em": "2026-12-22T12:04:35.300Z"
+        },
+        "d30_percentual": null,
+        "dau": {
+          "valor": 23,
+          "data": "2026-12-19",
+          "provisorio": true,
+          "coletado_em": "2026-12-22T12:05:40.255Z"
+        },
+        "desinstalacoes": {
+          "eventos_observados": 149,
+          "dias_com_linha": 7,
+          "dias_janela": 34,
+          "inicio": "2026-11-18",
+          "fim": "2026-12-21",
+          "coletado_em": "2026-12-22T12:06:58.707Z"
+        },
+        "receita_por_jogador": null
+      },
+      {
+        "jogo": "Encaixa!",
+        "d1_percentual": null,
+        "d7": {
+          "valor": 4.17,
+          "data": "2026-12-18",
+          "provisorio": true,
+          "coletado_em": "2026-12-22T12:04:06.291Z"
+        },
+        "d30_percentual": null,
+        "dau": {
+          "valor": 6,
+          "data": "2026-12-19",
+          "provisorio": true,
+          "coletado_em": "2026-12-22T11:06:34.996Z"
+        },
+        "desinstalacoes": {
+          "eventos_observados": 191,
+          "dias_com_linha": 19,
+          "dias_janela": 34,
+          "inicio": "2026-11-18",
+          "fim": "2026-12-21",
+          "coletado_em": "2026-12-22T12:07:03.176Z"
+        },
+        "receita_por_jogador": null
+      },
+      {
+        "jogo": "Mar de Argolas",
+        "d1_percentual": null,
+        "d7": {
+          "valor": 2.67,
+          "data": "2026-12-19",
+          "provisorio": true,
+          "coletado_em": "2026-12-22T12:04:40.303Z"
+        },
+        "d30_percentual": null,
+        "dau": {
+          "valor": 31,
+          "data": "2026-12-19",
+          "provisorio": true,
+          "coletado_em": "2026-12-22T11:06:35.208Z"
+        },
+        "desinstalacoes": {
+          "eventos_observados": 401,
+          "dias_com_linha": 16,
+          "dias_janela": 34,
+          "inicio": "2026-11-18",
+          "fim": "2026-12-21",
+          "coletado_em": "2026-12-22T12:07:06.096Z"
+        },
+        "receita_por_jogador": null
+      },
+      {
+        "jogo": "Astrofauna",
+        "d1_percentual": null,
+        "d7": {
+          "valor": 10.0,
+          "data": "2026-11-20",
+          "provisorio": false,
+          "coletado_em": "2026-12-22T12:04:44.899Z"
+        },
+        "d30_percentual": null,
+        "dau": {
+          "valor": 1,
+          "data": "2026-12-11",
+          "provisorio": false,
+          "coletado_em": "2026-12-22T12:05:44.247Z"
+        },
+        "desinstalacoes": {
+          "eventos_observados": 3,
+          "dias_com_linha": 3,
+          "dias_janela": 34,
+          "inicio": "2026-11-18",
+          "fim": "2026-12-21",
+          "coletado_em": "2026-12-22T12:07:08.577Z"
+        },
+        "receita_por_jogador": null
+      },
+      {
+        "jogo": "Atlas do Tempo",
+        "d1_percentual": null,
+        "d7": {
+          "valor": null,
+          "data": null,
+          "provisorio": false,
+          "coletado_em": "2026-12-22T12:04:52.641Z"
+        },
+        "d30_percentual": null,
+        "dau": {
+          "valor": 2,
+          "data": "2026-12-07",
+          "provisorio": false,
+          "coletado_em": "2026-12-22T12:05:48.384Z"
+        },
+        "desinstalacoes": {
+          "eventos_observados": null,
+          "dias_com_linha": 0,
+          "dias_janela": 34,
+          "inicio": "2026-11-18",
+          "fim": "2026-12-21",
+          "coletado_em": "2026-12-22T12:07:15.962Z"
+        },
+        "receita_por_jogador": null
+      },
+      {
+        "jogo": "Na Mesma Pilha",
+        "d1_percentual": null,
+        "d7": {
+          "valor": null,
+          "data": null,
+          "provisorio": false,
+          "coletado_em": "2026-12-22T12:05:01.157Z"
+        },
+        "d30_percentual": null,
+        "dau": {
+          "valor": 1,
+          "data": "2026-12-18",
+          "provisorio": true,
+          "coletado_em": "2026-12-22T12:05:52.102Z"
+        },
+        "desinstalacoes": {
+          "eventos_observados": 1,
+          "dias_com_linha": 1,
+          "dias_janela": 34,
+          "inicio": "2026-11-18",
+          "fim": "2026-12-21",
+          "coletado_em": "2026-12-22T12:07:19.807Z"
+        },
+        "receita_por_jogador": null
+      },
+      {
+        "jogo": "Pula-Pulso",
+        "d1_percentual": null,
+        "d7": {
+          "valor": null,
+          "data": null,
+          "provisorio": false,
+          "coletado_em": "2026-12-22T12:05:08.916Z"
+        },
+        "d30_percentual": null,
+        "dau": {
+          "valor": 1,
+          "data": "2026-11-29",
+          "provisorio": false,
+          "coletado_em": "2026-12-22T12:05:56.172Z"
+        },
+        "desinstalacoes": {
+          "eventos_observados": null,
+          "dias_com_linha": 0,
+          "dias_janela": 34,
+          "inicio": "2026-11-18",
+          "fim": "2026-12-21",
+          "coletado_em": "2026-12-22T12:07:26.745Z"
+        },
+        "receita_por_jogador": null
+      },
+      {
+        "jogo": "Caçada Estelar",
+        "d1_percentual": null,
+        "d7": {
+          "valor": 16.67,
+          "data": "2026-11-20",
+          "provisorio": false,
+          "coletado_em": "2026-12-22T12:05:13.383Z"
+        },
+        "d30_percentual": null,
+        "dau": {
+          "valor": 3,
+          "data": "2026-12-08",
+          "provisorio": false,
+          "coletado_em": "2026-12-22T12:06:00.236Z"
+        },
+        "desinstalacoes": {
+          "eventos_observados": 1,
+          "dias_com_linha": 1,
+          "dias_janela": 34,
+          "inicio": "2026-11-18",
+          "fim": "2026-12-21",
+          "coletado_em": "2026-12-22T12:06:55.806Z"
+        },
+        "receita_por_jogador": null
+      }
+    ]
   }
 }

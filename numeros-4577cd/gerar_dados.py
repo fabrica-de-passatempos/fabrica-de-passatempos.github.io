@@ -169,6 +169,12 @@ def main():
     if organic_path.exists():
         from organico import report as organic_report
         data['organico_pos_campanha'] = organic_report(json.loads(organic_path.read_text(encoding='utf-8')))
+    retention_path = ROOT/'fontes/retencao-receita.json'
+    data['retencao_receita'] = None
+    if retention_path.exists():
+        from retencao import report as retention_report
+        data['retencao_receita'] = retention_report(json.loads(retention_path.read_text(encoding='utf-8')),
+                                                   [g['nome'] for g in args_source['jogos'] if g['publicado'] is True])
     privacy(data)
     write_json(args.historico, dict(schema=1, coletas=data['historico_redes']))
     if args.unity_privado:
