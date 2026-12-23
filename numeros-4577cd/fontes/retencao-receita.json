@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "coletado_em": "2026-12-22T09:09:47-03:00",
+  "coletado_em": "2026-12-23T07:59:12-03:00",
   "fonte": "Play Console · Estatísticas · Todos os países; leitura de todas as linhas até500; recibos detalhados privados",
-  "nota": "D7 é a taxa de usuários que abriram o app no sétimo dia após o primeiro acesso, conforme rótuloPlay; data da linha preservada, sem redefinir coorte. D1 e D30 ND: seletor oferece2/3/7/14/28, sem substituirD2/D28. DAU e D7 usam a última linha disponível de cada jogo; info indica dado preliminar, datas podem diferir. Desinstalações: soma apenas das linhas exibidas18/11–21/12, com cobertura; ausências não viram zero. Não são usuários únicos nem retenção. Receita/eCPM/impressões Unity por jogo/formato estão acima, em faixas financeiras. Receita por jogador ND: faltam denominador, fuso/período e distinção teste/produção reconciliados; não dividir receita acumulada por DAU de um dia nem chamar isso LTV.",
+  "nota": "D7 é a taxa de usuários que abriram o app no sétimo dia após o primeiro acesso, conforme rótuloPlay; data da linha preservada, sem redefinir coorte. D1 e D30 ND: seletor oferece2/3/7/14/28, sem substituirD2/D28. DAU e D7 usam a última linha disponível de cada jogo; info indica dado preliminar, datas podem diferir. Desinstalações: soma apenas das linhas exibidas18/11–21/12, com cobertura; ausências não viram zero. Não são usuários únicos nem retenção. Receita/eCPM/impressões Unity por jogo/formato estão acima, em faixas financeiras. Receita por jogador ND: faltam denominador, fuso/período e distinção teste/produção reconciliados; não dividir receita acumulada por DAU de um dia nem chamar isso LTV. Atualização23/12: Explode agora publicado, linha adicionada integralmenteND; retenção/DAU/desinstalações Explode não coletados neste disparo. Oito métricas de retenção/desinstalação anteriores preservam datas22/12. DAU Encaixa/MdA reobservados20/12 são9/23 provisórios.",
   "jogos": [
     {
       "jogo": "Junta Noel",
@@ -41,10 +41,10 @@
       },
       "d30_percentual": null,
       "dau": {
-        "valor": 6,
-        "data": "2026-12-19",
+        "valor": 9,
+        "data": "2026-12-20",
         "provisorio": true,
-        "coletado_em": "2026-12-22T11:06:34.996Z"
+        "coletado_em": "2026-12-23T07:59:12-03:00"
       },
       "desinstalacoes": {
         "eventos_observados": 191,
@@ -67,10 +67,10 @@
       },
       "d30_percentual": null,
       "dau": {
-        "valor": 31,
-        "data": "2026-12-19",
+        "valor": 23,
+        "data": "2026-12-20",
         "provisorio": true,
-        "coletado_em": "2026-12-22T11:06:35.208Z"
+        "coletado_em": "2026-12-23T07:59:12-03:00"
       },
       "desinstalacoes": {
         "eventos_observados": 401,
@@ -209,6 +209,32 @@
         "inicio": "2026-11-18",
         "fim": "2026-12-21",
         "coletado_em": "2026-12-22T12:06:55.806Z"
+      },
+      "receita_por_jogador": null
+    },
+    {
+      "jogo": "Explode Natal",
+      "d1_percentual": null,
+      "d7": {
+        "valor": null,
+        "data": null,
+        "provisorio": false,
+        "coletado_em": "2026-12-23T07:59:12-03:00"
+      },
+      "d30_percentual": null,
+      "dau": {
+        "valor": null,
+        "data": null,
+        "provisorio": false,
+        "coletado_em": "2026-12-23T07:59:12-03:00"
+      },
+      "desinstalacoes": {
+        "eventos_observados": null,
+        "dias_com_linha": 0,
+        "dias_janela": 35,
+        "inicio": "2026-11-18",
+        "fim": "2026-12-22",
+        "coletado_em": "2026-12-23T07:59:12-03:00"
       },
       "receita_por_jogador": null
     }

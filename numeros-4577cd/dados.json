@@ -1,20 +1,20 @@
 {
   "schema": 3,
-  "coletado_em": "2026-12-22T08:16:41-03:00",
-  "downloads_totais": 1772,
-  "visualizacoes_totais": 92690,
+  "coletado_em": "2026-12-23T07:58:27-03:00",
+  "downloads_totais": null,
+  "visualizacoes_totais": 93567,
   "jogos": [
     {
       "nome": "Mar de Argolas",
-      "downloads": 1008
+      "downloads": 1010
+    },
+    {
+      "nome": "Junta Noel",
+      "downloads": 437
     },
     {
       "nome": "Encaixa!",
       "downloads": 377
-    },
-    {
-      "nome": "Junta Noel",
-      "downloads": 333
     },
     {
       "nome": "Astrofauna",
@@ -60,7 +60,7 @@
       "id": "tafim-enc-gelo",
       "titulo": "E quando o gelo começa a subir?",
       "jogo": "Encaixa!",
-      "views": 3465
+      "views": 3466
     },
     {
       "id": "falta-uma",
@@ -84,7 +84,7 @@
       "id": "tafim-mda-botoes",
       "titulo": "Dois botões. Você lembra do resto?",
       "jogo": "Mar de Argolas",
-      "views": 2064
+      "views": 2066
     },
     {
       "id": "enc-avalanche-narrado",
@@ -102,37 +102,37 @@
   "redes": [
     {
       "rede": "YouTube",
-      "views": 51210,
+      "views": 51297,
       "posts": 106,
-      "percentual": 55.25,
-      "media": 483.11
+      "percentual": 54.82,
+      "media": 483.93
     },
     {
       "rede": "Instagram",
-      "views": 23158,
-      "posts": 112,
-      "percentual": 24.98,
-      "media": 206.77
+      "views": 23722,
+      "posts": 114,
+      "percentual": 25.35,
+      "media": 208.09
     },
     {
       "rede": "Facebook",
-      "views": 15024,
-      "posts": 111,
-      "percentual": 16.21,
-      "media": 135.35
+      "views": 15250,
+      "posts": 113,
+      "percentual": 16.3,
+      "media": 134.96
     },
     {
       "rede": "TikTok",
       "views": 2633,
       "posts": 38,
-      "percentual": 2.84,
+      "percentual": 2.81,
       "media": 69.29
     },
     {
       "rede": "Meta (IG+FB)",
       "views": 665,
       "posts": 1,
-      "percentual": 0.72,
+      "percentual": 0.71,
       "media": 665.0
     }
   ],
@@ -1066,19 +1066,49 @@
           "posts": 1
         }
       ]
+    },
+    {
+      "coletado_em": "2026-12-23T07:58:27-03:00",
+      "redes": [
+        {
+          "rede": "YouTube",
+          "views": 51297,
+          "posts": 106
+        },
+        {
+          "rede": "Instagram",
+          "views": 23722,
+          "posts": 114
+        },
+        {
+          "rede": "Facebook",
+          "views": 15250,
+          "posts": 113
+        },
+        {
+          "rede": "TikTok",
+          "views": 2633,
+          "posts": 38
+        },
+        {
+          "rede": "Meta (IG+FB)",
+          "views": 665,
+          "posts": 1
+        }
+      ]
     }
   ],
   "unity_ads": {
     "schema": 1,
-    "coletado_em": "2026-12-22",
-    "atualizado_em": "2026-12-22T05:00:00+00:00",
+    "coletado_em": "2026-12-23",
+    "atualizado_em": "2026-12-23T10:00:00+00:00",
     "receita_metodo": "estimada_ecpm_arredondado",
     "cambio": null,
     "periodos": [
       {
         "tipo": "dia",
-        "inicio": "2026-12-22",
-        "fim": "2026-12-22",
+        "inicio": "2026-12-23",
+        "fim": "2026-12-23",
         "fuso": "UTC",
         "parcial": true,
         "linhas": [
@@ -1204,6 +1234,36 @@
           },
           {
             "jogo": "Encaixa!",
+            "formato": "banner",
+            "pedidos": null,
+            "impressoes": null,
+            "videos_completos": "na",
+            "receita_usd_faixa": null,
+            "receita_brl_faixa": null,
+            "ecpm_usd_faixa": null
+          },
+          {
+            "jogo": "Explode Natal",
+            "formato": "total",
+            "pedidos": null,
+            "impressoes": null,
+            "videos_completos": null,
+            "receita_usd_faixa": null,
+            "receita_brl_faixa": null,
+            "ecpm_usd_faixa": null
+          },
+          {
+            "jogo": "Explode Natal",
+            "formato": "rewarded",
+            "pedidos": null,
+            "impressoes": null,
+            "videos_completos": null,
+            "receita_usd_faixa": null,
+            "receita_brl_faixa": null,
+            "ecpm_usd_faixa": null
+          },
+          {
+            "jogo": "Explode Natal",
             "formato": "banner",
             "pedidos": null,
             "impressoes": null,
@@ -1339,13 +1399,13 @@
         "inicio": "2026-11-20",
         "fim": "2026-12-22",
         "fuso": "UTC",
-        "parcial": true,
+        "parcial": false,
         "linhas": [
           {
             "jogo": "Todos os jogos",
             "formato": "total",
-            "pedidos": 636,
-            "impressoes": 193,
+            "pedidos": 649,
+            "impressoes": 198,
             "videos_completos": null,
             "receita_usd_faixa": {
               "minimo": 0.0,
@@ -1477,7 +1537,7 @@
           {
             "jogo": "Encaixa!",
             "formato": "total",
-            "pedidos": 267,
+            "pedidos": 268,
             "impressoes": 81,
             "videos_completos": null,
             "receita_usd_faixa": {
@@ -1523,10 +1583,52 @@
             }
           },
           {
+            "jogo": "Explode Natal",
+            "formato": "total",
+            "pedidos": 7,
+            "impressoes": 2,
+            "videos_completos": null,
+            "receita_usd_faixa": {
+              "minimo": 0.0,
+              "maximo": 1.0
+            },
+            "receita_brl_faixa": null,
+            "ecpm_usd_faixa": {
+              "minimo": 0.0,
+              "maximo": 1.0
+            }
+          },
+          {
+            "jogo": "Explode Natal",
+            "formato": "rewarded",
+            "pedidos": null,
+            "impressoes": 2,
+            "videos_completos": null,
+            "receita_usd_faixa": {
+              "minimo": 0.0,
+              "maximo": 1.0
+            },
+            "receita_brl_faixa": null,
+            "ecpm_usd_faixa": {
+              "minimo": 0.0,
+              "maximo": 1.0
+            }
+          },
+          {
+            "jogo": "Explode Natal",
+            "formato": "banner",
+            "pedidos": null,
+            "impressoes": null,
+            "videos_completos": "na",
+            "receita_usd_faixa": null,
+            "receita_brl_faixa": null,
+            "ecpm_usd_faixa": null
+          },
+          {
             "jogo": "Junta Noel",
             "formato": "total",
-            "pedidos": 162,
-            "impressoes": 49,
+            "pedidos": 165,
+            "impressoes": 52,
             "videos_completos": null,
             "receita_usd_faixa": {
               "minimo": 0.0,
@@ -1558,7 +1660,7 @@
             "jogo": "Junta Noel",
             "formato": "banner",
             "pedidos": null,
-            "impressoes": 24,
+            "impressoes": 27,
             "videos_completos": "na",
             "receita_usd_faixa": {
               "minimo": 0.0,
@@ -1573,7 +1675,7 @@
           {
             "jogo": "Mar de Argolas",
             "formato": "total",
-            "pedidos": 176,
+            "pedidos": 178,
             "impressoes": 45,
             "videos_completos": null,
             "receita_usd_faixa": {
@@ -1677,8 +1779,8 @@
     ]
   },
   "organico_pos_campanha": {
-    "coletado_em": "2026-12-22T08:16:41-03:00",
-    "nota": "Novos usuários, não eventos de reinstalação. Pagas e diretas não isola campanha. Traço/linha ausente/dia não atualizado são ND. Navegação não é orgânico total sem Busca conhecida; Busca não comprovada nas opções lidas, manter ND. DAU recente com info é provisório; não é retenção. Instalações retidas ND: definição/janela não confirmadas, D7 não substituída. Base fixa18/11–03/12; durante04–15/12; pós desde16/12. Releitura22/12: Encaixa aquisições até15/12, MdA até20/12; DAU19/12 Encaixa6/MdA31, provisórios. CorteD−2=20/12: cinco datas pós maduras não equivalem a três dias completos observados; cobertura incompleta e BuscaND impedem tendência/causalidade. Recibos detalhados só na ponte.",
+    "coletado_em": "2026-12-23T07:58:27-03:00",
+    "nota": "Busca não comprovada nas opções lidas: orgânico totalND; Navegação conhecida não basta. Pagas e diretas não isola campanhas. Traço/ausênciaND. Aquisição Encaixa até15/12, MdAaté21/12; DAU20/12 Encaixa9/MdA23 provisórios, não retenção. Instalações retidasND/definição-janela não confirmadas;D7 não substitui. Baseline fixa18/11–03/12;durante04–15/12;pós16/12. CorteD−2=21/12; cobertura incompleta impede tendência/causalidade. Recibos detalhados só privados.",
     "escopo": "Todos os países, sem filtro adicional; datas conforme Play. Base fixa 18/11–03/12, durante 04–15/12, pós desde 16/12.",
     "inicio_acompanhamento": "2026-12-16",
     "jogos": [
@@ -1773,42 +1875,42 @@
             "busca": {
               "media": null,
               "dias_observados": 0,
-              "dias_janela": 5
+              "dias_janela": 6
             },
             "explorar": {
               "media": null,
               "dias_observados": 0,
-              "dias_janela": 5
+              "dias_janela": 6
             },
             "pagas_diretas": {
               "media": null,
               "dias_observados": 0,
-              "dias_janela": 5
+              "dias_janela": 6
             },
             "nao_atribuido": {
               "media": null,
               "dias_observados": 0,
-              "dias_janela": 5
+              "dias_janela": 6
             },
             "novos_total": {
               "media": null,
               "dias_observados": 0,
-              "dias_janela": 5
+              "dias_janela": 6
             },
             "ativos_dau": {
-              "media": 13.5,
-              "dias_observados": 4,
-              "dias_janela": 5
+              "media": 14.0,
+              "dias_observados": 5,
+              "dias_janela": 6
             },
             "instalacoes_retidas": {
               "media": null,
               "dias_observados": 0,
-              "dias_janela": 5
+              "dias_janela": 6
             },
             "organico": {
               "media": null,
               "dias_observados": 0,
-              "dias_janela": 5
+              "dias_janela": 6
             }
           }
         },
@@ -1906,42 +2008,42 @@
             "busca": {
               "media": null,
               "dias_observados": 0,
-              "dias_janela": 5
+              "dias_janela": 6
             },
             "explorar": {
               "media": 1.0,
-              "dias_observados": 1,
-              "dias_janela": 5
+              "dias_observados": 2,
+              "dias_janela": 6
             },
             "pagas_diretas": {
               "media": 2.0,
               "dias_observados": 1,
-              "dias_janela": 5
+              "dias_janela": 6
             },
             "nao_atribuido": {
               "media": null,
               "dias_observados": 0,
-              "dias_janela": 5
+              "dias_janela": 6
             },
             "novos_total": {
-              "media": 1.5,
-              "dias_observados": 2,
-              "dias_janela": 5
+              "media": 1.33,
+              "dias_observados": 3,
+              "dias_janela": 6
             },
             "ativos_dau": {
-              "media": 50.5,
-              "dias_observados": 4,
-              "dias_janela": 5
+              "media": 45.0,
+              "dias_observados": 5,
+              "dias_janela": 6
             },
             "instalacoes_retidas": {
               "media": null,
               "dias_observados": 0,
-              "dias_janela": 5
+              "dias_janela": 6
             },
             "organico": {
               "media": null,
               "dias_observados": 0,
-              "dias_janela": 5
+              "dias_janela": 6
             }
           }
         },
@@ -1952,12 +2054,38 @@
     "dias": [
       {
         "jogo": "Mar de Argolas",
-        "data": "2026-12-21",
+        "data": "2026-12-22",
         "busca": null,
         "explorar": null,
         "pagas_diretas": null,
         "nao_atribuido": null,
         "novos_total": null,
+        "ativos_dau": null,
+        "instalacoes_retidas": null,
+        "organico": null,
+        "periodo": "pos"
+      },
+      {
+        "jogo": "Encaixa!",
+        "data": "2026-12-22",
+        "busca": null,
+        "explorar": null,
+        "pagas_diretas": null,
+        "nao_atribuido": null,
+        "novos_total": null,
+        "ativos_dau": null,
+        "instalacoes_retidas": null,
+        "organico": null,
+        "periodo": "pos"
+      },
+      {
+        "jogo": "Mar de Argolas",
+        "data": "2026-12-21",
+        "busca": null,
+        "explorar": 1,
+        "pagas_diretas": null,
+        "nao_atribuido": null,
+        "novos_total": 1,
         "ativos_dau": null,
         "instalacoes_retidas": null,
         "organico": null,
@@ -1984,7 +2112,7 @@
         "pagas_diretas": null,
         "nao_atribuido": null,
         "novos_total": 1,
-        "ativos_dau": null,
+        "ativos_dau": 23,
         "instalacoes_retidas": null,
         "organico": null,
         "periodo": "pos"
@@ -1997,7 +2125,7 @@
         "pagas_diretas": null,
         "nao_atribuido": null,
         "novos_total": null,
-        "ativos_dau": null,
+        "ativos_dau": 9,
         "instalacoes_retidas": null,
         "organico": null,
         "periodo": "pos"
@@ -2075,7 +2203,7 @@
         "pagas_diretas": null,
         "nao_atribuido": null,
         "novos_total": null,
-        "ativos_dau": 15,
+        "ativos_dau": 22,
         "instalacoes_retidas": null,
         "organico": null,
         "periodo": "pos"
@@ -2838,9 +2966,9 @@
   },
   "retencao_receita": {
     "schema": 1,
-    "coletado_em": "2026-12-22T09:09:47-03:00",
+    "coletado_em": "2026-12-23T07:59:12-03:00",
     "fonte": "Play Console · Estatísticas · Todos os países; leitura de todas as linhas até500; recibos detalhados privados",
-    "nota": "D7 é a taxa de usuários que abriram o app no sétimo dia após o primeiro acesso, conforme rótuloPlay; data da linha preservada, sem redefinir coorte. D1 e D30 ND: seletor oferece2/3/7/14/28, sem substituirD2/D28. DAU e D7 usam a última linha disponível de cada jogo; info indica dado preliminar, datas podem diferir. Desinstalações: soma apenas das linhas exibidas18/11–21/12, com cobertura; ausências não viram zero. Não são usuários únicos nem retenção. Receita/eCPM/impressões Unity por jogo/formato estão acima, em faixas financeiras. Receita por jogador ND: faltam denominador, fuso/período e distinção teste/produção reconciliados; não dividir receita acumulada por DAU de um dia nem chamar isso LTV.",
+    "nota": "D7 é a taxa de usuários que abriram o app no sétimo dia após o primeiro acesso, conforme rótuloPlay; data da linha preservada, sem redefinir coorte. D1 e D30 ND: seletor oferece2/3/7/14/28, sem substituirD2/D28. DAU e D7 usam a última linha disponível de cada jogo; info indica dado preliminar, datas podem diferir. Desinstalações: soma apenas das linhas exibidas18/11–21/12, com cobertura; ausências não viram zero. Não são usuários únicos nem retenção. Receita/eCPM/impressões Unity por jogo/formato estão acima, em faixas financeiras. Receita por jogador ND: faltam denominador, fuso/período e distinção teste/produção reconciliados; não dividir receita acumulada por DAU de um dia nem chamar isso LTV. Atualização23/12: Explode agora publicado, linha adicionada integralmenteND; retenção/DAU/desinstalações Explode não coletados neste disparo. Oito métricas de retenção/desinstalação anteriores preservam datas22/12. DAU Encaixa/MdA reobservados20/12 são9/23 provisórios.",
     "jogos": [
       {
         "jogo": "Junta Noel",
@@ -2879,10 +3007,10 @@
         },
         "d30_percentual": null,
         "dau": {
-          "valor": 6,
-          "data": "2026-12-19",
+          "valor": 9,
+          "data": "2026-12-20",
           "provisorio": true,
-          "coletado_em": "2026-12-22T11:06:34.996Z"
+          "coletado_em": "2026-12-23T07:59:12-03:00"
         },
         "desinstalacoes": {
           "eventos_observados": 191,
@@ -2905,10 +3033,10 @@
         },
         "d30_percentual": null,
         "dau": {
-          "valor": 31,
-          "data": "2026-12-19",
+          "valor": 23,
+          "data": "2026-12-20",
           "provisorio": true,
-          "coletado_em": "2026-12-22T11:06:35.208Z"
+          "coletado_em": "2026-12-23T07:59:12-03:00"
         },
         "desinstalacoes": {
           "eventos_observados": 401,
@@ -3047,6 +3175,32 @@
           "inicio": "2026-11-18",
           "fim": "2026-12-21",
           "coletado_em": "2026-12-22T12:06:55.806Z"
+        },
+        "receita_por_jogador": null
+      },
+      {
+        "jogo": "Explode Natal",
+        "d1_percentual": null,
+        "d7": {
+          "valor": null,
+          "data": null,
+          "provisorio": false,
+          "coletado_em": "2026-12-23T07:59:12-03:00"
+        },
+        "d30_percentual": null,
+        "dau": {
+          "valor": null,
+          "data": null,
+          "provisorio": false,
+          "coletado_em": "2026-12-23T07:59:12-03:00"
+        },
+        "desinstalacoes": {
+          "eventos_observados": null,
+          "dias_com_linha": 0,
+          "dias_janela": 35,
+          "inicio": "2026-11-18",
+          "fim": "2026-12-22",
+          "coletado_em": "2026-12-23T07:59:12-03:00"
         },
         "receita_por_jogador": null
       }
