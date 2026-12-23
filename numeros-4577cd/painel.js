@@ -130,7 +130,12 @@ async function load() {
     const response = await fetch('dados.json', {cache: 'no-store'});
     if (!response.ok) throw new Error('Falha ao carregar dados');
     const data = await response.json();
-    document.getElementById('downloads').textContent = data.downloads_totais === null ? '—' : format.format(data.downloads_totais);
+    // Jogo publicado ainda sem dado no Play não esconde o que já é conhecido: mostra o parcial com "+".
+    const conhecidos = data.jogos.reduce((soma, jogo) => soma + jogo.downloads, 0);
+    const parcial = data.downloads_totais === null && conhecidos > 0;
+    document.getElementById('downloads').textContent = parcial ? `${format.format(conhecidos)}+` : data.downloads_totais === null ? '—' : format.format(data.downloads_totais);
+    const notaDownloads = document.getElementById('downloads-nota');
+    if (notaDownloads) notaDownloads.textContent = parcial ? 'Parcial: o Google Play ainda não liberou os dados do jogo mais recente.' : '';
     document.getElementById('views').textContent = data.visualizacoes_totais === null ? '—' : format.format(data.visualizacoes_totais);
     ranking('apps', data.jogos, 'downloads', 'Coleta de downloads pendente.');
     ranking('posts', data.posts, 'views', 'Nenhum post com contagem confirmada.');

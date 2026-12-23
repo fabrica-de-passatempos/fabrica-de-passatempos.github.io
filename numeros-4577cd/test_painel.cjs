@@ -116,3 +116,12 @@ test('absent Unity collection does not appear as zero revenue or erase network t
  assert.equal(p.text('organico-dias')[0][1],'ND');assert.equal(p.text('organico-dias')[0][2],'0');
  assert.equal(p.text('organico-medias')[0][1],'ND (0/16)');assert.equal(p.get('downloads').textContent,'101');
  });
+
+test('a published game without Play data shows the known partial total, not a dash', async () => {
+  const data = sample();
+  data.downloads_totais = null;
+  data.jogos = [{ nome: 'A', downloads: 1010 }, { nome: 'B', downloads: 437 }];
+  const p = await page(data);
+  assert.equal(p.get('downloads').textContent, '1.447+');
+  assert.match(p.get('downloads-nota').textContent, /Parcial/);
+});
