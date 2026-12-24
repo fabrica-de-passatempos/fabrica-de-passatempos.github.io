@@ -1,16 +1,16 @@
 {
   "schema": 3,
-  "coletado_em": "2026-12-23T07:58:27-03:00",
-  "downloads_totais": null,
+  "coletado_em": "2026-12-24T07:50:33-03:00",
+  "downloads_totais": 1986,
   "visualizacoes_totais": 93567,
   "jogos": [
     {
       "nome": "Mar de Argolas",
-      "downloads": 1010
+      "downloads": 1011
     },
     {
       "nome": "Junta Noel",
-      "downloads": 437
+      "downloads": 533
     },
     {
       "nome": "Encaixa!",
@@ -19,6 +19,10 @@
     {
       "nome": "Astrofauna",
       "downloads": 24
+    },
+    {
+      "nome": "Explode Natal",
+      "downloads": 11
     },
     {
       "nome": "Na Mesma Pilha",
