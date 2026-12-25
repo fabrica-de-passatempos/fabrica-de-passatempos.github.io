@@ -1,69 +1,69 @@
 {
   "schema": 2,
-  "coletado_em": "2026-12-24T07:50:33-03:00",
+  "coletado_em": "2026-12-25T08:16:39-03:00",
   "jogos": [
     {
       "nome": "Na Mesma Pilha",
       "publicado": true,
       "downloads": 10,
-      "coletado_em": "2026-12-24T07:50:33-03:00",
-      "fonte": "Play Console 24/12/2026, Eventos de instalação, Todos os países (primeira coluna), dados até 22/12/2026. Inclui reinstalações, não usuários únicos. Todas as linhas relidas."
+      "coletado_em": "2026-12-25T08:16:39-03:00",
+      "fonte": "Play Console 25/12/2026, Eventos de instalação, Todos os países (primeira coluna), dados até 23/12/2026. Inclui reinstalações, não usuários únicos. Sem instalação nova."
     },
     {
       "nome": "Caçada Estelar",
       "publicado": true,
       "downloads": 9,
-      "coletado_em": "2026-12-24T07:50:33-03:00",
-      "fonte": "Play Console 24/12/2026, Eventos de instalação, Todos os países (primeira coluna), dados até 22/12/2026. Inclui reinstalações, não usuários únicos. Todas as linhas relidas."
+      "coletado_em": "2026-12-25T08:16:39-03:00",
+      "fonte": "Play Console 25/12/2026, Eventos de instalação, Todos os países (primeira coluna), dados até 23/12/2026. Inclui reinstalações, não usuários únicos. Sem instalação nova."
     },
     {
       "nome": "Atlas do Tempo",
       "publicado": true,
       "downloads": 5,
-      "coletado_em": "2026-12-24T07:50:33-03:00",
-      "fonte": "Play Console 24/12/2026, Eventos de instalação, Todos os países (primeira coluna), dados até 22/12/2026. Inclui reinstalações, não usuários únicos. Todas as linhas relidas."
+      "coletado_em": "2026-12-25T08:16:39-03:00",
+      "fonte": "Play Console 25/12/2026, Eventos de instalação, Todos os países (primeira coluna), dados até 23/12/2026. Inclui reinstalações, não usuários únicos. Sem instalação nova."
     },
     {
       "nome": "Pula-Pulso",
       "publicado": true,
       "downloads": 6,
-      "coletado_em": "2026-12-24T07:50:33-03:00",
-      "fonte": "Play Console 24/12/2026, Eventos de instalação, Todos os países (primeira coluna), dados até 22/12/2026. Inclui reinstalações, não usuários únicos. Todas as linhas relidas."
+      "coletado_em": "2026-12-25T08:16:39-03:00",
+      "fonte": "Play Console 25/12/2026, Eventos de instalação, Todos os países (primeira coluna), dados até 23/12/2026. Inclui reinstalações, não usuários únicos. Sem instalação nova."
     },
     {
       "nome": "Astrofauna",
       "publicado": true,
       "downloads": 24,
-      "coletado_em": "2026-12-24T07:50:33-03:00",
-      "fonte": "Play Console 24/12/2026, Eventos de instalação, Todos os países (primeira coluna), dados até 22/12/2026. Inclui reinstalações, não usuários únicos. Todas as linhas relidas."
+      "coletado_em": "2026-12-25T08:16:39-03:00",
+      "fonte": "Play Console 25/12/2026, Eventos de instalação, Todos os países (primeira coluna), dados até 23/12/2026. Inclui reinstalações, não usuários únicos. Sem instalação nova."
     },
     {
       "nome": "Encaixa!",
       "publicado": true,
       "downloads": 377,
-      "coletado_em": "2026-12-24T07:50:33-03:00",
-      "fonte": "Play Console 24/12/2026, Eventos de instalação, Todos os países (primeira coluna), dados até 22/12/2026. Inclui reinstalações, não usuários únicos. 10 linhas mais recentes relidas (última 15/12), sem instalação nova"
+      "coletado_em": "2026-12-25T08:16:39-03:00",
+      "fonte": "Play Console 25/12/2026, Eventos de instalação, Todos os países (primeira coluna), dados até 23/12/2026. Inclui reinstalações, não usuários únicos. Sem instalação nova."
     },
     {
       "nome": "Mar de Argolas",
       "publicado": true,
-      "downloads": 1011,
-      "coletado_em": "2026-12-24T07:50:33-03:00",
-      "fonte": "Play Console 24/12/2026, Eventos de instalação, Todos os países (primeira coluna), dados até 22/12/2026. Inclui reinstalações, não usuários únicos. 1010 em 23/12 + 1 do dia 22/12"
+      "downloads": 1013,
+      "coletado_em": "2026-12-25T08:16:39-03:00",
+      "fonte": "Play Console 25/12/2026, Eventos de instalação, Todos os países (primeira coluna), dados até 23/12/2026. Inclui reinstalações, não usuários únicos. 1011 em 24/12 + 2 do dia 23/12."
     },
     {
       "nome": "Junta Noel",
       "publicado": true,
-      "downloads": 533,
-      "coletado_em": "2026-12-24T07:50:33-03:00",
-      "fonte": "Play Console 24/12/2026, Eventos de instalação, Todos os países (primeira coluna), dados até 22/12/2026. Inclui reinstalações, não usuários únicos. 437 em 23/12 + 96 do dia 22/12; dias 12 a 21/12 relidos sem mudança"
+      "downloads": 551,
+      "coletado_em": "2026-12-25T08:16:39-03:00",
+      "fonte": "Play Console 25/12/2026, Eventos de instalação, Todos os países (primeira coluna), dados até 23/12/2026. Inclui reinstalações, não usuários únicos. 533 em 24/12 + 18 do dia 23/12."
     },
     {
       "nome": "Explode Natal",
       "publicado": true,
-      "downloads": 11,
-      "coletado_em": "2026-12-24T07:50:33-03:00",
-      "fonte": "Play Console 24/12/2026, Eventos de instalação, Todos os países (primeira coluna), dados até 22/12/2026. Inclui reinstalações, não usuários únicos. primeiro dado disponível: 22/12"
+      "downloads": 16,
+      "coletado_em": "2026-12-25T08:16:39-03:00",
+      "fonte": "Play Console 25/12/2026, Eventos de instalação, Todos os países (primeira coluna), dados até 23/12/2026. Inclui reinstalações, não usuários únicos. 11 em 24/12 + 5 do dia 23/12."
     }
   ],
   "pecas": [
@@ -3928,11 +3928,12 @@
     "21/12 08h: nova leitura deste disparo.  Meta200linhas até fim visível,2perfil/capa excluídos; ausentes preservam datas/contadores. YouTube114Shorts4páginas, só públicos/publicados. Astrodex LEVE23 e Noel20R2 publicados20/12 ligados por legenda/data/ID e recibos; piloto R5 não publicado. TikTokND/login. Play1682eventos e JuntaNoel245, sem mudança desde a leitura07h28; cada app tem atraso próprio. OrgânicoBusca/retidasND, DAU até18/12; sem tendência válida. Unity retrato UI privado convertido em faixas; Ads só privado.",
     "22/12 08h: nova leitura deste disparo.  Meta200linhas do limite visível da tabela publicada,2perfil/capa excluídos; ausentes preservam datas/contadores. YouTube114Shorts4páginas, só públicos/publicados. Noel21V2 e ThermalR5 publicados21/12 ligados por legenda/data/ID e contratos aprovados. TikTokND/login. Play1772eventos (+90), JuntaNoel333 (+88), MdA1008 (+2). Cada app tem atraso próprio. OrgânicoBusca/retidasND, DAU até19/12; sem tendência válida. Unity retrato UI privado convertido em faixas; Ads só privado.",
     "23/12: subtotal8apps1878(+106 vs1772 em22/12), Explode publicado com downloadsND; total9appsND. Meta200linhas eYouTube116Shortsreobservados, ausentesmantêmdataanterior;4novosIDsMeta Noel22/HeyGenExplode. TikTokloginND. OrgânicoBusca/retidasND sem tendência;DAU20/12Encaixa9/MdA23 provisórios. FinanceiroAdsprivado,Unitypúblicosófaixas.",
-    "24/12: total 9 apps 1986 (+108 vs subtotal 1878 em 23/12; Explode entra com 11). Meta 2000: faltam 14. Views das redes mantidas de 23/12."
+    "24/12: total 9 apps 1986 (+108 vs subtotal 1878 em 23/12; Explode entra com 11). Meta 2000: faltam 14. Views das redes mantidas de 23/12.",
+    "25/12: total 9 apps 2011 (+25 vs 24/12). Meta de 2000 alcançada com dados até 23/12. Views das redes mantidas de 23/12."
   ],
   "ultima_tentativa": {
-    "em": "2026-12-24T07:50:33-03:00",
+    "em": "2026-12-25T08:16:39-03:00",
     "status": "PARCIAL",
-    "motivo": "Coleta Claudio: downloads dos 9 apps. Views das redes não relidas hoje (Vera sem cota até 26/12); mantêm a data anterior."
+    "motivo": "Coleta Claudio: downloads dos 9 apps. Views das redes não relidas (Vera sem cota até 26/12); mantêm a data anterior."
   }
 }
