@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "inicio_acompanhamento": "2026-12-16",
-  "coletado_em": "2026-12-23T07:58:27-03:00",
+  "coletado_em": "2026-12-26T08:12:54-03:00",
   "escopo": "Todos os países, sem filtro adicional; datas conforme Play. Base fixa 18/11–03/12, durante 04–15/12, pós desde 16/12.",
-  "nota": "Busca não comprovada nas opções lidas: orgânico totalND; Navegação conhecida não basta. Pagas e diretas não isola campanhas. Traço/ausênciaND. Aquisição Encaixa até15/12, MdAaté21/12; DAU20/12 Encaixa9/MdA23 provisórios, não retenção. Instalações retidasND/definição-janela não confirmadas;D7 não substitui. Baseline fixa18/11–03/12;durante04–15/12;pós16/12. CorteD−2=21/12; cobertura incompleta impede tendência/causalidade. Recibos detalhados só privados.",
+  "nota": "Leitura26/12/2026 UI500/todas as linhas no mesmo escopo de países. Busca não consta nas3origens exibidas: orgânicoND mesmo comNavegação. Pagas e diretas não separa Ads/direto; nãoatribuído separado. AquisiçãoEncaixa até15/12; MdAaté23/12; DAU23/12Encaixa16/MdA15 preliminares. RetidasND/definição-janela não confirmadas, D7não substitui. Baseline18/11–03/12 e durante04–15/12 fixos; pós16/12; D−2=24/12. Todas as datas recentes relidas; comparação documentada privada, sem expansão da baseline. Cobertura incompleta/BuscaND impedem tendência e causalidade.",
   "dias": [
     {
       "jogo": "Encaixa!",
@@ -15,8 +15,8 @@
       "novos_total": null,
       "ativos_dau": 1,
       "instalacoes_retidas": null,
-      "fonte": "Play Console · Estatísticas · Todos os países; novos usuários por origem e DAU; traço/ausência ND",
-      "coletado_em": "2026-12-23T07:58:27-03:00"
+      "fonte": "Play Console26/12 · Estatísticas · Todos os países; novos usuários por origem eDAU; traço/ausênciaND",
+      "coletado_em": "2026-12-26T08:12:54-03:00"
     },
     {
       "jogo": "Encaixa!",
@@ -28,8 +28,8 @@
       "novos_total": null,
       "ativos_dau": 2,
       "instalacoes_retidas": null,
-      "fonte": "Play Console · Estatísticas · Todos os países; novos usuários por origem e DAU; traço/ausência ND",
-      "coletado_em": "2026-12-23T07:58:27-03:00"
+      "fonte": "Play Console26/12 · Estatísticas · Todos os países; novos usuários por origem eDAU; traço/ausênciaND",
+      "coletado_em": "2026-12-26T08:12:54-03:00"
     },
     {
       "jogo": "Encaixa!",
@@ -41,8 +41,8 @@
       "novos_total": null,
       "ativos_dau": 1,
       "instalacoes_retidas": null,
-      "fonte": "Play Console · Estatísticas · Todos os países; novos usuários por origem e DAU; traço/ausência ND",
-      "coletado_em": "2026-12-23T07:58:27-03:00"
+      "fonte": "Play Console26/12 · Estatísticas · Todos os países; novos usuários por origem eDAU; traço/ausênciaND",
+      "coletado_em": "2026-12-26T08:12:54-03:00"
     },
     {
       "jogo": "Encaixa!",
@@ -54,8 +54,8 @@
       "novos_total": null,
       "ativos_dau": 2,
       "instalacoes_retidas": null,
-      "fonte": "Play Console · Estatísticas · Todos os países; novos usuários por origem e DAU; traço/ausência ND",
-      "coletado_em": "2026-12-23T07:58:27-03:00"
+      "fonte": "Play Console26/12 · Estatísticas · Todos os países; novos usuários por origem eDAU; traço/ausênciaND",
+      "coletado_em": "2026-12-26T08:12:54-03:00"
     },
     {
       "jogo": "Encaixa!",
@@ -67,8 +67,8 @@
       "novos_total": 1,
       "ativos_dau": 4,
       "instalacoes_retidas": null,
-      "fonte": "Play Console · Estatísticas · Todos os países; novos usuários por origem e DAU; traço/ausência ND",
-      "coletado_em": "2026-12-23T07:58:27-03:00"
+      "fonte": "Play Console26/12 · Estatísticas · Todos os países; novos usuários por origem eDAU; traço/ausênciaND",
+      "coletado_em": "2026-12-26T08:12:54-03:00"
     },
     {
       "jogo": "Encaixa!",
@@ -80,8 +80,8 @@
       "novos_total": null,
       "ativos_dau": 4,
       "instalacoes_retidas": null,
-      "fonte": "Play Console · Estatísticas · Todos os países; novos usuários por origem e DAU; traço/ausência ND",
-      "coletado_em": "2026-12-23T07:58:27-03:00"
+      "fonte": "Play Console26/12 · Estatísticas · Todos os países; novos usuários por origem eDAU; traço/ausênciaND",
+      "coletado_em": "2026-12-26T08:12:54-03:00"
     },
     {
       "jogo": "Encaixa!",
@@ -93,8 +93,8 @@
       "novos_total": null,
       "ativos_dau": 4,
       "instalacoes_retidas": null,
-      "fonte": "Play Console · Estatísticas · Todos os países; novos usuários por origem e DAU; traço/ausência ND",
-      "coletado_em": "2026-12-23T07:58:27-03:00"
+      "fonte": "Play Console26/12 · Estatísticas · Todos os países; novos usuários por origem eDAU; traço/ausênciaND",
+      "coletado_em": "2026-12-26T08:12:54-03:00"
     },
     {
       "jogo": "Encaixa!",
@@ -106,8 +106,8 @@
       "novos_total": null,
       "ativos_dau": 2,
       "instalacoes_retidas": null,
-      "fonte": "Play Console · Estatísticas · Todos os países; novos usuários por origem e DAU; traço/ausência ND",
-      "coletado_em": "2026-12-23T07:58:27-03:00"
+      "fonte": "Play Console26/12 · Estatísticas · Todos os países; novos usuários por origem eDAU; traço/ausênciaND",
+      "coletado_em": "2026-12-26T08:12:54-03:00"
     },
     {
       "jogo": "Encaixa!",
@@ -119,8 +119,8 @@
       "novos_total": null,
       "ativos_dau": 2,
       "instalacoes_retidas": null,
-      "fonte": "Play Console · Estatísticas · Todos os países; novos usuários por origem e DAU; traço/ausência ND",
-      "coletado_em": "2026-12-23T07:58:27-03:00"
+      "fonte": "Play Console26/12 · Estatísticas · Todos os países; novos usuários por origem eDAU; traço/ausênciaND",
+      "coletado_em": "2026-12-26T08:12:54-03:00"
     },
     {
       "jogo": "Encaixa!",
@@ -132,8 +132,8 @@
       "novos_total": 1,
       "ativos_dau": 3,
       "instalacoes_retidas": null,
-      "fonte": "Play Console · Estatísticas · Todos os países; novos usuários por origem e DAU; traço/ausência ND",
-      "coletado_em": "2026-12-23T07:58:27-03:00"
+      "fonte": "Play Console26/12 · Estatísticas · Todos os países; novos usuários por origem eDAU; traço/ausênciaND",
+      "coletado_em": "2026-12-26T08:12:54-03:00"
     },
     {
       "jogo": "Encaixa!",
@@ -145,8 +145,8 @@
       "novos_total": 1,
       "ativos_dau": 2,
       "instalacoes_retidas": null,
-      "fonte": "Play Console · Estatísticas · Todos os países; novos usuários por origem e DAU; traço/ausência ND",
-      "coletado_em": "2026-12-23T07:58:27-03:00"
+      "fonte": "Play Console26/12 · Estatísticas · Todos os países; novos usuários por origem eDAU; traço/ausênciaND",
+      "coletado_em": "2026-12-26T08:12:54-03:00"
     },
     {
       "jogo": "Encaixa!",
@@ -158,8 +158,8 @@
       "novos_total": null,
       "ativos_dau": 1,
       "instalacoes_retidas": null,
-      "fonte": "Play Console · Estatísticas · Todos os países; novos usuários por origem e DAU; traço/ausência ND",
-      "coletado_em": "2026-12-23T07:58:27-03:00"
+      "fonte": "Play Console26/12 · Estatísticas · Todos os países; novos usuários por origem eDAU; traço/ausênciaND",
+      "coletado_em": "2026-12-26T08:12:54-03:00"
     },
     {
       "jogo": "Encaixa!",
@@ -171,8 +171,8 @@
       "novos_total": null,
       "ativos_dau": 2,
       "instalacoes_retidas": null,
-      "fonte": "Play Console · Estatísticas · Todos os países; novos usuários por origem e DAU; traço/ausência ND",
-      "coletado_em": "2026-12-23T07:58:27-03:00"
+      "fonte": "Play Console26/12 · Estatísticas · Todos os países; novos usuários por origem eDAU; traço/ausênciaND",
+      "coletado_em": "2026-12-26T08:12:54-03:00"
     },
     {
       "jogo": "Encaixa!",
@@ -184,8 +184,8 @@
       "novos_total": null,
       "ativos_dau": 2,
       "instalacoes_retidas": null,
-      "fonte": "Play Console · Estatísticas · Todos os países; novos usuários por origem e DAU; traço/ausência ND",
-      "coletado_em": "2026-12-23T07:58:27-03:00"
+      "fonte": "Play Console26/12 · Estatísticas · Todos os países; novos usuários por origem eDAU; traço/ausênciaND",
+      "coletado_em": "2026-12-26T08:12:54-03:00"
     },
     {
       "jogo": "Encaixa!",
@@ -197,8 +197,8 @@
       "novos_total": null,
       "ativos_dau": 2,
       "instalacoes_retidas": null,
-      "fonte": "Play Console · Estatísticas · Todos os países; novos usuários por origem e DAU; traço/ausência ND",
-      "coletado_em": "2026-12-23T07:58:27-03:00"
+      "fonte": "Play Console26/12 · Estatísticas · Todos os países; novos usuários por origem eDAU; traço/ausênciaND",
+      "coletado_em": "2026-12-26T08:12:54-03:00"
     },
     {
       "jogo": "Encaixa!",
@@ -210,8 +210,8 @@
       "novos_total": null,
       "ativos_dau": 3,
       "instalacoes_retidas": null,
-      "fonte": "Play Console · Estatísticas · Todos os países; novos usuários por origem e DAU; traço/ausência ND",
-      "coletado_em": "2026-12-23T07:58:27-03:00"
+      "fonte": "Play Console26/12 · Estatísticas · Todos os países; novos usuários por origem eDAU; traço/ausênciaND",
+      "coletado_em": "2026-12-26T08:12:54-03:00"
     },
     {
       "jogo": "Encaixa!",
@@ -223,8 +223,8 @@
       "novos_total": null,
       "ativos_dau": 3,
       "instalacoes_retidas": null,
-      "fonte": "Play Console · Estatísticas · Todos os países; novos usuários por origem e DAU; traço/ausência ND",
-      "coletado_em": "2026-12-23T07:58:27-03:00"
+      "fonte": "Play Console26/12 · Estatísticas · Todos os países; novos usuários por origem eDAU; traço/ausênciaND",
+      "coletado_em": "2026-12-26T08:12:54-03:00"
     },
     {
       "jogo": "Encaixa!",
@@ -236,8 +236,8 @@
       "novos_total": 31,
       "ativos_dau": 10,
       "instalacoes_retidas": null,
-      "fonte": "Play Console · Estatísticas · Todos os países; novos usuários por origem e DAU; traço/ausência ND",
-      "coletado_em": "2026-12-23T07:58:27-03:00"
+      "fonte": "Play Console26/12 · Estatísticas · Todos os países; novos usuários por origem eDAU; traço/ausênciaND",
+      "coletado_em": "2026-12-26T08:12:54-03:00"
     },
     {
       "jogo": "Encaixa!",
@@ -249,8 +249,8 @@
       "novos_total": 24,
       "ativos_dau": 11,
       "instalacoes_retidas": null,
-      "fonte": "Play Console · Estatísticas · Todos os países; novos usuários por origem e DAU; traço/ausência ND",
-      "coletado_em": "2026-12-23T07:58:27-03:00"
+      "fonte": "Play Console26/12 · Estatísticas · Todos os países; novos usuários por origem eDAU; traço/ausênciaND",
+      "coletado_em": "2026-12-26T08:12:54-03:00"
     },
     {
       "jogo": "Encaixa!",
@@ -262,8 +262,8 @@
       "novos_total": 31,
       "ativos_dau": 13,
       "instalacoes_retidas": null,
-      "fonte": "Play Console · Estatísticas · Todos os países; novos usuários por origem e DAU; traço/ausência ND",
-      "coletado_em": "2026-12-23T07:58:27-03:00"
+      "fonte": "Play Console26/12 · Estatísticas · Todos os países; novos usuários por origem eDAU; traço/ausênciaND",
+      "coletado_em": "2026-12-26T08:12:54-03:00"
     },
     {
       "jogo": "Encaixa!",
@@ -275,8 +275,8 @@
       "novos_total": 25,
       "ativos_dau": 11,
       "instalacoes_retidas": null,
-      "fonte": "Play Console · Estatísticas · Todos os países; novos usuários por origem e DAU; traço/ausência ND",
-      "coletado_em": "2026-12-23T07:58:27-03:00"
+      "fonte": "Play Console26/12 · Estatísticas · Todos os países; novos usuários por origem eDAU; traço/ausênciaND",
+      "coletado_em": "2026-12-26T08:12:54-03:00"
     },
     {
       "jogo": "Encaixa!",
@@ -288,8 +288,8 @@
       "novos_total": null,
       "ativos_dau": 2,
       "instalacoes_retidas": null,
-      "fonte": "Play Console · Estatísticas · Todos os países; novos usuários por origem e DAU; traço/ausência ND",
-      "coletado_em": "2026-12-23T07:58:27-03:00"
+      "fonte": "Play Console26/12 · Estatísticas · Todos os países; novos usuários por origem eDAU; traço/ausênciaND",
+      "coletado_em": "2026-12-26T08:12:54-03:00"
     },
     {
       "jogo": "Encaixa!",
@@ -301,8 +301,8 @@
       "novos_total": null,
       "ativos_dau": 6,
       "instalacoes_retidas": null,
-      "fonte": "Play Console · Estatísticas · Todos os países; novos usuários por origem e DAU; traço/ausência ND",
-      "coletado_em": "2026-12-23T07:58:27-03:00"
+      "fonte": "Play Console26/12 · Estatísticas · Todos os países; novos usuários por origem eDAU; traço/ausênciaND",
+      "coletado_em": "2026-12-26T08:12:54-03:00"
     },
     {
       "jogo": "Encaixa!",
@@ -314,8 +314,8 @@
       "novos_total": 63,
       "ativos_dau": 24,
       "instalacoes_retidas": null,
-      "fonte": "Play Console · Estatísticas · Todos os países; novos usuários por origem e DAU; traço/ausência ND",
-      "coletado_em": "2026-12-23T07:58:27-03:00"
+      "fonte": "Play Console26/12 · Estatísticas · Todos os países; novos usuários por origem eDAU; traço/ausênciaND",
+      "coletado_em": "2026-12-26T08:12:54-03:00"
     },
     {
       "jogo": "Encaixa!",
@@ -327,8 +327,8 @@
       "novos_total": 39,
       "ativos_dau": 33,
       "instalacoes_retidas": null,
-      "fonte": "Play Console · Estatísticas · Todos os países; novos usuários por origem e DAU; traço/ausência ND",
-      "coletado_em": "2026-12-23T07:58:27-03:00"
+      "fonte": "Play Console26/12 · Estatísticas · Todos os países; novos usuários por origem eDAU; traço/ausênciaND",
+      "coletado_em": "2026-12-26T08:12:54-03:00"
     },
     {
       "jogo": "Encaixa!",
@@ -340,8 +340,8 @@
       "novos_total": 39,
       "ativos_dau": 37,
       "instalacoes_retidas": null,
-      "fonte": "Play Console · Estatísticas · Todos os países; novos usuários por origem e DAU; traço/ausência ND",
-      "coletado_em": "2026-12-23T07:58:27-03:00"
+      "fonte": "Play Console26/12 · Estatísticas · Todos os países; novos usuários por origem eDAU; traço/ausênciaND",
+      "coletado_em": "2026-12-26T08:12:54-03:00"
     },
     {
       "jogo": "Encaixa!",
@@ -353,8 +353,8 @@
       "novos_total": 41,
       "ativos_dau": 38,
       "instalacoes_retidas": null,
-      "fonte": "Play Console · Estatísticas · Todos os países; novos usuários por origem e DAU; traço/ausência ND",
-      "coletado_em": "2026-12-23T07:58:27-03:00"
+      "fonte": "Play Console26/12 · Estatísticas · Todos os países; novos usuários por origem eDAU; traço/ausênciaND",
+      "coletado_em": "2026-12-26T08:12:54-03:00"
     },
     {
       "jogo": "Encaixa!",
@@ -366,8 +366,8 @@
       "novos_total": 47,
       "ativos_dau": 41,
       "instalacoes_retidas": null,
-      "fonte": "Play Console · Estatísticas · Todos os países; novos usuários por origem e DAU; traço/ausência ND",
-      "coletado_em": "2026-12-23T07:58:27-03:00"
+      "fonte": "Play Console26/12 · Estatísticas · Todos os países; novos usuários por origem eDAU; traço/ausênciaND",
+      "coletado_em": "2026-12-26T08:12:54-03:00"
     },
     {
       "jogo": "Encaixa!",
@@ -379,8 +379,8 @@
       "novos_total": null,
       "ativos_dau": 15,
       "instalacoes_retidas": null,
-      "fonte": "Play Console · Estatísticas · Todos os países; novos usuários por origem e DAU; traço/ausência ND",
-      "coletado_em": "2026-12-23T07:58:27-03:00"
+      "fonte": "Play Console26/12 · Estatísticas · Todos os países; novos usuários por origem eDAU; traço/ausênciaND",
+      "coletado_em": "2026-12-26T08:12:54-03:00"
     },
     {
       "jogo": "Encaixa!",
@@ -392,8 +392,8 @@
       "novos_total": null,
       "ativos_dau": 22,
       "instalacoes_retidas": null,
-      "fonte": "Play Console · Estatísticas · Todos os países; novos usuários por origem e DAU; traço/ausência ND",
-      "coletado_em": "2026-12-23T07:58:27-03:00"
+      "fonte": "Play Console26/12 · Estatísticas · Todos os países; novos usuários por origem eDAU; traço/ausênciaND",
+      "coletado_em": "2026-12-26T08:12:54-03:00"
     },
     {
       "jogo": "Encaixa!",
@@ -403,10 +403,10 @@
       "pagas_diretas": null,
       "nao_atribuido": null,
       "novos_total": null,
-      "ativos_dau": 18,
+      "ativos_dau": 23,
       "instalacoes_retidas": null,
-      "fonte": "Play Console · Estatísticas · Todos os países; novos usuários por origem e DAU; traço/ausência ND",
-      "coletado_em": "2026-12-23T07:58:27-03:00"
+      "fonte": "Play Console26/12 · Estatísticas · Todos os países; novos usuários por origem eDAU; traço/ausênciaND",
+      "coletado_em": "2026-12-26T08:12:54-03:00"
     },
     {
       "jogo": "Encaixa!",
@@ -418,8 +418,8 @@
       "novos_total": null,
       "ativos_dau": 6,
       "instalacoes_retidas": null,
-      "fonte": "Play Console · Estatísticas · Todos os países; novos usuários por origem e DAU; traço/ausência ND",
-      "coletado_em": "2026-12-23T07:58:27-03:00"
+      "fonte": "Play Console26/12 · Estatísticas · Todos os países; novos usuários por origem eDAU; traço/ausênciaND",
+      "coletado_em": "2026-12-26T08:12:54-03:00"
     },
     {
       "jogo": "Encaixa!",
@@ -431,8 +431,8 @@
       "novos_total": null,
       "ativos_dau": 9,
       "instalacoes_retidas": null,
-      "fonte": "Play Console · Estatísticas · Todos os países; novos usuários por origem e DAU; traço/ausência ND",
-      "coletado_em": "2026-12-23T07:58:27-03:00"
+      "fonte": "Play Console26/12 · Estatísticas · Todos os países; novos usuários por origem eDAU; traço/ausênciaND",
+      "coletado_em": "2026-12-26T08:12:54-03:00"
     },
     {
       "jogo": "Encaixa!",
@@ -442,10 +442,10 @@
       "pagas_diretas": null,
       "nao_atribuido": null,
       "novos_total": null,
-      "ativos_dau": null,
+      "ativos_dau": 16,
       "instalacoes_retidas": null,
-      "fonte": "Play Console · Estatísticas · Todos os países; novos usuários por origem e DAU; traço/ausência ND",
-      "coletado_em": "2026-12-23T07:58:27-03:00"
+      "fonte": "Play Console26/12 · Estatísticas · Todos os países; novos usuários por origem eDAU; traço/ausênciaND",
+      "coletado_em": "2026-12-26T08:12:54-03:00"
     },
     {
       "jogo": "Encaixa!",
@@ -455,10 +455,49 @@
       "pagas_diretas": null,
       "nao_atribuido": null,
       "novos_total": null,
+      "ativos_dau": 5,
+      "instalacoes_retidas": null,
+      "fonte": "Play Console26/12 · Estatísticas · Todos os países; novos usuários por origem eDAU; traço/ausênciaND",
+      "coletado_em": "2026-12-26T08:12:54-03:00"
+    },
+    {
+      "jogo": "Encaixa!",
+      "data": "2026-12-23",
+      "busca": null,
+      "explorar": null,
+      "pagas_diretas": null,
+      "nao_atribuido": null,
+      "novos_total": null,
+      "ativos_dau": 16,
+      "instalacoes_retidas": null,
+      "fonte": "Play Console26/12 · Estatísticas · Todos os países; novos usuários por origem eDAU; traço/ausênciaND",
+      "coletado_em": "2026-12-26T08:12:54-03:00"
+    },
+    {
+      "jogo": "Encaixa!",
+      "data": "2026-12-24",
+      "busca": null,
+      "explorar": null,
+      "pagas_diretas": null,
+      "nao_atribuido": null,
+      "novos_total": null,
       "ativos_dau": null,
       "instalacoes_retidas": null,
-      "fonte": "Play Console · Estatísticas · Todos os países; novos usuários por origem e DAU; traço/ausência ND",
-      "coletado_em": "2026-12-23T07:58:27-03:00"
+      "fonte": "Play Console26/12 · Estatísticas · Todos os países; novos usuários por origem eDAU; traço/ausênciaND",
+      "coletado_em": "2026-12-26T08:12:54-03:00"
+    },
+    {
+      "jogo": "Encaixa!",
+      "data": "2026-12-25",
+      "busca": null,
+      "explorar": null,
+      "pagas_diretas": null,
+      "nao_atribuido": null,
+      "novos_total": null,
+      "ativos_dau": null,
+      "instalacoes_retidas": null,
+      "fonte": "Play Console26/12 · Estatísticas · Todos os países; novos usuários por origem eDAU; traço/ausênciaND",
+      "coletado_em": "2026-12-26T08:12:54-03:00"
     },
     {
       "jogo": "Mar de Argolas",
@@ -470,8 +509,8 @@
       "novos_total": null,
       "ativos_dau": null,
       "instalacoes_retidas": null,
-      "fonte": "Play Console · Estatísticas · Todos os países; novos usuários por origem e DAU; traço/ausência ND",
-      "coletado_em": "2026-12-23T07:58:27-03:00"
+      "fonte": "Play Console26/12 · Estatísticas · Todos os países; novos usuários por origem eDAU; traço/ausênciaND",
+      "coletado_em": "2026-12-26T08:12:54-03:00"
     },
     {
       "jogo": "Mar de Argolas",
@@ -483,8 +522,8 @@
       "novos_total": 1,
       "ativos_dau": 1,
       "instalacoes_retidas": null,
-      "fonte": "Play Console · Estatísticas · Todos os países; novos usuários por origem e DAU; traço/ausência ND",
-      "coletado_em": "2026-12-23T07:58:27-03:00"
+      "fonte": "Play Console26/12 · Estatísticas · Todos os países; novos usuários por origem eDAU; traço/ausênciaND",
+      "coletado_em": "2026-12-26T08:12:54-03:00"
     },
     {
       "jogo": "Mar de Argolas",
@@ -496,8 +535,8 @@
       "novos_total": 2,
       "ativos_dau": 4,
       "instalacoes_retidas": null,
-      "fonte": "Play Console · Estatísticas · Todos os países; novos usuários por origem e DAU; traço/ausência ND",
-      "coletado_em": "2026-12-23T07:58:27-03:00"
+      "fonte": "Play Console26/12 · Estatísticas · Todos os países; novos usuários por origem eDAU; traço/ausênciaND",
+      "coletado_em": "2026-12-26T08:12:54-03:00"
     },
     {
       "jogo": "Mar de Argolas",
@@ -509,8 +548,8 @@
       "novos_total": 2,
       "ativos_dau": 2,
       "instalacoes_retidas": null,
-      "fonte": "Play Console · Estatísticas · Todos os países; novos usuários por origem e DAU; traço/ausência ND",
-      "coletado_em": "2026-12-23T07:58:27-03:00"
+      "fonte": "Play Console26/12 · Estatísticas · Todos os países; novos usuários por origem eDAU; traço/ausênciaND",
+      "coletado_em": "2026-12-26T08:12:54-03:00"
     },
     {
       "jogo": "Mar de Argolas",
@@ -522,8 +561,8 @@
       "novos_total": 5,
       "ativos_dau": 5,
       "instalacoes_retidas": null,
-      "fonte": "Play Console · Estatísticas · Todos os países; novos usuários por origem e DAU; traço/ausência ND",
-      "coletado_em": "2026-12-23T07:58:27-03:00"
+      "fonte": "Play Console26/12 · Estatísticas · Todos os países; novos usuários por origem eDAU; traço/ausênciaND",
+      "coletado_em": "2026-12-26T08:12:54-03:00"
     },
     {
       "jogo": "Mar de Argolas",
@@ -535,8 +574,8 @@
       "novos_total": 2,
       "ativos_dau": 5,
       "instalacoes_retidas": null,
-      "fonte": "Play Console · Estatísticas · Todos os países; novos usuários por origem e DAU; traço/ausência ND",
-      "coletado_em": "2026-12-23T07:58:27-03:00"
+      "fonte": "Play Console26/12 · Estatísticas · Todos os países; novos usuários por origem eDAU; traço/ausênciaND",
+      "coletado_em": "2026-12-26T08:12:54-03:00"
     },
     {
       "jogo": "Mar de Argolas",
@@ -548,8 +587,8 @@
       "novos_total": null,
       "ativos_dau": 3,
       "instalacoes_retidas": null,
-      "fonte": "Play Console · Estatísticas · Todos os países; novos usuários por origem e DAU; traço/ausência ND",
-      "coletado_em": "2026-12-23T07:58:27-03:00"
+      "fonte": "Play Console26/12 · Estatísticas · Todos os países; novos usuários por origem eDAU; traço/ausênciaND",
+      "coletado_em": "2026-12-26T08:12:54-03:00"
     },
     {
       "jogo": "Mar de Argolas",
@@ -561,8 +600,8 @@
       "novos_total": null,
       "ativos_dau": 1,
       "instalacoes_retidas": null,
-      "fonte": "Play Console · Estatísticas · Todos os países; novos usuários por origem e DAU; traço/ausência ND",
-      "coletado_em": "2026-12-23T07:58:27-03:00"
+      "fonte": "Play Console26/12 · Estatísticas · Todos os países; novos usuários por origem eDAU; traço/ausênciaND",
+      "coletado_em": "2026-12-26T08:12:54-03:00"
     },
     {
       "jogo": "Mar de Argolas",
@@ -574,8 +613,8 @@
       "novos_total": null,
       "ativos_dau": 2,
       "instalacoes_retidas": null,
-      "fonte": "Play Console · Estatísticas · Todos os países; novos usuários por origem e DAU; traço/ausência ND",
-      "coletado_em": "2026-12-23T07:58:27-03:00"
+      "fonte": "Play Console26/12 · Estatísticas · Todos os países; novos usuários por origem eDAU; traço/ausênciaND",
+      "coletado_em": "2026-12-26T08:12:54-03:00"
     },
     {
       "jogo": "Mar de Argolas",
@@ -587,8 +626,8 @@
       "novos_total": null,
       "ativos_dau": 1,
       "instalacoes_retidas": null,
-      "fonte": "Play Console · Estatísticas · Todos os países; novos usuários por origem e DAU; traço/ausência ND",
-      "coletado_em": "2026-12-23T07:58:27-03:00"
+      "fonte": "Play Console26/12 · Estatísticas · Todos os países; novos usuários por origem eDAU; traço/ausênciaND",
+      "coletado_em": "2026-12-26T08:12:54-03:00"
     },
     {
       "jogo": "Mar de Argolas",
@@ -600,8 +639,8 @@
       "novos_total": null,
       "ativos_dau": 1,
       "instalacoes_retidas": null,
-      "fonte": "Play Console · Estatísticas · Todos os países; novos usuários por origem e DAU; traço/ausência ND",
-      "coletado_em": "2026-12-23T07:58:27-03:00"
+      "fonte": "Play Console26/12 · Estatísticas · Todos os países; novos usuários por origem eDAU; traço/ausênciaND",
+      "coletado_em": "2026-12-26T08:12:54-03:00"
     },
     {
       "jogo": "Mar de Argolas",
@@ -613,8 +652,8 @@
       "novos_total": null,
       "ativos_dau": null,
       "instalacoes_retidas": null,
-      "fonte": "Play Console · Estatísticas · Todos os países; novos usuários por origem e DAU; traço/ausência ND",
-      "coletado_em": "2026-12-23T07:58:27-03:00"
+      "fonte": "Play Console26/12 · Estatísticas · Todos os países; novos usuários por origem eDAU; traço/ausênciaND",
+      "coletado_em": "2026-12-26T08:12:54-03:00"
     },
     {
       "jogo": "Mar de Argolas",
@@ -626,8 +665,8 @@
       "novos_total": null,
       "ativos_dau": null,
       "instalacoes_retidas": null,
-      "fonte": "Play Console · Estatísticas · Todos os países; novos usuários por origem e DAU; traço/ausência ND",
-      "coletado_em": "2026-12-23T07:58:27-03:00"
+      "fonte": "Play Console26/12 · Estatísticas · Todos os países; novos usuários por origem eDAU; traço/ausênciaND",
+      "coletado_em": "2026-12-26T08:12:54-03:00"
     },
     {
       "jogo": "Mar de Argolas",
@@ -639,8 +678,8 @@
       "novos_total": null,
       "ativos_dau": 3,
       "instalacoes_retidas": null,
-      "fonte": "Play Console · Estatísticas · Todos os países; novos usuários por origem e DAU; traço/ausência ND",
-      "coletado_em": "2026-12-23T07:58:27-03:00"
+      "fonte": "Play Console26/12 · Estatísticas · Todos os países; novos usuários por origem eDAU; traço/ausênciaND",
+      "coletado_em": "2026-12-26T08:12:54-03:00"
     },
     {
       "jogo": "Mar de Argolas",
@@ -652,8 +691,8 @@
       "novos_total": null,
       "ativos_dau": 1,
       "instalacoes_retidas": null,
-      "fonte": "Play Console · Estatísticas · Todos os países; novos usuários por origem e DAU; traço/ausência ND",
-      "coletado_em": "2026-12-23T07:58:27-03:00"
+      "fonte": "Play Console26/12 · Estatísticas · Todos os países; novos usuários por origem eDAU; traço/ausênciaND",
+      "coletado_em": "2026-12-26T08:12:54-03:00"
     },
     {
       "jogo": "Mar de Argolas",
@@ -665,8 +704,8 @@
       "novos_total": null,
       "ativos_dau": 1,
       "instalacoes_retidas": null,
-      "fonte": "Play Console · Estatísticas · Todos os países; novos usuários por origem e DAU; traço/ausência ND",
-      "coletado_em": "2026-12-23T07:58:27-03:00"
+      "fonte": "Play Console26/12 · Estatísticas · Todos os países; novos usuários por origem eDAU; traço/ausênciaND",
+      "coletado_em": "2026-12-26T08:12:54-03:00"
     },
     {
       "jogo": "Mar de Argolas",
@@ -678,8 +717,8 @@
       "novos_total": 1,
       "ativos_dau": null,
       "instalacoes_retidas": null,
-      "fonte": "Play Console · Estatísticas · Todos os países; novos usuários por origem e DAU; traço/ausência ND",
-      "coletado_em": "2026-12-23T07:58:27-03:00"
+      "fonte": "Play Console26/12 · Estatísticas · Todos os países; novos usuários por origem eDAU; traço/ausênciaND",
+      "coletado_em": "2026-12-26T08:12:54-03:00"
     },
     {
       "jogo": "Mar de Argolas",
@@ -691,8 +730,8 @@
       "novos_total": null,
       "ativos_dau": null,
       "instalacoes_retidas": null,
-      "fonte": "Play Console · Estatísticas · Todos os países; novos usuários por origem e DAU; traço/ausência ND",
-      "coletado_em": "2026-12-23T07:58:27-03:00"
+      "fonte": "Play Console26/12 · Estatísticas · Todos os países; novos usuários por origem eDAU; traço/ausênciaND",
+      "coletado_em": "2026-12-26T08:12:54-03:00"
     },
     {
       "jogo": "Mar de Argolas",
@@ -704,8 +743,8 @@
       "novos_total": null,
       "ativos_dau": 1,
       "instalacoes_retidas": null,
-      "fonte": "Play Console · Estatísticas · Todos os países; novos usuários por origem e DAU; traço/ausência ND",
-      "coletado_em": "2026-12-23T07:58:27-03:00"
+      "fonte": "Play Console26/12 · Estatísticas · Todos os países; novos usuários por origem eDAU; traço/ausênciaND",
+      "coletado_em": "2026-12-26T08:12:54-03:00"
     },
     {
       "jogo": "Mar de Argolas",
@@ -717,8 +756,8 @@
       "novos_total": 3,
       "ativos_dau": 3,
       "instalacoes_retidas": null,
-      "fonte": "Play Console · Estatísticas · Todos os países; novos usuários por origem e DAU; traço/ausência ND",
-      "coletado_em": "2026-12-23T07:58:27-03:00"
+      "fonte": "Play Console26/12 · Estatísticas · Todos os países; novos usuários por origem eDAU; traço/ausênciaND",
+      "coletado_em": "2026-12-26T08:12:54-03:00"
     },
     {
       "jogo": "Mar de Argolas",
@@ -730,8 +769,8 @@
       "novos_total": null,
       "ativos_dau": 1,
       "instalacoes_retidas": null,
-      "fonte": "Play Console · Estatísticas · Todos os países; novos usuários por origem e DAU; traço/ausência ND",
-      "coletado_em": "2026-12-23T07:58:27-03:00"
+      "fonte": "Play Console26/12 · Estatísticas · Todos os países; novos usuários por origem eDAU; traço/ausênciaND",
+      "coletado_em": "2026-12-26T08:12:54-03:00"
     },
     {
       "jogo": "Mar de Argolas",
@@ -743,8 +782,8 @@
       "novos_total": 2,
       "ativos_dau": 3,
       "instalacoes_retidas": null,
-      "fonte": "Play Console · Estatísticas · Todos os países; novos usuários por origem e DAU; traço/ausência ND",
-      "coletado_em": "2026-12-23T07:58:27-03:00"
+      "fonte": "Play Console26/12 · Estatísticas · Todos os países; novos usuários por origem eDAU; traço/ausênciaND",
+      "coletado_em": "2026-12-26T08:12:54-03:00"
     },
     {
       "jogo": "Mar de Argolas",
@@ -756,8 +795,8 @@
       "novos_total": null,
       "ativos_dau": 1,
       "instalacoes_retidas": null,
-      "fonte": "Play Console · Estatísticas · Todos os países; novos usuários por origem e DAU; traço/ausência ND",
-      "coletado_em": "2026-12-23T07:58:27-03:00"
+      "fonte": "Play Console26/12 · Estatísticas · Todos os países; novos usuários por origem eDAU; traço/ausênciaND",
+      "coletado_em": "2026-12-26T08:12:54-03:00"
     },
     {
       "jogo": "Mar de Argolas",
@@ -769,8 +808,8 @@
       "novos_total": 104,
       "ativos_dau": 43,
       "instalacoes_retidas": null,
-      "fonte": "Play Console · Estatísticas · Todos os países; novos usuários por origem e DAU; traço/ausência ND",
-      "coletado_em": "2026-12-23T07:58:27-03:00"
+      "fonte": "Play Console26/12 · Estatísticas · Todos os países; novos usuários por origem eDAU; traço/ausênciaND",
+      "coletado_em": "2026-12-26T08:12:54-03:00"
     },
     {
       "jogo": "Mar de Argolas",
@@ -782,8 +821,8 @@
       "novos_total": 104,
       "ativos_dau": 60,
       "instalacoes_retidas": null,
-      "fonte": "Play Console · Estatísticas · Todos os países; novos usuários por origem e DAU; traço/ausência ND",
-      "coletado_em": "2026-12-23T07:58:27-03:00"
+      "fonte": "Play Console26/12 · Estatísticas · Todos os países; novos usuários por origem eDAU; traço/ausênciaND",
+      "coletado_em": "2026-12-26T08:12:54-03:00"
     },
     {
       "jogo": "Mar de Argolas",
@@ -795,8 +834,8 @@
       "novos_total": 131,
       "ativos_dau": 88,
       "instalacoes_retidas": null,
-      "fonte": "Play Console · Estatísticas · Todos os países; novos usuários por origem e DAU; traço/ausência ND",
-      "coletado_em": "2026-12-23T07:58:27-03:00"
+      "fonte": "Play Console26/12 · Estatísticas · Todos os países; novos usuários por origem eDAU; traço/ausênciaND",
+      "coletado_em": "2026-12-26T08:12:54-03:00"
     },
     {
       "jogo": "Mar de Argolas",
@@ -808,8 +847,8 @@
       "novos_total": 246,
       "ativos_dau": 187,
       "instalacoes_retidas": null,
-      "fonte": "Play Console · Estatísticas · Todos os países; novos usuários por origem e DAU; traço/ausência ND",
-      "coletado_em": "2026-12-23T07:58:27-03:00"
+      "fonte": "Play Console26/12 · Estatísticas · Todos os países; novos usuários por origem eDAU; traço/ausênciaND",
+      "coletado_em": "2026-12-26T08:12:54-03:00"
     },
     {
       "jogo": "Mar de Argolas",
@@ -821,8 +860,8 @@
       "novos_total": 335,
       "ativos_dau": 276,
       "instalacoes_retidas": null,
-      "fonte": "Play Console · Estatísticas · Todos os países; novos usuários por origem e DAU; traço/ausência ND",
-      "coletado_em": "2026-12-23T07:58:27-03:00"
+      "fonte": "Play Console26/12 · Estatísticas · Todos os países; novos usuários por origem eDAU; traço/ausênciaND",
+      "coletado_em": "2026-12-26T08:12:54-03:00"
     },
     {
       "jogo": "Mar de Argolas",
@@ -834,8 +873,8 @@
       "novos_total": 2,
       "ativos_dau": 80,
       "instalacoes_retidas": null,
-      "fonte": "Play Console · Estatísticas · Todos os países; novos usuários por origem e DAU; traço/ausência ND",
-      "coletado_em": "2026-12-23T07:58:27-03:00"
+      "fonte": "Play Console26/12 · Estatísticas · Todos os países; novos usuários por origem eDAU; traço/ausênciaND",
+      "coletado_em": "2026-12-26T08:12:54-03:00"
     },
     {
       "jogo": "Mar de Argolas",
@@ -847,8 +886,8 @@
       "novos_total": null,
       "ativos_dau": 50,
       "instalacoes_retidas": null,
-      "fonte": "Play Console · Estatísticas · Todos os países; novos usuários por origem e DAU; traço/ausência ND",
-      "coletado_em": "2026-12-23T07:58:27-03:00"
+      "fonte": "Play Console26/12 · Estatísticas · Todos os países; novos usuários por origem eDAU; traço/ausênciaND",
+      "coletado_em": "2026-12-26T08:12:54-03:00"
     },
     {
       "jogo": "Mar de Argolas",
@@ -860,8 +899,8 @@
       "novos_total": null,
       "ativos_dau": 41,
       "instalacoes_retidas": null,
-      "fonte": "Play Console · Estatísticas · Todos os países; novos usuários por origem e DAU; traço/ausência ND",
-      "coletado_em": "2026-12-23T07:58:27-03:00"
+      "fonte": "Play Console26/12 · Estatísticas · Todos os países; novos usuários por origem eDAU; traço/ausênciaND",
+      "coletado_em": "2026-12-26T08:12:54-03:00"
     },
     {
       "jogo": "Mar de Argolas",
@@ -873,8 +912,8 @@
       "novos_total": null,
       "ativos_dau": 31,
       "instalacoes_retidas": null,
-      "fonte": "Play Console · Estatísticas · Todos os países; novos usuários por origem e DAU; traço/ausência ND",
-      "coletado_em": "2026-12-23T07:58:27-03:00"
+      "fonte": "Play Console26/12 · Estatísticas · Todos os países; novos usuários por origem eDAU; traço/ausênciaND",
+      "coletado_em": "2026-12-26T08:12:54-03:00"
     },
     {
       "jogo": "Mar de Argolas",
@@ -886,8 +925,8 @@
       "novos_total": 1,
       "ativos_dau": 23,
       "instalacoes_retidas": null,
-      "fonte": "Play Console · Estatísticas · Todos os países; novos usuários por origem e DAU; traço/ausência ND",
-      "coletado_em": "2026-12-23T07:58:27-03:00"
+      "fonte": "Play Console26/12 · Estatísticas · Todos os países; novos usuários por origem eDAU; traço/ausênciaND",
+      "coletado_em": "2026-12-26T08:12:54-03:00"
     },
     {
       "jogo": "Mar de Argolas",
@@ -897,10 +936,10 @@
       "pagas_diretas": null,
       "nao_atribuido": null,
       "novos_total": 1,
-      "ativos_dau": null,
+      "ativos_dau": 19,
       "instalacoes_retidas": null,
-      "fonte": "Play Console · Estatísticas · Todos os países; novos usuários por origem e DAU; traço/ausência ND",
-      "coletado_em": "2026-12-23T07:58:27-03:00"
+      "fonte": "Play Console26/12 · Estatísticas · Todos os países; novos usuários por origem eDAU; traço/ausênciaND",
+      "coletado_em": "2026-12-26T08:12:54-03:00"
     },
     {
       "jogo": "Mar de Argolas",
@@ -910,10 +949,49 @@
       "pagas_diretas": null,
       "nao_atribuido": null,
       "novos_total": null,
+      "ativos_dau": 18,
+      "instalacoes_retidas": null,
+      "fonte": "Play Console26/12 · Estatísticas · Todos os países; novos usuários por origem eDAU; traço/ausênciaND",
+      "coletado_em": "2026-12-26T08:12:54-03:00"
+    },
+    {
+      "jogo": "Mar de Argolas",
+      "data": "2026-12-23",
+      "busca": null,
+      "explorar": null,
+      "pagas_diretas": null,
+      "nao_atribuido": 1,
+      "novos_total": 1,
+      "ativos_dau": 15,
+      "instalacoes_retidas": null,
+      "fonte": "Play Console26/12 · Estatísticas · Todos os países; novos usuários por origem eDAU; traço/ausênciaND",
+      "coletado_em": "2026-12-26T08:12:54-03:00"
+    },
+    {
+      "jogo": "Mar de Argolas",
+      "data": "2026-12-24",
+      "busca": null,
+      "explorar": null,
+      "pagas_diretas": null,
+      "nao_atribuido": null,
+      "novos_total": null,
       "ativos_dau": null,
       "instalacoes_retidas": null,
-      "fonte": "Play Console · Estatísticas · Todos os países; novos usuários por origem e DAU; traço/ausência ND",
-      "coletado_em": "2026-12-23T07:58:27-03:00"
+      "fonte": "Play Console26/12 · Estatísticas · Todos os países; novos usuários por origem eDAU; traço/ausênciaND",
+      "coletado_em": "2026-12-26T08:12:54-03:00"
+    },
+    {
+      "jogo": "Mar de Argolas",
+      "data": "2026-12-25",
+      "busca": null,
+      "explorar": null,
+      "pagas_diretas": null,
+      "nao_atribuido": null,
+      "novos_total": null,
+      "ativos_dau": null,
+      "instalacoes_retidas": null,
+      "fonte": "Play Console26/12 · Estatísticas · Todos os países; novos usuários por origem eDAU; traço/ausênciaND",
+      "coletado_em": "2026-12-26T08:12:54-03:00"
     }
   ]
 }
