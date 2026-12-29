@@ -1,16 +1,16 @@
 {
   "schema": 3,
-  "coletado_em": "2026-12-28T08:06:25-03:00",
-  "downloads_totais": 2019,
-  "visualizacoes_totais": 97686,
+  "coletado_em": "2026-12-29T08:07:07-03:00",
+  "downloads_totais": 2022,
+  "visualizacoes_totais": 98439,
   "jogos": [
     {
       "nome": "Mar de Argolas",
-      "downloads": 1018
+      "downloads": 1019
     },
     {
       "nome": "Junta Noel",
-      "downloads": 554
+      "downloads": 555
     },
     {
       "nome": "Encaixa!",
@@ -33,12 +33,12 @@
       "downloads": 9
     },
     {
-      "nome": "Pula-Pulso",
+      "nome": "Atlas do Tempo",
       "downloads": 6
     },
     {
-      "nome": "Atlas do Tempo",
-      "downloads": 5
+      "nome": "Pula-Pulso",
+      "downloads": 6
     }
   ],
   "posts": [
@@ -52,13 +52,13 @@
       "id": "mda-ultima-narrado",
       "titulo": "Quase entrou! Falta só uma argola",
       "jogo": "Mar de Argolas",
-      "views": 5305
+      "views": 5306
     },
     {
       "id": "enc-combo4",
       "titulo": "Uma peça pequena. Um combo de quatro!",
       "jogo": "Encaixa!",
-      "views": 3852
+      "views": 3853
     },
     {
       "id": "tafim-enc-gelo",
@@ -82,7 +82,7 @@
       "id": "astro-antiia-rabisco-animado",
       "titulo": "Pra onde vai agora? · rabisco animado",
       "jogo": "Astrofauna",
-      "views": 2271
+      "views": 2277
     },
     {
       "id": "tafim-mda-botoes",
@@ -91,45 +91,45 @@
       "views": 2069
     },
     {
+      "id": "astro-host-rebatida-20261226",
+      "titulo": "Uma rebatida de cada vez.",
+      "jogo": "Astrofauna",
+      "views": 1962
+    },
+    {
       "id": "enc-avalanche-narrado",
       "titulo": "O gelo sobe, e cada encaixe abre espaço",
       "jogo": "Encaixa!",
       "views": 1961
-    },
-    {
-      "id": "astro-host-rebatida-20261226",
-      "titulo": "Uma rebatida de cada vez.",
-      "jogo": "Astrofauna",
-      "views": 1948
     }
   ],
   "redes": [
     {
       "rede": "YouTube",
-      "views": 51327,
+      "views": 51329,
       "posts": 106,
-      "percentual": 52.54,
-      "media": 484.22
+      "percentual": 52.14,
+      "media": 484.24
     },
     {
       "rede": "Instagram",
-      "views": 27584,
-      "posts": 125,
-      "percentual": 28.24,
-      "media": 220.67
+      "views": 28329,
+      "posts": 127,
+      "percentual": 28.78,
+      "media": 223.06
     },
     {
       "rede": "Facebook",
-      "views": 15477,
-      "posts": 124,
-      "percentual": 15.84,
-      "media": 124.81
+      "views": 15483,
+      "posts": 126,
+      "percentual": 15.73,
+      "media": 122.88
     },
     {
       "rede": "TikTok",
       "views": 2633,
       "posts": 38,
-      "percentual": 2.7,
+      "percentual": 2.67,
       "media": 69.29
     },
     {
@@ -1190,6 +1190,36 @@
           "posts": 1
         }
       ]
+    },
+    {
+      "coletado_em": "2026-12-29T08:07:07-03:00",
+      "redes": [
+        {
+          "rede": "YouTube",
+          "views": 51329,
+          "posts": 106
+        },
+        {
+          "rede": "Instagram",
+          "views": 28329,
+          "posts": 127
+        },
+        {
+          "rede": "Facebook",
+          "views": 15483,
+          "posts": 126
+        },
+        {
+          "rede": "TikTok",
+          "views": 2633,
+          "posts": 38
+        },
+        {
+          "rede": "Meta (IG+FB)",
+          "views": 665,
+          "posts": 1
+        }
+      ]
     }
   ],
   "unity_ads": {
@@ -1861,8 +1891,8 @@
     ]
   },
   "organico_pos_campanha": {
-    "coletado_em": "2026-12-28T08:06:25-03:00",
-    "nota": "Leitura28/12/2026 UI500/todas as linhas no mesmo escopo de países. Busca não consta nas3origens exibidas: orgânicoND mesmo comNavegação. Pagas e diretas não separa Ads/direto; nãoatribuído separado. AquisiçãoEncaixa até15/12; MdAaté23/12; DAU25/12Encaixa5/MdA15 preliminares. RetidasND/definição-janela não confirmadas, D7não substitui. Baseline18/11–03/12 e durante04–15/12 fixos; pós16/12; D−2=26/12. Todas as datas recentes relidas; comparação documentada privada, sem expansão da baseline. Cobertura incompleta/BuscaND impedem tendência e causalidade.",
+    "coletado_em": "2026-12-29T08:07:07-03:00",
+    "nota": "Leitura29/12/2026 UI500/todas as linhas no mesmo escopo de países. Busca não consta nas3origens exibidas: orgânicoND mesmo comNavegação. Pagas e diretas não separa Ads/direto; nãoatribuído separado. AquisiçãoEncaixa até15/12; MdAaté23/12; DAU26/12Encaixa9/MdA12 preliminares. RetidasND/definição-janela não confirmadas, D7não substitui. Baseline18/11–03/12 e durante04–15/12 fixos; pós16/12; D−2=27/12. Todas as datas recentes relidas; comparação documentada privada, sem expansão da baseline. Cobertura incompleta/BuscaND impedem tendência e causalidade.",
     "escopo": "Todos os países, sem filtro adicional; datas conforme Play. Base fixa 18/11–03/12, durante 04–15/12, pós desde 16/12.",
     "inicio_acompanhamento": "2026-12-16",
     "jogos": [
@@ -1957,42 +1987,42 @@
             "busca": {
               "media": null,
               "dias_observados": 0,
-              "dias_janela": 11
+              "dias_janela": 12
             },
             "explorar": {
               "media": null,
               "dias_observados": 0,
-              "dias_janela": 11
+              "dias_janela": 12
             },
             "pagas_diretas": {
               "media": null,
               "dias_observados": 0,
-              "dias_janela": 11
+              "dias_janela": 12
             },
             "nao_atribuido": {
               "media": null,
               "dias_observados": 0,
-              "dias_janela": 11
+              "dias_janela": 12
             },
             "novos_total": {
               "media": null,
               "dias_observados": 0,
-              "dias_janela": 11
+              "dias_janela": 12
             },
             "ativos_dau": {
-              "media": 13.8,
-              "dias_observados": 10,
-              "dias_janela": 11
+              "media": 13.45,
+              "dias_observados": 11,
+              "dias_janela": 12
             },
             "instalacoes_retidas": {
               "media": null,
               "dias_observados": 0,
-              "dias_janela": 11
+              "dias_janela": 12
             },
             "organico": {
               "media": null,
               "dias_observados": 0,
-              "dias_janela": 11
+              "dias_janela": 12
             }
           }
         },
@@ -2090,42 +2120,42 @@
             "busca": {
               "media": null,
               "dias_observados": 0,
-              "dias_janela": 11
+              "dias_janela": 12
             },
             "explorar": {
               "media": 1.0,
               "dias_observados": 2,
-              "dias_janela": 11
+              "dias_janela": 12
             },
             "pagas_diretas": {
               "media": 2.0,
               "dias_observados": 1,
-              "dias_janela": 11
+              "dias_janela": 12
             },
             "nao_atribuido": {
               "media": 1.0,
               "dias_observados": 1,
-              "dias_janela": 11
+              "dias_janela": 12
             },
             "novos_total": {
               "media": 1.25,
               "dias_observados": 4,
-              "dias_janela": 11
+              "dias_janela": 12
             },
             "ativos_dau": {
-              "media": 31.1,
-              "dias_observados": 10,
-              "dias_janela": 11
+              "media": 29.36,
+              "dias_observados": 11,
+              "dias_janela": 12
             },
             "instalacoes_retidas": {
               "media": null,
               "dias_observados": 0,
-              "dias_janela": 11
+              "dias_janela": 12
             },
             "organico": {
               "media": null,
               "dias_observados": 0,
-              "dias_janela": 11
+              "dias_janela": 12
             }
           }
         },
@@ -2136,6 +2166,32 @@
     "dias": [
       {
         "jogo": "Mar de Argolas",
+        "data": "2026-12-28",
+        "busca": null,
+        "explorar": null,
+        "pagas_diretas": null,
+        "nao_atribuido": null,
+        "novos_total": null,
+        "ativos_dau": null,
+        "instalacoes_retidas": null,
+        "organico": null,
+        "periodo": "pos"
+      },
+      {
+        "jogo": "Encaixa!",
+        "data": "2026-12-28",
+        "busca": null,
+        "explorar": null,
+        "pagas_diretas": null,
+        "nao_atribuido": null,
+        "novos_total": null,
+        "ativos_dau": null,
+        "instalacoes_retidas": null,
+        "organico": null,
+        "periodo": "pos"
+      },
+      {
+        "jogo": "Mar de Argolas",
         "data": "2026-12-27",
         "busca": null,
         "explorar": null,
@@ -2168,7 +2224,7 @@
         "pagas_diretas": null,
         "nao_atribuido": null,
         "novos_total": null,
-        "ativos_dau": null,
+        "ativos_dau": 12,
         "instalacoes_retidas": null,
         "organico": null,
         "periodo": "pos"
@@ -2181,7 +2237,7 @@
         "pagas_diretas": null,
         "nao_atribuido": null,
         "novos_total": null,
-        "ativos_dau": null,
+        "ativos_dau": 9,
         "instalacoes_retidas": null,
         "organico": null,
         "periodo": "pos"
@@ -2259,7 +2315,7 @@
         "pagas_diretas": null,
         "nao_atribuido": null,
         "novos_total": null,
-        "ativos_dau": 16,
+        "ativos_dau": 17,
         "instalacoes_retidas": null,
         "organico": null,
         "periodo": "pos"
